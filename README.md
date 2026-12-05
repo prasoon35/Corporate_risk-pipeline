@@ -2,7 +2,7 @@
 
 [![Live Tableau Dashboard](https://img.shields.io/badge/Tableau_Public-Live_Interactive_Risk_Pack-E97627?style=for-the-badge&logo=tableau&logoColor=white)](https://public.tableau.com/app/profile/prasoon.verma7092/viz/CorporateCreditExposureControlEngine/ExecutiveCreditControlSummary)
 ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas & NumPy](https://img.shields.io/badge/Pandas_%7C_NumPy-Vectorized_Controls-150458?style=for-the-badge)
+![Pandas & NumPy](https://img.shields.io/badge/Pandas_%7C_NumPy-Data_%26_Risk_Pipeline-150458?style=for-the-badge)
 
 An end-to-end **Middle Office Risk Reporting, Data Quality, and Credit Control pipeline** built in Python and visualized in Tableau Public. The system ingests corporate financial filings, enforces accounting integrity checks, sizes risk-tiered credit limits via Altman $Z''$-Score modeling, reconciles Front Office (FO) vs. General Ledger (GL) exposures, and exports an ERM-aligned Star Schema with automated executive commentary.
 
