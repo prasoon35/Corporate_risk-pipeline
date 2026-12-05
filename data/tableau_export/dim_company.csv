@@ -1,0 +1,3576 @@
+Company_ID,Latest_Sector,Latest_Rating,Latest_Rating_Grade,Latest_Watchlist,Quarters_Reported
+C1000,Technology,AAA,Investment Grade,NORMAL,1
+C1001,Retail,A,Investment Grade,NORMAL,1
+C1002,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C1006,Healthcare,BBB,Investment Grade,NORMAL,1
+C1007,Energy,BBB,Investment Grade,WATCHLIST,1
+C1008,Finance,A,Investment Grade,NORMAL,1
+C1009,Healthcare,BBB,Investment Grade,NORMAL,1
+C1013,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C1014,Manufacturing,A,Investment Grade,NORMAL,1
+C1015,Finance,BBB,Investment Grade,NORMAL,1
+C1016,Retail,A,Investment Grade,NORMAL,1
+C1018,Manufacturing,AA,Investment Grade,NORMAL,1
+C1019,Finance,BBB,Investment Grade,NORMAL,1
+C1020,Energy,BB,Speculative (High Yield),RESTRICTED,1
+C1021,Finance,BBB,Investment Grade,NORMAL,1
+C1022,Retail,AA,Investment Grade,NORMAL,1
+C1023,Manufacturing,AAA,Investment Grade,NORMAL,1
+C1024,Manufacturing,A,Investment Grade,NORMAL,1
+C1026,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C1027,Manufacturing,AA,Investment Grade,NORMAL,1
+C1029,Finance,BBB,Investment Grade,NORMAL,1
+C1030,Manufacturing,AAA,Investment Grade,NORMAL,1
+C1031,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C1032,Technology,BBB,Investment Grade,NORMAL,1
+C1033,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C1034,Finance,BBB,Investment Grade,NORMAL,1
+C1035,Manufacturing,BBB,Investment Grade,NORMAL,1
+C1037,Technology,BB,Speculative (High Yield),RESTRICTED,1
+C1039,Manufacturing,BBB,Investment Grade,NORMAL,1
+C1041,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C1043,Energy,B,Speculative (High Yield),RESTRICTED,1
+C1045,Healthcare,BBB,Investment Grade,RESTRICTED,1
+C1046,Technology,AA,Investment Grade,NORMAL,1
+C1047,Manufacturing,A,Investment Grade,NORMAL,1
+C1048,Retail,B,Speculative (High Yield),RESTRICTED,1
+C1051,Technology,AA,Investment Grade,NORMAL,1
+C1052,Finance,CCC,Speculative (High Yield),RESTRICTED,1
+C1053,Energy,AAA,Investment Grade,NORMAL,1
+C1054,Energy,B,Speculative (High Yield),RESTRICTED,1
+C1056,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C1057,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C1058,Technology,A,Investment Grade,NORMAL,1
+C1059,Energy,BBB,Investment Grade,NORMAL,1
+C1060,Technology,AA,Investment Grade,NORMAL,1
+C1063,Finance,AA,Investment Grade,NORMAL,1
+C1064,Energy,AA,Investment Grade,NORMAL,1
+C1065,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C1066,Finance,AA,Investment Grade,NORMAL,1
+C1067,Retail,AA,Investment Grade,NORMAL,1
+C1069,Retail,A,Investment Grade,NORMAL,1
+C1071,Healthcare,A,Investment Grade,NORMAL,1
+C1073,Retail,BBB,Investment Grade,NORMAL,1
+C1075,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C1076,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C1078,Healthcare,BBB,Investment Grade,NORMAL,1
+C1079,Manufacturing,BBB,Investment Grade,NORMAL,1
+C1080,Healthcare,AA,Investment Grade,NORMAL,1
+C1081,Healthcare,A,Investment Grade,NORMAL,1
+C1082,Healthcare,BB,Speculative (High Yield),RESTRICTED,1
+C1085,Finance,BBB,Investment Grade,NORMAL,1
+C1087,Energy,BBB,Investment Grade,WATCHLIST,1
+C1088,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C1090,Finance,BB,Speculative (High Yield),RESTRICTED,1
+C1091,Technology,AAA,Investment Grade,NORMAL,1
+C1094,Energy,AA,Investment Grade,NORMAL,1
+C1095,Technology,BBB,Investment Grade,NORMAL,1
+C1096,Finance,AAA,Investment Grade,NORMAL,1
+C1097,Technology,BBB,Investment Grade,NORMAL,1
+C1098,Retail,A,Investment Grade,NORMAL,1
+C1099,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C1102,Retail,A,Investment Grade,NORMAL,1
+C1103,Retail,B,Speculative (High Yield),RESTRICTED,1
+C1105,Retail,A,Investment Grade,NORMAL,1
+C1107,Technology,BBB,Investment Grade,NORMAL,1
+C1108,Healthcare,BBB,Investment Grade,NORMAL,1
+C1109,Retail,A,Investment Grade,NORMAL,1
+C1111,Manufacturing,A,Investment Grade,NORMAL,1
+C1112,Energy,BBB,Investment Grade,NORMAL,1
+C1113,Retail,BB,Speculative (High Yield),RESTRICTED,1
+C1114,Retail,AAA,Investment Grade,NORMAL,1
+C1115,Retail,AA,Investment Grade,NORMAL,1
+C1116,Energy,AA,Investment Grade,NORMAL,1
+C1117,Healthcare,A,Investment Grade,NORMAL,1
+C1119,Healthcare,BB,Speculative (High Yield),RESTRICTED,1
+C1120,Energy,A,Investment Grade,NORMAL,1
+C1121,Manufacturing,BBB,Investment Grade,NORMAL,1
+C1123,Technology,A,Investment Grade,NORMAL,1
+C1125,Manufacturing,BBB,Investment Grade,NORMAL,1
+C1127,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C1129,Technology,CCC,Speculative (High Yield),RESTRICTED,1
+C1131,Manufacturing,AA,Investment Grade,NORMAL,1
+C1133,Technology,BBB,Investment Grade,RESTRICTED,1
+C1134,Finance,AA,Investment Grade,NORMAL,1
+C1135,Healthcare,BBB,Investment Grade,NORMAL,1
+C1136,Healthcare,BBB,Investment Grade,NORMAL,1
+C1137,Technology,A,Investment Grade,NORMAL,1
+C1141,Energy,BBB,Investment Grade,NORMAL,1
+C1145,Energy,BB,Speculative (High Yield),RESTRICTED,1
+C1147,Energy,AA,Investment Grade,NORMAL,1
+C1148,Healthcare,AAA,Investment Grade,NORMAL,1
+C1149,Healthcare,A,Investment Grade,NORMAL,1
+C1152,Retail,A,Investment Grade,NORMAL,1
+C1153,Finance,AA,Investment Grade,NORMAL,1
+C1154,Healthcare,AA,Investment Grade,NORMAL,1
+C1155,Manufacturing,AAA,Investment Grade,NORMAL,1
+C1157,Healthcare,AAA,Investment Grade,NORMAL,1
+C1158,Technology,BBB,Investment Grade,NORMAL,1
+C1161,Technology,AAA,Investment Grade,NORMAL,1
+C1162,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C1163,Healthcare,A,Investment Grade,NORMAL,1
+C1164,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C1165,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C1166,Technology,AAA,Investment Grade,NORMAL,1
+C1167,Retail,BBB,Investment Grade,NORMAL,1
+C1170,Healthcare,AA,Investment Grade,NORMAL,1
+C1171,Finance,BBB,Investment Grade,NORMAL,1
+C1172,Manufacturing,A,Investment Grade,NORMAL,1
+C1173,Healthcare,A,Investment Grade,NORMAL,1
+C1174,Healthcare,BBB,Investment Grade,NORMAL,1
+C1177,Technology,AAA,Investment Grade,NORMAL,1
+C1178,Technology,BBB,Investment Grade,NORMAL,1
+C1181,Finance,B,Speculative (High Yield),RESTRICTED,1
+C1182,Technology,AAA,Investment Grade,NORMAL,1
+C1183,Healthcare,AA,Investment Grade,NORMAL,1
+C1184,Finance,A,Investment Grade,NORMAL,1
+C1185,Manufacturing,BBB,Investment Grade,NORMAL,1
+C1186,Energy,BB,Speculative (High Yield),RESTRICTED,1
+C1187,Retail,BBB,Investment Grade,NORMAL,1
+C1189,Finance,BBB,Investment Grade,NORMAL,1
+C1190,Manufacturing,BBB,Investment Grade,WATCHLIST,1
+C1191,Healthcare,A,Investment Grade,NORMAL,1
+C1192,Energy,A,Investment Grade,NORMAL,1
+C1193,Healthcare,AAA,Investment Grade,NORMAL,1
+C1194,Healthcare,AAA,Investment Grade,NORMAL,1
+C1195,Manufacturing,AA,Investment Grade,NORMAL,1
+C1196,Manufacturing,BBB,Investment Grade,NORMAL,1
+C1197,Technology,BBB,Investment Grade,NORMAL,1
+C1199,Retail,AAA,Investment Grade,NORMAL,1
+C1200,Manufacturing,BBB,Investment Grade,WATCHLIST,1
+C1201,Technology,AA,Investment Grade,NORMAL,1
+C1202,Energy,A,Investment Grade,NORMAL,1
+C1203,Energy,A,Investment Grade,NORMAL,1
+C1204,Finance,AA,Investment Grade,NORMAL,1
+C1205,Healthcare,AA,Investment Grade,NORMAL,1
+C1208,Finance,AA,Investment Grade,NORMAL,1
+C1209,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C1210,Retail,BBB,Investment Grade,NORMAL,1
+C1212,Healthcare,AA,Investment Grade,NORMAL,1
+C1213,Healthcare,BBB,Investment Grade,NORMAL,1
+C1214,Manufacturing,A,Investment Grade,NORMAL,1
+C1215,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C1217,Finance,AA,Investment Grade,NORMAL,1
+C1218,Retail,A,Investment Grade,NORMAL,1
+C1221,Finance,B,Speculative (High Yield),RESTRICTED,1
+C1223,Retail,AA,Investment Grade,NORMAL,1
+C1224,Finance,A,Investment Grade,NORMAL,1
+C1226,Energy,BBB,Investment Grade,NORMAL,1
+C1228,Retail,CCC,Speculative (High Yield),RESTRICTED,1
+C1229,Healthcare,AAA,Investment Grade,NORMAL,1
+C1230,Manufacturing,A,Investment Grade,NORMAL,1
+C1231,Healthcare,AA,Investment Grade,NORMAL,1
+C1232,Healthcare,BBB,Investment Grade,NORMAL,1
+C1233,Energy,A,Investment Grade,NORMAL,1
+C1234,Technology,AA,Investment Grade,NORMAL,1
+C1235,Finance,A,Investment Grade,NORMAL,1
+C1236,Finance,BBB,Investment Grade,NORMAL,1
+C1237,Manufacturing,BB,Speculative (High Yield),RESTRICTED,1
+C1239,Manufacturing,AA,Investment Grade,NORMAL,1
+C1240,Energy,CCC,Speculative (High Yield),RESTRICTED,1
+C1241,Energy,AA,Investment Grade,NORMAL,1
+C1242,Retail,A,Investment Grade,NORMAL,1
+C1243,Retail,A,Investment Grade,NORMAL,1
+C1244,Healthcare,A,Investment Grade,NORMAL,1
+C1245,Manufacturing,AAA,Investment Grade,NORMAL,1
+C1249,Energy,AA,Investment Grade,NORMAL,1
+C1250,Retail,BBB,Investment Grade,NORMAL,1
+C1252,Energy,A,Investment Grade,NORMAL,1
+C1253,Energy,AA,Investment Grade,NORMAL,1
+C1254,Healthcare,BB,Speculative (High Yield),RESTRICTED,1
+C1256,Manufacturing,AAA,Investment Grade,NORMAL,1
+C1260,Technology,B,Speculative (High Yield),RESTRICTED,1
+C1261,Healthcare,BB,Speculative (High Yield),RESTRICTED,1
+C1262,Manufacturing,AA,Investment Grade,NORMAL,1
+C1263,Healthcare,AA,Investment Grade,NORMAL,1
+C1264,Retail,BBB,Investment Grade,NORMAL,1
+C1267,Healthcare,BB,Speculative (High Yield),RESTRICTED,1
+C1268,Energy,BBB,Investment Grade,NORMAL,1
+C1269,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C1270,Finance,BBB,Investment Grade,NORMAL,1
+C1271,Finance,A,Investment Grade,NORMAL,1
+C1272,Healthcare,AAA,Investment Grade,NORMAL,1
+C1275,Finance,AAA,Investment Grade,NORMAL,1
+C1276,Energy,BBB,Investment Grade,NORMAL,1
+C1277,Retail,BBB,Investment Grade,NORMAL,1
+C1279,Technology,BBB,Investment Grade,NORMAL,1
+C1281,Energy,A,Investment Grade,NORMAL,1
+C1282,Healthcare,AA,Investment Grade,NORMAL,1
+C1283,Retail,B,Speculative (High Yield),RESTRICTED,1
+C1284,Finance,A,Investment Grade,NORMAL,1
+C1285,Manufacturing,AA,Investment Grade,NORMAL,1
+C1287,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C1288,Finance,BB,Speculative (High Yield),RESTRICTED,1
+C1290,Energy,BB,Speculative (High Yield),RESTRICTED,1
+C1292,Energy,AA,Investment Grade,NORMAL,1
+C1293,Healthcare,BBB,Investment Grade,WATCHLIST,1
+C1294,Technology,AA,Investment Grade,NORMAL,1
+C1297,Healthcare,BBB,Investment Grade,NORMAL,1
+C1298,Technology,AA,Investment Grade,NORMAL,1
+C1299,Manufacturing,AA,Investment Grade,NORMAL,1
+C1300,Healthcare,AA,Investment Grade,NORMAL,1
+C1301,Healthcare,A,Investment Grade,NORMAL,1
+C1302,Healthcare,BBB,Investment Grade,WATCHLIST,1
+C1303,Manufacturing,BBB,Investment Grade,NORMAL,1
+C1305,Manufacturing,A,Investment Grade,NORMAL,1
+C1306,Technology,A,Investment Grade,NORMAL,1
+C1307,Healthcare,BBB,Investment Grade,NORMAL,1
+C1308,Retail,AAA,Investment Grade,NORMAL,1
+C1309,Retail,BBB,Investment Grade,NORMAL,1
+C1311,Manufacturing,BBB,Investment Grade,NORMAL,1
+C1312,Retail,BBB,Investment Grade,NORMAL,1
+C1313,Finance,AA,Investment Grade,NORMAL,1
+C1316,Manufacturing,AA,Investment Grade,NORMAL,1
+C1317,Finance,AAA,Investment Grade,NORMAL,1
+C1318,Retail,A,Investment Grade,NORMAL,1
+C1319,Retail,BBB,Investment Grade,NORMAL,1
+C1320,Manufacturing,AA,Investment Grade,NORMAL,1
+C1321,Healthcare,CCC,Speculative (High Yield),RESTRICTED,1
+C1322,Technology,A,Investment Grade,NORMAL,1
+C1323,Energy,AAA,Investment Grade,NORMAL,1
+C1324,Finance,BBB,Investment Grade,NORMAL,1
+C1325,Finance,AA,Investment Grade,NORMAL,1
+C1326,Finance,AAA,Investment Grade,NORMAL,1
+C1327,Retail,BB,Speculative (High Yield),RESTRICTED,1
+C1328,Retail,A,Investment Grade,NORMAL,1
+C1329,Energy,AA,Investment Grade,NORMAL,1
+C1330,Retail,BBB,Investment Grade,NORMAL,1
+C1331,Technology,BBB,Investment Grade,NORMAL,1
+C1332,Manufacturing,AAA,Investment Grade,NORMAL,1
+C1335,Healthcare,AA,Investment Grade,NORMAL,1
+C1336,Healthcare,BBB,Investment Grade,NORMAL,1
+C1337,Technology,BBB,Investment Grade,NORMAL,1
+C1338,Manufacturing,BBB,Investment Grade,NORMAL,1
+C1339,Manufacturing,BBB,Investment Grade,NORMAL,1
+C1340,Finance,A,Investment Grade,NORMAL,1
+C1341,Manufacturing,BBB,Investment Grade,NORMAL,1
+C1342,Retail,AAA,Investment Grade,NORMAL,1
+C1343,Finance,AA,Investment Grade,NORMAL,1
+C1345,Healthcare,AA,Investment Grade,NORMAL,1
+C1346,Healthcare,A,Investment Grade,NORMAL,1
+C1347,Manufacturing,A,Investment Grade,NORMAL,1
+C1348,Retail,AA,Investment Grade,NORMAL,1
+C1349,Energy,BBB,Investment Grade,NORMAL,1
+C1350,Technology,BB,Speculative (High Yield),RESTRICTED,1
+C1353,Finance,CCC,Speculative (High Yield),RESTRICTED,1
+C1354,Technology,AAA,Investment Grade,NORMAL,1
+C1355,Retail,B,Speculative (High Yield),RESTRICTED,1
+C1356,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C1357,Finance,A,Investment Grade,NORMAL,1
+C1358,Healthcare,A,Investment Grade,NORMAL,1
+C1359,Technology,A,Investment Grade,NORMAL,1
+C1360,Healthcare,AA,Investment Grade,NORMAL,1
+C1363,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C1365,Energy,BBB,Investment Grade,NORMAL,1
+C1366,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C1367,Energy,BBB,Investment Grade,NORMAL,1
+C1369,Retail,AA,Investment Grade,NORMAL,1
+C1371,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C1374,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C1375,Finance,AAA,Investment Grade,NORMAL,1
+C1376,Finance,A,Investment Grade,NORMAL,1
+C1378,Retail,AA,Investment Grade,NORMAL,1
+C1379,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C1380,Technology,AAA,Investment Grade,NORMAL,1
+C1382,Technology,BBB,Investment Grade,NORMAL,1
+C1383,Finance,AAA,Investment Grade,NORMAL,1
+C1384,Energy,A,Investment Grade,NORMAL,1
+C1385,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C1386,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C1387,Retail,BB,Speculative (High Yield),RESTRICTED,1
+C1388,Finance,A,Investment Grade,NORMAL,1
+C1389,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C1390,Technology,BBB,Investment Grade,NORMAL,1
+C1391,Technology,AA,Investment Grade,NORMAL,1
+C1392,Finance,A,Investment Grade,NORMAL,1
+C1394,Retail,BBB,Investment Grade,NORMAL,1
+C1397,Retail,AAA,Investment Grade,NORMAL,1
+C1399,Technology,BBB,Investment Grade,NORMAL,1
+C1400,Manufacturing,BB,Speculative (High Yield),RESTRICTED,1
+C1402,Finance,BBB,Investment Grade,NORMAL,1
+C1403,Healthcare,CCC,Speculative (High Yield),RESTRICTED,1
+C1404,Energy,BB,Speculative (High Yield),RESTRICTED,1
+C1406,Manufacturing,AAA,Investment Grade,NORMAL,1
+C1407,Energy,AA,Investment Grade,NORMAL,1
+C1408,Energy,A,Investment Grade,NORMAL,1
+C1409,Finance,A,Investment Grade,NORMAL,1
+C1411,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C1412,Finance,A,Investment Grade,NORMAL,1
+C1415,Retail,A,Investment Grade,NORMAL,1
+C1417,Technology,AA,Investment Grade,NORMAL,1
+C1418,Technology,BBB,Investment Grade,NORMAL,1
+C1419,Healthcare,AAA,Investment Grade,NORMAL,1
+C1420,Technology,BBB,Investment Grade,NORMAL,1
+C1421,Retail,B,Speculative (High Yield),RESTRICTED,1
+C1423,Finance,BBB,Investment Grade,WATCHLIST,1
+C1424,Manufacturing,A,Investment Grade,NORMAL,1
+C1425,Healthcare,A,Investment Grade,NORMAL,1
+C1426,Manufacturing,A,Investment Grade,NORMAL,1
+C1427,Finance,BBB,Investment Grade,RESTRICTED,1
+C1430,Energy,BBB,Investment Grade,NORMAL,1
+C1431,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C1434,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C1436,Finance,BBB,Investment Grade,NORMAL,1
+C1437,Retail,BBB,Investment Grade,NORMAL,1
+C1438,Manufacturing,BBB,Investment Grade,WATCHLIST,1
+C1442,Manufacturing,AA,Investment Grade,NORMAL,1
+C1443,Energy,A,Investment Grade,NORMAL,1
+C1444,Manufacturing,BBB,Investment Grade,NORMAL,1
+C1445,Healthcare,AAA,Investment Grade,NORMAL,1
+C1446,Technology,BB,Speculative (High Yield),RESTRICTED,1
+C1447,Energy,BBB,Investment Grade,NORMAL,1
+C1448,Energy,A,Investment Grade,NORMAL,1
+C1450,Finance,A,Investment Grade,NORMAL,1
+C1451,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C1452,Technology,AAA,Investment Grade,NORMAL,1
+C1453,Energy,BBB,Investment Grade,RESTRICTED,1
+C1454,Technology,A,Investment Grade,NORMAL,1
+C1455,Manufacturing,A,Investment Grade,NORMAL,1
+C1456,Technology,AA,Investment Grade,NORMAL,1
+C1458,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C1459,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C1460,Finance,B,Speculative (High Yield),RESTRICTED,1
+C1461,Technology,AA,Investment Grade,NORMAL,1
+C1462,Healthcare,AA,Investment Grade,NORMAL,1
+C1464,Manufacturing,BB,Speculative (High Yield),RESTRICTED,1
+C1465,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C1467,Retail,B,Speculative (High Yield),RESTRICTED,1
+C1468,Healthcare,A,Investment Grade,NORMAL,1
+C1469,Retail,AAA,Investment Grade,NORMAL,1
+C1470,Healthcare,A,Investment Grade,NORMAL,1
+C1471,Manufacturing,AAA,Investment Grade,NORMAL,1
+C1472,Retail,AA,Investment Grade,NORMAL,1
+C1473,Manufacturing,BB,Speculative (High Yield),RESTRICTED,1
+C1474,Technology,A,Investment Grade,NORMAL,1
+C1476,Finance,BBB,Investment Grade,NORMAL,1
+C1477,Technology,AAA,Investment Grade,NORMAL,1
+C1478,Retail,A,Investment Grade,NORMAL,1
+C1479,Healthcare,AA,Investment Grade,NORMAL,1
+C1480,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C1481,Finance,AA,Investment Grade,NORMAL,1
+C1482,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C1483,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C1485,Manufacturing,BBB,Investment Grade,NORMAL,1
+C1486,Technology,A,Investment Grade,NORMAL,1
+C1488,Manufacturing,BBB,Investment Grade,NORMAL,1
+C1489,Healthcare,BBB,Investment Grade,NORMAL,1
+C1490,Technology,AA,Investment Grade,NORMAL,1
+C1491,Retail,AAA,Investment Grade,NORMAL,1
+C1492,Technology,A,Investment Grade,NORMAL,1
+C1493,Retail,BBB,Investment Grade,NORMAL,1
+C1494,Healthcare,BBB,Investment Grade,NORMAL,1
+C1495,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C1496,Healthcare,BBB,Investment Grade,NORMAL,1
+C1498,Manufacturing,BBB,Investment Grade,NORMAL,1
+C1500,Finance,BBB,Investment Grade,NORMAL,1
+C1502,Energy,AAA,Investment Grade,NORMAL,1
+C1505,Finance,AAA,Investment Grade,NORMAL,1
+C1506,Healthcare,A,Investment Grade,NORMAL,1
+C1508,Finance,AA,Investment Grade,NORMAL,1
+C1509,Technology,AA,Investment Grade,NORMAL,1
+C1510,Healthcare,AA,Investment Grade,NORMAL,1
+C1511,Energy,AA,Investment Grade,NORMAL,1
+C1512,Healthcare,BB,Speculative (High Yield),RESTRICTED,1
+C1513,Healthcare,BBB,Investment Grade,NORMAL,1
+C1514,Retail,AA,Investment Grade,NORMAL,1
+C1515,Retail,AA,Investment Grade,NORMAL,1
+C1516,Healthcare,AA,Investment Grade,NORMAL,1
+C1517,Energy,A,Investment Grade,NORMAL,1
+C1519,Finance,B,Speculative (High Yield),RESTRICTED,1
+C1521,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C1522,Healthcare,A,Investment Grade,NORMAL,1
+C1523,Healthcare,A,Investment Grade,NORMAL,1
+C1525,Retail,AAA,Investment Grade,NORMAL,1
+C1526,Energy,BBB,Investment Grade,NORMAL,1
+C1530,Healthcare,AA,Investment Grade,NORMAL,1
+C1532,Technology,BBB,Investment Grade,NORMAL,1
+C1533,Manufacturing,AAA,Investment Grade,NORMAL,1
+C1534,Finance,BBB,Investment Grade,NORMAL,1
+C1535,Manufacturing,BBB,Investment Grade,NORMAL,1
+C1536,Technology,BBB,Investment Grade,NORMAL,1
+C1537,Finance,AA,Investment Grade,NORMAL,1
+C1539,Energy,AA,Investment Grade,NORMAL,1
+C1540,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C1543,Retail,AAA,Investment Grade,NORMAL,1
+C1544,Healthcare,BBB,Investment Grade,NORMAL,1
+C1545,Energy,AAA,Investment Grade,NORMAL,1
+C1547,Energy,BBB,Investment Grade,NORMAL,1
+C1548,Healthcare,A,Investment Grade,NORMAL,1
+C1549,Retail,AA,Investment Grade,NORMAL,1
+C1551,Healthcare,BBB,Investment Grade,NORMAL,1
+C1552,Energy,A,Investment Grade,NORMAL,1
+C1554,Energy,A,Investment Grade,NORMAL,1
+C1555,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C1557,Finance,AA,Investment Grade,NORMAL,1
+C1559,Technology,A,Investment Grade,NORMAL,1
+C1560,Energy,A,Investment Grade,NORMAL,1
+C1561,Manufacturing,BBB,Investment Grade,WATCHLIST,1
+C1562,Retail,B,Speculative (High Yield),RESTRICTED,1
+C1563,Healthcare,A,Investment Grade,NORMAL,1
+C1564,Manufacturing,BBB,Investment Grade,NORMAL,1
+C1565,Retail,AA,Investment Grade,NORMAL,1
+C1567,Energy,AA,Investment Grade,NORMAL,1
+C1570,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C1574,Technology,B,Speculative (High Yield),RESTRICTED,1
+C1576,Manufacturing,AA,Investment Grade,NORMAL,1
+C1577,Technology,BBB,Investment Grade,NORMAL,1
+C1579,Retail,AA,Investment Grade,NORMAL,1
+C1580,Technology,AA,Investment Grade,NORMAL,1
+C1584,Technology,AA,Investment Grade,NORMAL,1
+C1585,Healthcare,AAA,Investment Grade,NORMAL,1
+C1586,Finance,CCC,Speculative (High Yield),RESTRICTED,1
+C1587,Manufacturing,BBB,Investment Grade,NORMAL,1
+C1588,Retail,AA,Investment Grade,NORMAL,1
+C1589,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C1591,Finance,BB,Speculative (High Yield),RESTRICTED,1
+C1592,Technology,A,Investment Grade,NORMAL,1
+C1593,Energy,AAA,Investment Grade,NORMAL,1
+C1594,Manufacturing,A,Investment Grade,NORMAL,1
+C1597,Finance,A,Investment Grade,NORMAL,1
+C1599,Manufacturing,BB,Speculative (High Yield),RESTRICTED,1
+C1600,Technology,CCC,Speculative (High Yield),RESTRICTED,1
+C1602,Energy,AA,Investment Grade,NORMAL,1
+C1603,Finance,AA,Investment Grade,NORMAL,1
+C1604,Energy,AA,Investment Grade,NORMAL,1
+C1605,Retail,B,Speculative (High Yield),RESTRICTED,1
+C1606,Manufacturing,AA,Investment Grade,NORMAL,1
+C1607,Energy,AA,Investment Grade,NORMAL,1
+C1608,Manufacturing,A,Investment Grade,NORMAL,1
+C1609,Finance,AAA,Investment Grade,NORMAL,1
+C1610,Healthcare,BBB,Investment Grade,NORMAL,1
+C1612,Technology,AAA,Investment Grade,NORMAL,1
+C1613,Technology,AAA,Investment Grade,NORMAL,1
+C1614,Technology,AA,Investment Grade,NORMAL,1
+C1615,Technology,AAA,Investment Grade,NORMAL,1
+C1616,Energy,A,Investment Grade,NORMAL,1
+C1617,Energy,AAA,Investment Grade,NORMAL,1
+C1618,Finance,BBB,Investment Grade,NORMAL,1
+C1620,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C1622,Energy,AA,Investment Grade,NORMAL,1
+C1623,Manufacturing,A,Investment Grade,NORMAL,1
+C1626,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C1627,Retail,AAA,Investment Grade,NORMAL,1
+C1629,Technology,BBB,Investment Grade,NORMAL,1
+C1630,Healthcare,AA,Investment Grade,NORMAL,1
+C1631,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C1633,Manufacturing,BBB,Investment Grade,NORMAL,1
+C1634,Manufacturing,AA,Investment Grade,NORMAL,1
+C1635,Energy,AAA,Investment Grade,NORMAL,1
+C1636,Technology,BB,Speculative (High Yield),RESTRICTED,1
+C1638,Technology,A,Investment Grade,NORMAL,1
+C1639,Energy,AA,Investment Grade,NORMAL,1
+C1641,Healthcare,AAA,Investment Grade,NORMAL,1
+C1642,Energy,BBB,Investment Grade,NORMAL,1
+C1644,Retail,AAA,Investment Grade,NORMAL,1
+C1645,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C1646,Healthcare,BBB,Investment Grade,NORMAL,1
+C1647,Manufacturing,A,Investment Grade,NORMAL,1
+C1648,Technology,A,Investment Grade,NORMAL,1
+C1649,Retail,A,Investment Grade,NORMAL,1
+C1650,Technology,BBB,Investment Grade,NORMAL,1
+C1651,Retail,AA,Investment Grade,NORMAL,1
+C1652,Manufacturing,AA,Investment Grade,NORMAL,1
+C1653,Retail,A,Investment Grade,NORMAL,1
+C1654,Energy,B,Speculative (High Yield),RESTRICTED,1
+C1655,Energy,A,Investment Grade,NORMAL,1
+C1656,Energy,A,Investment Grade,NORMAL,1
+C1658,Retail,A,Investment Grade,NORMAL,1
+C1659,Healthcare,BB,Speculative (High Yield),RESTRICTED,1
+C1660,Retail,AAA,Investment Grade,NORMAL,1
+C1662,Energy,BBB,Investment Grade,NORMAL,1
+C1663,Healthcare,AAA,Investment Grade,NORMAL,1
+C1664,Technology,A,Investment Grade,NORMAL,1
+C1665,Finance,AAA,Investment Grade,NORMAL,1
+C1667,Healthcare,AA,Investment Grade,NORMAL,1
+C1668,Retail,AA,Investment Grade,NORMAL,1
+C1670,Technology,AA,Investment Grade,NORMAL,1
+C1671,Manufacturing,BBB,Investment Grade,RESTRICTED,1
+C1672,Retail,BBB,Investment Grade,NORMAL,1
+C1674,Technology,AA,Investment Grade,NORMAL,1
+C1676,Finance,A,Investment Grade,NORMAL,1
+C1677,Manufacturing,A,Investment Grade,NORMAL,1
+C1678,Healthcare,AAA,Investment Grade,NORMAL,1
+C1679,Manufacturing,BBB,Investment Grade,NORMAL,1
+C1680,Healthcare,BBB,Investment Grade,NORMAL,1
+C1681,Finance,BBB,Investment Grade,NORMAL,1
+C1684,Energy,BB,Speculative (High Yield),RESTRICTED,1
+C1685,Healthcare,AAA,Investment Grade,NORMAL,1
+C1686,Energy,AAA,Investment Grade,NORMAL,1
+C1687,Healthcare,A,Investment Grade,NORMAL,1
+C1688,Energy,AAA,Investment Grade,NORMAL,1
+C1692,Energy,AAA,Investment Grade,NORMAL,1
+C1693,Healthcare,AA,Investment Grade,NORMAL,1
+C1694,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C1695,Energy,AAA,Investment Grade,NORMAL,1
+C1696,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C1697,Retail,A,Investment Grade,NORMAL,1
+C1698,Finance,BBB,Investment Grade,NORMAL,1
+C1699,Healthcare,AA,Investment Grade,NORMAL,1
+C1701,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C1703,Finance,AA,Investment Grade,NORMAL,1
+C1704,Finance,AA,Investment Grade,NORMAL,1
+C1706,Finance,AAA,Investment Grade,NORMAL,1
+C1707,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C1708,Technology,BBB,Investment Grade,NORMAL,1
+C1709,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C1710,Energy,AA,Investment Grade,NORMAL,1
+C1711,Manufacturing,BBB,Investment Grade,NORMAL,1
+C1714,Manufacturing,AA,Investment Grade,NORMAL,1
+C1715,Manufacturing,AAA,Investment Grade,NORMAL,1
+C1716,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C1717,Retail,BBB,Investment Grade,NORMAL,1
+C1718,Retail,AA,Investment Grade,NORMAL,1
+C1721,Retail,AA,Investment Grade,NORMAL,1
+C1723,Manufacturing,AA,Investment Grade,NORMAL,1
+C1725,Finance,A,Investment Grade,NORMAL,1
+C1726,Healthcare,AAA,Investment Grade,NORMAL,1
+C1728,Technology,AAA,Investment Grade,NORMAL,1
+C1730,Manufacturing,BBB,Investment Grade,WATCHLIST,1
+C1732,Manufacturing,A,Investment Grade,NORMAL,1
+C1733,Healthcare,AAA,Investment Grade,NORMAL,1
+C1736,Energy,AA,Investment Grade,NORMAL,1
+C1737,Energy,BBB,Investment Grade,NORMAL,1
+C1738,Manufacturing,BBB,Investment Grade,NORMAL,1
+C1740,Energy,AA,Investment Grade,NORMAL,1
+C1742,Technology,AAA,Investment Grade,NORMAL,1
+C1744,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C1745,Manufacturing,A,Investment Grade,NORMAL,1
+C1746,Healthcare,AA,Investment Grade,NORMAL,1
+C1747,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C1748,Retail,AAA,Investment Grade,NORMAL,1
+C1750,Finance,AA,Investment Grade,NORMAL,1
+C1751,Manufacturing,AA,Investment Grade,NORMAL,1
+C1753,Manufacturing,AAA,Investment Grade,NORMAL,1
+C1754,Technology,BB,Speculative (High Yield),RESTRICTED,1
+C1755,Technology,A,Investment Grade,NORMAL,1
+C1758,Manufacturing,AA,Investment Grade,NORMAL,1
+C1759,Retail,AAA,Investment Grade,NORMAL,1
+C1760,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C1761,Healthcare,A,Investment Grade,NORMAL,1
+C1762,Manufacturing,A,Investment Grade,NORMAL,1
+C1763,Technology,AA,Investment Grade,NORMAL,1
+C1764,Finance,AA,Investment Grade,NORMAL,1
+C1765,Technology,A,Investment Grade,NORMAL,1
+C1767,Healthcare,BBB,Investment Grade,WATCHLIST,1
+C1769,Healthcare,BBB,Investment Grade,WATCHLIST,1
+C1770,Energy,A,Investment Grade,NORMAL,1
+C1771,Healthcare,AAA,Investment Grade,NORMAL,1
+C1772,Finance,AA,Investment Grade,NORMAL,1
+C1775,Retail,BBB,Investment Grade,WATCHLIST,1
+C1776,Manufacturing,AA,Investment Grade,NORMAL,1
+C1777,Manufacturing,AA,Investment Grade,NORMAL,1
+C1779,Manufacturing,BBB,Investment Grade,NORMAL,1
+C1782,Retail,BBB,Investment Grade,NORMAL,1
+C1784,Energy,BBB,Investment Grade,NORMAL,1
+C1786,Technology,BB,Speculative (High Yield),RESTRICTED,1
+C1787,Energy,AA,Investment Grade,NORMAL,1
+C1790,Technology,A,Investment Grade,NORMAL,1
+C1791,Energy,BBB,Investment Grade,NORMAL,1
+C1792,Retail,BBB,Investment Grade,NORMAL,1
+C1793,Healthcare,AA,Investment Grade,NORMAL,1
+C1798,Manufacturing,A,Investment Grade,NORMAL,1
+C1799,Healthcare,AA,Investment Grade,NORMAL,1
+C1801,Finance,BBB,Investment Grade,NORMAL,1
+C1802,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C1803,Retail,AA,Investment Grade,NORMAL,1
+C1805,Manufacturing,A,Investment Grade,NORMAL,1
+C1806,Retail,AAA,Investment Grade,NORMAL,1
+C1808,Healthcare,AAA,Investment Grade,NORMAL,1
+C1809,Healthcare,BBB,Investment Grade,NORMAL,1
+C1810,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C1812,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C1814,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C1815,Technology,BBB,Investment Grade,NORMAL,1
+C1816,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C1817,Energy,AA,Investment Grade,NORMAL,1
+C1818,Finance,CCC,Speculative (High Yield),RESTRICTED,1
+C1819,Manufacturing,A,Investment Grade,NORMAL,1
+C1821,Retail,A,Investment Grade,NORMAL,1
+C1822,Technology,A,Investment Grade,NORMAL,1
+C1823,Manufacturing,AAA,Investment Grade,NORMAL,1
+C1824,Energy,AAA,Investment Grade,NORMAL,1
+C1826,Finance,AAA,Investment Grade,NORMAL,1
+C1827,Energy,AA,Investment Grade,NORMAL,1
+C1829,Technology,A,Investment Grade,NORMAL,1
+C1830,Retail,A,Investment Grade,NORMAL,1
+C1831,Technology,A,Investment Grade,NORMAL,1
+C1832,Finance,CCC,Speculative (High Yield),RESTRICTED,1
+C1833,Energy,A,Investment Grade,NORMAL,1
+C1835,Technology,A,Investment Grade,NORMAL,1
+C1837,Finance,A,Investment Grade,NORMAL,1
+C1840,Technology,AAA,Investment Grade,NORMAL,1
+C1841,Technology,AAA,Investment Grade,NORMAL,1
+C1843,Finance,AAA,Investment Grade,NORMAL,1
+C1847,Finance,BBB,Investment Grade,NORMAL,1
+C1848,Energy,BBB,Investment Grade,NORMAL,1
+C1852,Technology,A,Investment Grade,NORMAL,1
+C1854,Healthcare,AAA,Investment Grade,NORMAL,1
+C1855,Healthcare,CCC,Speculative (High Yield),RESTRICTED,1
+C1856,Technology,BBB,Investment Grade,RESTRICTED,1
+C1857,Energy,A,Investment Grade,NORMAL,1
+C1858,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C1859,Technology,AAA,Investment Grade,NORMAL,1
+C1860,Energy,B,Speculative (High Yield),RESTRICTED,1
+C1861,Healthcare,AA,Investment Grade,NORMAL,1
+C1862,Manufacturing,AA,Investment Grade,NORMAL,1
+C1864,Finance,AA,Investment Grade,NORMAL,1
+C1865,Energy,A,Investment Grade,NORMAL,1
+C1866,Finance,A,Investment Grade,NORMAL,1
+C1867,Healthcare,AA,Investment Grade,NORMAL,1
+C1868,Technology,AAA,Investment Grade,NORMAL,1
+C1869,Finance,BBB,Investment Grade,NORMAL,1
+C1870,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C1871,Finance,BBB,Investment Grade,NORMAL,1
+C1873,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C1874,Retail,B,Speculative (High Yield),RESTRICTED,1
+C1875,Manufacturing,AAA,Investment Grade,NORMAL,1
+C1878,Technology,AA,Investment Grade,NORMAL,1
+C1880,Retail,B,Speculative (High Yield),RESTRICTED,1
+C1881,Retail,BBB,Investment Grade,NORMAL,1
+C1882,Technology,AA,Investment Grade,NORMAL,1
+C1883,Finance,AA,Investment Grade,NORMAL,1
+C1885,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C1886,Retail,AAA,Investment Grade,NORMAL,1
+C1887,Finance,AA,Investment Grade,NORMAL,1
+C1888,Finance,AAA,Investment Grade,NORMAL,1
+C1889,Retail,BBB,Investment Grade,NORMAL,1
+C1890,Retail,BBB,Investment Grade,NORMAL,1
+C1891,Finance,A,Investment Grade,NORMAL,1
+C1892,Energy,AA,Investment Grade,NORMAL,1
+C1893,Manufacturing,AAA,Investment Grade,NORMAL,1
+C1894,Finance,CCC,Speculative (High Yield),RESTRICTED,1
+C1897,Manufacturing,BBB,Investment Grade,NORMAL,1
+C1898,Healthcare,AA,Investment Grade,NORMAL,1
+C1899,Retail,AA,Investment Grade,NORMAL,1
+C1900,Finance,A,Investment Grade,NORMAL,1
+C1902,Manufacturing,A,Investment Grade,NORMAL,1
+C1903,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C1906,Healthcare,BBB,Investment Grade,NORMAL,1
+C1908,Energy,BBB,Investment Grade,NORMAL,1
+C1911,Healthcare,AA,Investment Grade,NORMAL,1
+C1913,Healthcare,A,Investment Grade,NORMAL,1
+C1915,Manufacturing,A,Investment Grade,NORMAL,1
+C1916,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C1917,Manufacturing,BBB,Investment Grade,NORMAL,1
+C1918,Manufacturing,BBB,Investment Grade,WATCHLIST,1
+C1919,Retail,BBB,Investment Grade,NORMAL,1
+C1920,Healthcare,AAA,Investment Grade,NORMAL,1
+C1921,Retail,AA,Investment Grade,NORMAL,1
+C1922,Finance,AA,Investment Grade,NORMAL,1
+C1923,Manufacturing,BBB,Investment Grade,WATCHLIST,1
+C1924,Manufacturing,AA,Investment Grade,NORMAL,1
+C1925,Energy,AA,Investment Grade,NORMAL,1
+C1926,Finance,AAA,Investment Grade,NORMAL,1
+C1927,Manufacturing,AA,Investment Grade,NORMAL,1
+C1928,Healthcare,AA,Investment Grade,NORMAL,1
+C1929,Technology,A,Investment Grade,NORMAL,1
+C1931,Retail,BBB,Investment Grade,NORMAL,1
+C1932,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C1934,Healthcare,A,Investment Grade,NORMAL,1
+C1940,Technology,AAA,Investment Grade,NORMAL,1
+C1941,Healthcare,A,Investment Grade,NORMAL,1
+C1942,Retail,AA,Investment Grade,NORMAL,1
+C1943,Finance,AAA,Investment Grade,NORMAL,1
+C1944,Healthcare,A,Investment Grade,NORMAL,1
+C1946,Finance,BBB,Investment Grade,NORMAL,1
+C1947,Technology,AAA,Investment Grade,NORMAL,1
+C1949,Finance,B,Speculative (High Yield),RESTRICTED,1
+C1950,Manufacturing,AAA,Investment Grade,NORMAL,1
+C1951,Healthcare,AA,Investment Grade,NORMAL,1
+C1952,Finance,BBB,Investment Grade,NORMAL,1
+C1954,Manufacturing,AA,Investment Grade,NORMAL,1
+C1956,Finance,BBB,Investment Grade,NORMAL,1
+C1957,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C1959,Retail,BBB,Investment Grade,NORMAL,1
+C1960,Finance,AA,Investment Grade,NORMAL,1
+C1963,Healthcare,AA,Investment Grade,NORMAL,1
+C1965,Energy,AA,Investment Grade,NORMAL,1
+C1967,Technology,B,Speculative (High Yield),RESTRICTED,1
+C1969,Retail,AA,Investment Grade,NORMAL,1
+C1971,Finance,A,Investment Grade,NORMAL,1
+C1972,Finance,A,Investment Grade,NORMAL,1
+C1973,Energy,AA,Investment Grade,NORMAL,1
+C1974,Energy,AAA,Investment Grade,NORMAL,1
+C1975,Technology,AA,Investment Grade,NORMAL,1
+C1976,Technology,BBB,Investment Grade,NORMAL,1
+C1977,Technology,BBB,Investment Grade,WATCHLIST,1
+C1978,Retail,BBB,Investment Grade,NORMAL,1
+C1979,Manufacturing,BBB,Investment Grade,NORMAL,1
+C1980,Energy,B,Speculative (High Yield),RESTRICTED,1
+C1984,Retail,A,Investment Grade,NORMAL,1
+C1985,Energy,AAA,Investment Grade,NORMAL,1
+C1987,Healthcare,BBB,Investment Grade,NORMAL,1
+C1989,Technology,AA,Investment Grade,NORMAL,1
+C1990,Healthcare,BBB,Investment Grade,NORMAL,1
+C1992,Energy,B,Speculative (High Yield),RESTRICTED,1
+C1993,Healthcare,BB,Speculative (High Yield),RESTRICTED,1
+C1994,Retail,BBB,Investment Grade,NORMAL,1
+C1995,Energy,BBB,Investment Grade,NORMAL,1
+C1996,Retail,BB,Speculative (High Yield),RESTRICTED,1
+C1998,Manufacturing,AAA,Investment Grade,NORMAL,1
+C1999,Healthcare,BBB,Investment Grade,NORMAL,1
+C2000,Finance,BBB,Investment Grade,NORMAL,1
+C2001,Manufacturing,BBB,Investment Grade,NORMAL,1
+C2003,Finance,BBB,Investment Grade,WATCHLIST,1
+C2004,Manufacturing,AAA,Investment Grade,NORMAL,1
+C2005,Technology,A,Investment Grade,NORMAL,1
+C2006,Healthcare,A,Investment Grade,NORMAL,1
+C2009,Retail,AA,Investment Grade,NORMAL,1
+C2010,Technology,BBB,Investment Grade,NORMAL,1
+C2012,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C2014,Finance,AA,Investment Grade,NORMAL,1
+C2015,Finance,AAA,Investment Grade,NORMAL,1
+C2016,Finance,BBB,Investment Grade,NORMAL,1
+C2018,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C2019,Finance,BB,Speculative (High Yield),RESTRICTED,1
+C2020,Healthcare,A,Investment Grade,NORMAL,1
+C2021,Finance,A,Investment Grade,NORMAL,1
+C2022,Energy,BBB,Investment Grade,NORMAL,1
+C2023,Energy,B,Speculative (High Yield),RESTRICTED,1
+C2025,Technology,B,Speculative (High Yield),RESTRICTED,1
+C2026,Energy,BBB,Investment Grade,NORMAL,1
+C2029,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C2030,Retail,AA,Investment Grade,NORMAL,1
+C2032,Finance,AA,Investment Grade,NORMAL,1
+C2033,Healthcare,BB,Speculative (High Yield),RESTRICTED,1
+C2034,Manufacturing,AA,Investment Grade,NORMAL,1
+C2035,Energy,BBB,Investment Grade,NORMAL,1
+C2037,Finance,BBB,Investment Grade,NORMAL,1
+C2038,Technology,AAA,Investment Grade,NORMAL,1
+C2040,Technology,AA,Investment Grade,NORMAL,1
+C2041,Healthcare,BBB,Investment Grade,NORMAL,1
+C2042,Finance,AA,Investment Grade,NORMAL,1
+C2045,Retail,AA,Investment Grade,NORMAL,1
+C2048,Manufacturing,AAA,Investment Grade,NORMAL,1
+C2050,Technology,B,Speculative (High Yield),RESTRICTED,1
+C2051,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C2053,Finance,AA,Investment Grade,NORMAL,1
+C2055,Energy,BBB,Investment Grade,NORMAL,1
+C2056,Retail,BBB,Investment Grade,NORMAL,1
+C2057,Technology,B,Speculative (High Yield),RESTRICTED,1
+C2058,Manufacturing,AAA,Investment Grade,NORMAL,1
+C2059,Technology,AAA,Investment Grade,NORMAL,1
+C2060,Retail,A,Investment Grade,NORMAL,1
+C2061,Technology,A,Investment Grade,NORMAL,1
+C2062,Finance,AA,Investment Grade,NORMAL,1
+C2065,Healthcare,BBB,Investment Grade,NORMAL,1
+C2066,Healthcare,BBB,Investment Grade,NORMAL,1
+C2067,Retail,BBB,Investment Grade,WATCHLIST,1
+C2069,Healthcare,AA,Investment Grade,NORMAL,1
+C2070,Healthcare,AAA,Investment Grade,NORMAL,1
+C2071,Manufacturing,A,Investment Grade,NORMAL,1
+C2072,Retail,B,Speculative (High Yield),RESTRICTED,1
+C2073,Finance,BBB,Investment Grade,NORMAL,1
+C2074,Finance,BBB,Investment Grade,WATCHLIST,1
+C2076,Manufacturing,AAA,Investment Grade,NORMAL,1
+C2078,Energy,BBB,Investment Grade,NORMAL,1
+C2079,Energy,AAA,Investment Grade,NORMAL,1
+C2081,Energy,AAA,Investment Grade,NORMAL,1
+C2082,Healthcare,AAA,Investment Grade,NORMAL,1
+C2083,Finance,B,Speculative (High Yield),RESTRICTED,1
+C2085,Energy,BBB,Investment Grade,NORMAL,1
+C2086,Energy,A,Investment Grade,NORMAL,1
+C2088,Technology,AA,Investment Grade,NORMAL,1
+C2090,Healthcare,A,Investment Grade,NORMAL,1
+C2093,Retail,AAA,Investment Grade,NORMAL,1
+C2094,Healthcare,AA,Investment Grade,NORMAL,1
+C2095,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C2098,Healthcare,AAA,Investment Grade,NORMAL,1
+C2099,Energy,BB,Speculative (High Yield),RESTRICTED,1
+C2100,Manufacturing,AAA,Investment Grade,NORMAL,1
+C2101,Finance,A,Investment Grade,NORMAL,1
+C2102,Energy,AAA,Investment Grade,NORMAL,1
+C2103,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C2105,Energy,AA,Investment Grade,NORMAL,1
+C2106,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C2107,Manufacturing,AA,Investment Grade,NORMAL,1
+C2108,Manufacturing,AAA,Investment Grade,NORMAL,1
+C2109,Finance,A,Investment Grade,NORMAL,1
+C2111,Healthcare,A,Investment Grade,NORMAL,1
+C2112,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C2113,Retail,AAA,Investment Grade,NORMAL,1
+C2114,Manufacturing,BBB,Investment Grade,NORMAL,1
+C2115,Retail,B,Speculative (High Yield),RESTRICTED,1
+C2118,Energy,B,Speculative (High Yield),RESTRICTED,1
+C2119,Finance,AA,Investment Grade,NORMAL,1
+C2120,Retail,AA,Investment Grade,NORMAL,1
+C2121,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C2124,Technology,A,Investment Grade,NORMAL,1
+C2125,Finance,AA,Investment Grade,NORMAL,1
+C2127,Retail,A,Investment Grade,NORMAL,1
+C2129,Retail,AA,Investment Grade,NORMAL,1
+C2130,Manufacturing,A,Investment Grade,NORMAL,1
+C2131,Manufacturing,BBB,Investment Grade,NORMAL,1
+C2132,Retail,BBB,Investment Grade,NORMAL,1
+C2134,Manufacturing,AA,Investment Grade,NORMAL,1
+C2136,Technology,AA,Investment Grade,NORMAL,1
+C2139,Healthcare,BBB,Investment Grade,NORMAL,1
+C2140,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C2141,Healthcare,BBB,Investment Grade,NORMAL,1
+C2142,Retail,BBB,Investment Grade,NORMAL,1
+C2144,Energy,B,Speculative (High Yield),RESTRICTED,1
+C2145,Manufacturing,BBB,Investment Grade,NORMAL,1
+C2146,Healthcare,AA,Investment Grade,NORMAL,1
+C2147,Technology,AA,Investment Grade,NORMAL,1
+C2148,Technology,AA,Investment Grade,NORMAL,1
+C2149,Retail,AA,Investment Grade,NORMAL,1
+C2150,Healthcare,AA,Investment Grade,NORMAL,1
+C2151,Healthcare,A,Investment Grade,NORMAL,1
+C2152,Technology,BB,Speculative (High Yield),RESTRICTED,1
+C2153,Technology,BBB,Investment Grade,NORMAL,1
+C2156,Energy,BBB,Investment Grade,NORMAL,1
+C2157,Retail,AAA,Investment Grade,NORMAL,1
+C2159,Energy,AA,Investment Grade,NORMAL,1
+C2160,Finance,AA,Investment Grade,NORMAL,1
+C2161,Healthcare,AAA,Investment Grade,NORMAL,1
+C2162,Energy,BBB,Investment Grade,NORMAL,1
+C2163,Finance,A,Investment Grade,NORMAL,1
+C2164,Manufacturing,BB,Speculative (High Yield),RESTRICTED,1
+C2165,Finance,BBB,Investment Grade,NORMAL,1
+C2166,Energy,AA,Investment Grade,NORMAL,1
+C2167,Healthcare,BBB,Investment Grade,NORMAL,1
+C2170,Technology,AAA,Investment Grade,NORMAL,1
+C2173,Energy,A,Investment Grade,NORMAL,1
+C2176,Technology,BBB,Investment Grade,NORMAL,1
+C2177,Manufacturing,AAA,Investment Grade,NORMAL,1
+C2178,Finance,B,Speculative (High Yield),RESTRICTED,1
+C2179,Finance,B,Speculative (High Yield),RESTRICTED,1
+C2180,Energy,B,Speculative (High Yield),RESTRICTED,1
+C2182,Retail,AAA,Investment Grade,NORMAL,1
+C2183,Technology,AAA,Investment Grade,NORMAL,1
+C2184,Retail,AA,Investment Grade,NORMAL,1
+C2185,Retail,AA,Investment Grade,NORMAL,1
+C2186,Technology,AAA,Investment Grade,NORMAL,1
+C2187,Energy,A,Investment Grade,NORMAL,1
+C2190,Retail,BBB,Investment Grade,NORMAL,1
+C2191,Energy,BBB,Investment Grade,WATCHLIST,1
+C2192,Manufacturing,CCC,Speculative (High Yield),RESTRICTED,1
+C2194,Retail,A,Investment Grade,NORMAL,1
+C2197,Retail,BBB,Investment Grade,NORMAL,1
+C2198,Energy,A,Investment Grade,NORMAL,1
+C2199,Healthcare,AAA,Investment Grade,NORMAL,1
+C2200,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C2202,Technology,BBB,Investment Grade,NORMAL,1
+C2203,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C2204,Healthcare,AA,Investment Grade,NORMAL,1
+C2205,Finance,BBB,Investment Grade,NORMAL,1
+C2206,Retail,CCC,Speculative (High Yield),RESTRICTED,1
+C2207,Technology,A,Investment Grade,NORMAL,1
+C2209,Finance,BBB,Investment Grade,NORMAL,1
+C2210,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C2211,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C2212,Healthcare,A,Investment Grade,NORMAL,1
+C2213,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C2214,Manufacturing,AA,Investment Grade,NORMAL,1
+C2215,Energy,BBB,Investment Grade,NORMAL,1
+C2216,Healthcare,AAA,Investment Grade,NORMAL,1
+C2217,Healthcare,A,Investment Grade,NORMAL,1
+C2219,Manufacturing,AAA,Investment Grade,NORMAL,1
+C2220,Energy,B,Speculative (High Yield),RESTRICTED,1
+C2221,Manufacturing,AA,Investment Grade,NORMAL,1
+C2222,Finance,A,Investment Grade,NORMAL,1
+C2223,Healthcare,AA,Investment Grade,NORMAL,1
+C2225,Retail,A,Investment Grade,NORMAL,1
+C2226,Retail,A,Investment Grade,NORMAL,1
+C2227,Healthcare,BBB,Investment Grade,WATCHLIST,1
+C2229,Finance,A,Investment Grade,NORMAL,1
+C2230,Retail,BB,Speculative (High Yield),RESTRICTED,1
+C2231,Retail,BBB,Investment Grade,NORMAL,1
+C2232,Healthcare,BBB,Investment Grade,WATCHLIST,1
+C2233,Finance,BB,Speculative (High Yield),RESTRICTED,1
+C2234,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C2235,Retail,AAA,Investment Grade,NORMAL,1
+C2236,Finance,BBB,Investment Grade,NORMAL,1
+C2237,Healthcare,BBB,Investment Grade,WATCHLIST,1
+C2241,Retail,AAA,Investment Grade,NORMAL,1
+C2242,Manufacturing,BBB,Investment Grade,WATCHLIST,1
+C2244,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C2245,Finance,AAA,Investment Grade,NORMAL,1
+C2246,Energy,AAA,Investment Grade,NORMAL,1
+C2248,Technology,BBB,Investment Grade,NORMAL,1
+C2249,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C2251,Energy,AA,Investment Grade,NORMAL,1
+C2252,Healthcare,A,Investment Grade,NORMAL,1
+C2253,Manufacturing,BBB,Investment Grade,NORMAL,1
+C2254,Healthcare,A,Investment Grade,NORMAL,1
+C2255,Technology,AAA,Investment Grade,NORMAL,1
+C2256,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C2258,Technology,AA,Investment Grade,NORMAL,1
+C2259,Retail,AA,Investment Grade,NORMAL,1
+C2261,Finance,B,Speculative (High Yield),RESTRICTED,1
+C2263,Retail,B,Speculative (High Yield),RESTRICTED,1
+C2265,Healthcare,AA,Investment Grade,NORMAL,1
+C2266,Technology,AAA,Investment Grade,NORMAL,1
+C2268,Technology,B,Speculative (High Yield),RESTRICTED,1
+C2270,Retail,AA,Investment Grade,NORMAL,1
+C2272,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C2274,Finance,AA,Investment Grade,NORMAL,1
+C2276,Retail,BB,Speculative (High Yield),RESTRICTED,1
+C2277,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C2278,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C2279,Energy,A,Investment Grade,NORMAL,1
+C2283,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C2284,Retail,B,Speculative (High Yield),RESTRICTED,1
+C2285,Finance,AAA,Investment Grade,NORMAL,1
+C2287,Manufacturing,BB,Speculative (High Yield),RESTRICTED,1
+C2288,Technology,AAA,Investment Grade,NORMAL,1
+C2289,Healthcare,AA,Investment Grade,NORMAL,1
+C2290,Healthcare,A,Investment Grade,NORMAL,1
+C2291,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C2292,Finance,B,Speculative (High Yield),RESTRICTED,1
+C2293,Energy,BBB,Investment Grade,NORMAL,1
+C2298,Manufacturing,AAA,Investment Grade,NORMAL,1
+C2299,Healthcare,BBB,Investment Grade,NORMAL,1
+C2301,Technology,BB,Speculative (High Yield),RESTRICTED,1
+C2302,Finance,A,Investment Grade,NORMAL,1
+C2303,Energy,BBB,Investment Grade,NORMAL,1
+C2304,Manufacturing,BBB,Investment Grade,NORMAL,1
+C2305,Retail,AA,Investment Grade,NORMAL,1
+C2306,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C2307,Finance,AA,Investment Grade,NORMAL,1
+C2308,Finance,CCC,Speculative (High Yield),RESTRICTED,1
+C2309,Healthcare,BBB,Investment Grade,NORMAL,1
+C2310,Technology,AA,Investment Grade,NORMAL,1
+C2311,Retail,A,Investment Grade,NORMAL,1
+C2312,Healthcare,AA,Investment Grade,NORMAL,1
+C2314,Manufacturing,AAA,Investment Grade,NORMAL,1
+C2315,Manufacturing,AA,Investment Grade,NORMAL,1
+C2316,Manufacturing,AA,Investment Grade,NORMAL,1
+C2317,Technology,BBB,Investment Grade,NORMAL,1
+C2318,Retail,AA,Investment Grade,NORMAL,1
+C2319,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C2320,Technology,BBB,Investment Grade,NORMAL,1
+C2322,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C2323,Finance,A,Investment Grade,NORMAL,1
+C2324,Energy,AA,Investment Grade,NORMAL,1
+C2325,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C2326,Retail,A,Investment Grade,NORMAL,1
+C2328,Manufacturing,BBB,Investment Grade,NORMAL,1
+C2329,Energy,BB,Speculative (High Yield),RESTRICTED,1
+C2330,Energy,BBB,Investment Grade,NORMAL,1
+C2334,Finance,A,Investment Grade,NORMAL,1
+C2335,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C2337,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C2338,Healthcare,BBB,Investment Grade,NORMAL,1
+C2339,Finance,A,Investment Grade,NORMAL,1
+C2340,Finance,A,Investment Grade,NORMAL,1
+C2342,Manufacturing,A,Investment Grade,NORMAL,1
+C2343,Energy,B,Speculative (High Yield),RESTRICTED,1
+C2344,Retail,A,Investment Grade,NORMAL,1
+C2346,Manufacturing,AAA,Investment Grade,NORMAL,1
+C2349,Technology,BBB,Investment Grade,WATCHLIST,1
+C2350,Manufacturing,AA,Investment Grade,NORMAL,1
+C2352,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C2355,Manufacturing,A,Investment Grade,NORMAL,1
+C2356,Technology,AAA,Investment Grade,NORMAL,1
+C2357,Finance,AA,Investment Grade,NORMAL,1
+C2359,Energy,AAA,Investment Grade,NORMAL,1
+C2361,Healthcare,BBB,Investment Grade,NORMAL,1
+C2362,Technology,A,Investment Grade,NORMAL,1
+C2364,Finance,A,Investment Grade,NORMAL,1
+C2365,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C2366,Energy,AAA,Investment Grade,NORMAL,1
+C2367,Retail,AAA,Investment Grade,NORMAL,1
+C2368,Finance,BBB,Investment Grade,NORMAL,1
+C2369,Technology,BB,Speculative (High Yield),RESTRICTED,1
+C2370,Energy,BBB,Investment Grade,NORMAL,1
+C2371,Energy,AA,Investment Grade,NORMAL,1
+C2372,Energy,A,Investment Grade,NORMAL,1
+C2373,Energy,CCC,Speculative (High Yield),RESTRICTED,1
+C2374,Finance,B,Speculative (High Yield),RESTRICTED,1
+C2375,Finance,B,Speculative (High Yield),RESTRICTED,1
+C2376,Technology,A,Investment Grade,NORMAL,1
+C2378,Retail,A,Investment Grade,NORMAL,1
+C2380,Manufacturing,BBB,Investment Grade,NORMAL,1
+C2381,Retail,AAA,Investment Grade,NORMAL,1
+C2383,Retail,BBB,Investment Grade,NORMAL,1
+C2384,Healthcare,AAA,Investment Grade,NORMAL,1
+C2386,Finance,BBB,Investment Grade,NORMAL,1
+C2388,Retail,AA,Investment Grade,NORMAL,1
+C2390,Retail,BBB,Investment Grade,NORMAL,1
+C2392,Healthcare,A,Investment Grade,NORMAL,1
+C2393,Finance,A,Investment Grade,NORMAL,1
+C2395,Energy,AAA,Investment Grade,NORMAL,1
+C2397,Healthcare,BB,Speculative (High Yield),RESTRICTED,1
+C2398,Finance,AA,Investment Grade,NORMAL,1
+C2399,Energy,BBB,Investment Grade,NORMAL,1
+C2400,Energy,A,Investment Grade,NORMAL,1
+C2401,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C2402,Technology,CCC,Speculative (High Yield),RESTRICTED,1
+C2403,Energy,A,Investment Grade,NORMAL,1
+C2405,Energy,BB,Speculative (High Yield),RESTRICTED,1
+C2406,Finance,AA,Investment Grade,NORMAL,1
+C2407,Retail,BBB,Investment Grade,NORMAL,1
+C2408,Technology,A,Investment Grade,NORMAL,1
+C2410,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C2411,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C2412,Retail,AA,Investment Grade,NORMAL,1
+C2413,Retail,AAA,Investment Grade,NORMAL,1
+C2414,Retail,A,Investment Grade,NORMAL,1
+C2415,Finance,AA,Investment Grade,NORMAL,1
+C2416,Energy,AA,Investment Grade,NORMAL,1
+C2420,Healthcare,AAA,Investment Grade,NORMAL,1
+C2423,Manufacturing,BBB,Investment Grade,NORMAL,1
+C2424,Technology,AA,Investment Grade,NORMAL,1
+C2426,Finance,AAA,Investment Grade,NORMAL,1
+C2427,Retail,AA,Investment Grade,NORMAL,1
+C2428,Healthcare,A,Investment Grade,NORMAL,1
+C2429,Energy,A,Investment Grade,NORMAL,1
+C2431,Manufacturing,AA,Investment Grade,NORMAL,1
+C2432,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C2433,Healthcare,A,Investment Grade,NORMAL,1
+C2435,Healthcare,AA,Investment Grade,NORMAL,1
+C2436,Energy,AA,Investment Grade,NORMAL,1
+C2437,Finance,AA,Investment Grade,NORMAL,1
+C2438,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C2439,Healthcare,AA,Investment Grade,NORMAL,1
+C2441,Retail,AAA,Investment Grade,NORMAL,1
+C2442,Finance,AA,Investment Grade,NORMAL,1
+C2443,Energy,A,Investment Grade,NORMAL,1
+C2446,Manufacturing,A,Investment Grade,NORMAL,1
+C2451,Technology,AAA,Investment Grade,NORMAL,1
+C2453,Retail,AAA,Investment Grade,NORMAL,1
+C2454,Technology,A,Investment Grade,NORMAL,1
+C2457,Healthcare,BBB,Investment Grade,NORMAL,1
+C2459,Technology,AA,Investment Grade,NORMAL,1
+C2460,Energy,AAA,Investment Grade,NORMAL,1
+C2461,Manufacturing,BB,Speculative (High Yield),RESTRICTED,1
+C2462,Retail,AAA,Investment Grade,NORMAL,1
+C2465,Retail,BBB,Investment Grade,NORMAL,1
+C2466,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C2467,Manufacturing,BBB,Investment Grade,NORMAL,1
+C2468,Technology,AAA,Investment Grade,NORMAL,1
+C2469,Finance,AA,Investment Grade,NORMAL,1
+C2471,Manufacturing,CCC,Speculative (High Yield),RESTRICTED,1
+C2472,Energy,AA,Investment Grade,NORMAL,1
+C2473,Healthcare,A,Investment Grade,NORMAL,1
+C2474,Retail,CCC,Speculative (High Yield),RESTRICTED,1
+C2475,Retail,AAA,Investment Grade,NORMAL,1
+C2476,Manufacturing,AA,Investment Grade,NORMAL,1
+C2478,Healthcare,BBB,Investment Grade,NORMAL,1
+C2481,Finance,B,Speculative (High Yield),RESTRICTED,1
+C2482,Finance,BBB,Investment Grade,NORMAL,1
+C2483,Manufacturing,BB,Speculative (High Yield),RESTRICTED,1
+C2484,Healthcare,BBB,Investment Grade,NORMAL,1
+C2485,Energy,AAA,Investment Grade,NORMAL,1
+C2486,Technology,CCC,Speculative (High Yield),RESTRICTED,1
+C2488,Finance,AA,Investment Grade,NORMAL,1
+C2489,Healthcare,AAA,Investment Grade,NORMAL,1
+C2490,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C2491,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C2492,Retail,AA,Investment Grade,NORMAL,1
+C2493,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C2494,Healthcare,BBB,Investment Grade,NORMAL,1
+C2495,Energy,B,Speculative (High Yield),RESTRICTED,1
+C2497,Energy,AAA,Investment Grade,NORMAL,1
+C2498,Finance,BBB,Investment Grade,NORMAL,1
+C2499,Finance,CCC,Speculative (High Yield),RESTRICTED,1
+C2500,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C2501,Healthcare,AAA,Investment Grade,NORMAL,1
+C2504,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C2505,Retail,A,Investment Grade,NORMAL,1
+C2506,Technology,B,Speculative (High Yield),RESTRICTED,1
+C2507,Technology,A,Investment Grade,NORMAL,1
+C2508,Technology,A,Investment Grade,NORMAL,1
+C2509,Technology,AA,Investment Grade,NORMAL,1
+C2511,Energy,AA,Investment Grade,NORMAL,1
+C2512,Energy,A,Investment Grade,NORMAL,1
+C2513,Energy,AA,Investment Grade,NORMAL,1
+C2514,Finance,AAA,Investment Grade,NORMAL,1
+C2516,Retail,AA,Investment Grade,NORMAL,1
+C2517,Technology,A,Investment Grade,NORMAL,1
+C2518,Technology,AA,Investment Grade,NORMAL,1
+C2519,Finance,A,Investment Grade,NORMAL,1
+C2520,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C2522,Retail,BBB,Investment Grade,NORMAL,1
+C2524,Finance,A,Investment Grade,NORMAL,1
+C2525,Healthcare,AA,Investment Grade,NORMAL,1
+C2526,Technology,AA,Investment Grade,NORMAL,1
+C2528,Energy,CCC,Speculative (High Yield),RESTRICTED,1
+C2529,Finance,AA,Investment Grade,NORMAL,1
+C2532,Manufacturing,AA,Investment Grade,NORMAL,1
+C2533,Finance,A,Investment Grade,NORMAL,1
+C2534,Finance,A,Investment Grade,NORMAL,1
+C2535,Manufacturing,AAA,Investment Grade,NORMAL,1
+C2536,Energy,AA,Investment Grade,NORMAL,1
+C2537,Technology,AA,Investment Grade,NORMAL,1
+C2538,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C2539,Healthcare,AAA,Investment Grade,NORMAL,1
+C2540,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C2541,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C2542,Healthcare,BBB,Investment Grade,NORMAL,1
+C2543,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C2544,Finance,A,Investment Grade,NORMAL,1
+C2547,Finance,A,Investment Grade,NORMAL,1
+C2548,Healthcare,A,Investment Grade,NORMAL,1
+C2551,Technology,B,Speculative (High Yield),RESTRICTED,1
+C2552,Finance,BBB,Investment Grade,NORMAL,1
+C2553,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C2555,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C2556,Finance,A,Investment Grade,NORMAL,1
+C2557,Technology,AAA,Investment Grade,NORMAL,1
+C2558,Manufacturing,BBB,Investment Grade,NORMAL,1
+C2560,Retail,AA,Investment Grade,NORMAL,1
+C2562,Technology,AAA,Investment Grade,NORMAL,1
+C2563,Healthcare,AA,Investment Grade,NORMAL,1
+C2564,Healthcare,AA,Investment Grade,NORMAL,1
+C2565,Manufacturing,AA,Investment Grade,NORMAL,1
+C2566,Healthcare,AA,Investment Grade,NORMAL,1
+C2567,Manufacturing,A,Investment Grade,NORMAL,1
+C2568,Finance,BB,Speculative (High Yield),RESTRICTED,1
+C2569,Healthcare,BBB,Investment Grade,WATCHLIST,1
+C2570,Retail,BB,Speculative (High Yield),RESTRICTED,1
+C2571,Energy,BBB,Investment Grade,NORMAL,1
+C2572,Finance,AAA,Investment Grade,NORMAL,1
+C2573,Technology,A,Investment Grade,NORMAL,1
+C2575,Manufacturing,AA,Investment Grade,NORMAL,1
+C2576,Energy,A,Investment Grade,NORMAL,1
+C2577,Finance,BBB,Investment Grade,NORMAL,1
+C2578,Technology,AA,Investment Grade,NORMAL,1
+C2579,Energy,A,Investment Grade,NORMAL,1
+C2582,Energy,BBB,Investment Grade,WATCHLIST,1
+C2583,Manufacturing,BBB,Investment Grade,RESTRICTED,1
+C2584,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C2585,Finance,BB,Speculative (High Yield),RESTRICTED,1
+C2586,Energy,AAA,Investment Grade,NORMAL,1
+C2587,Technology,A,Investment Grade,NORMAL,1
+C2588,Healthcare,BBB,Investment Grade,NORMAL,1
+C2589,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C2590,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C2591,Finance,BBB,Investment Grade,NORMAL,1
+C2592,Retail,AAA,Investment Grade,NORMAL,1
+C2593,Energy,AA,Investment Grade,NORMAL,1
+C2594,Technology,AA,Investment Grade,NORMAL,1
+C2595,Manufacturing,AA,Investment Grade,NORMAL,1
+C2597,Technology,AAA,Investment Grade,NORMAL,1
+C2600,Retail,BBB,Investment Grade,NORMAL,1
+C2601,Technology,AAA,Investment Grade,NORMAL,1
+C2603,Manufacturing,AA,Investment Grade,NORMAL,1
+C2604,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C2605,Manufacturing,AAA,Investment Grade,NORMAL,1
+C2606,Manufacturing,BBB,Investment Grade,NORMAL,1
+C2607,Energy,AA,Investment Grade,NORMAL,1
+C2608,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C2609,Energy,B,Speculative (High Yield),RESTRICTED,1
+C2611,Retail,AAA,Investment Grade,NORMAL,1
+C2612,Retail,A,Investment Grade,NORMAL,1
+C2613,Healthcare,A,Investment Grade,NORMAL,1
+C2614,Technology,A,Investment Grade,NORMAL,1
+C2616,Retail,A,Investment Grade,NORMAL,1
+C2617,Manufacturing,A,Investment Grade,NORMAL,1
+C2618,Manufacturing,A,Investment Grade,NORMAL,1
+C2619,Energy,AAA,Investment Grade,NORMAL,1
+C2620,Manufacturing,A,Investment Grade,NORMAL,1
+C2621,Finance,B,Speculative (High Yield),RESTRICTED,1
+C2622,Finance,BBB,Investment Grade,NORMAL,1
+C2623,Retail,AA,Investment Grade,NORMAL,1
+C2624,Retail,A,Investment Grade,NORMAL,1
+C2625,Finance,AAA,Investment Grade,NORMAL,1
+C2626,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C2627,Technology,A,Investment Grade,NORMAL,1
+C2628,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C2629,Retail,AA,Investment Grade,NORMAL,1
+C2630,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C2631,Retail,AAA,Investment Grade,NORMAL,1
+C2633,Technology,A,Investment Grade,NORMAL,1
+C2635,Retail,AAA,Investment Grade,NORMAL,1
+C2636,Finance,AA,Investment Grade,NORMAL,1
+C2637,Finance,A,Investment Grade,NORMAL,1
+C2639,Manufacturing,A,Investment Grade,NORMAL,1
+C2640,Healthcare,CCC,Speculative (High Yield),RESTRICTED,1
+C2641,Finance,BB,Speculative (High Yield),RESTRICTED,1
+C2642,Finance,AA,Investment Grade,NORMAL,1
+C2643,Healthcare,BBB,Investment Grade,NORMAL,1
+C2647,Finance,BBB,Investment Grade,NORMAL,1
+C2649,Manufacturing,BBB,Investment Grade,NORMAL,1
+C2650,Technology,AA,Investment Grade,NORMAL,1
+C2651,Finance,BBB,Investment Grade,NORMAL,1
+C2652,Energy,A,Investment Grade,NORMAL,1
+C2654,Manufacturing,BBB,Investment Grade,WATCHLIST,1
+C2655,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C2656,Healthcare,BBB,Investment Grade,WATCHLIST,1
+C2657,Healthcare,BBB,Investment Grade,WATCHLIST,1
+C2659,Technology,BBB,Investment Grade,NORMAL,1
+C2660,Energy,B,Speculative (High Yield),RESTRICTED,1
+C2661,Finance,AA,Investment Grade,NORMAL,1
+C2663,Retail,A,Investment Grade,NORMAL,1
+C2664,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C2665,Energy,BBB,Investment Grade,NORMAL,1
+C2666,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C2667,Technology,BBB,Investment Grade,NORMAL,1
+C2669,Healthcare,BBB,Investment Grade,NORMAL,1
+C2670,Retail,B,Speculative (High Yield),RESTRICTED,1
+C2673,Manufacturing,A,Investment Grade,NORMAL,1
+C2675,Healthcare,BBB,Investment Grade,NORMAL,1
+C2676,Retail,BBB,Investment Grade,NORMAL,1
+C2677,Energy,A,Investment Grade,NORMAL,1
+C2678,Healthcare,AAA,Investment Grade,NORMAL,1
+C2680,Energy,BBB,Investment Grade,NORMAL,1
+C2681,Retail,A,Investment Grade,WATCHLIST,1
+C2682,Energy,BBB,Investment Grade,NORMAL,1
+C2683,Energy,AA,Investment Grade,NORMAL,1
+C2684,Finance,AA,Investment Grade,NORMAL,1
+C2685,Manufacturing,A,Investment Grade,NORMAL,1
+C2686,Technology,BBB,Investment Grade,RESTRICTED,1
+C2687,Technology,AAA,Investment Grade,NORMAL,1
+C2688,Retail,AAA,Investment Grade,NORMAL,1
+C2689,Retail,AA,Investment Grade,NORMAL,1
+C2690,Finance,B,Speculative (High Yield),RESTRICTED,1
+C2691,Energy,AAA,Investment Grade,NORMAL,1
+C2692,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C2693,Manufacturing,BBB,Investment Grade,NORMAL,1
+C2694,Retail,B,Speculative (High Yield),RESTRICTED,1
+C2695,Finance,CCC,Speculative (High Yield),RESTRICTED,1
+C2696,Finance,B,Speculative (High Yield),RESTRICTED,1
+C2697,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C2698,Finance,B,Speculative (High Yield),RESTRICTED,1
+C2699,Manufacturing,A,Investment Grade,NORMAL,1
+C2700,Energy,BBB,Investment Grade,NORMAL,1
+C2702,Technology,BBB,Investment Grade,NORMAL,1
+C2703,Manufacturing,AAA,Investment Grade,NORMAL,1
+C2705,Technology,B,Speculative (High Yield),RESTRICTED,1
+C2706,Technology,B,Speculative (High Yield),RESTRICTED,1
+C2707,Technology,AAA,Investment Grade,NORMAL,1
+C2708,Retail,A,Investment Grade,NORMAL,1
+C2710,Finance,AA,Investment Grade,NORMAL,1
+C2711,Retail,AAA,Investment Grade,NORMAL,1
+C2714,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C2717,Technology,AA,Investment Grade,NORMAL,1
+C2718,Technology,BBB,Investment Grade,WATCHLIST,1
+C2720,Energy,B,Speculative (High Yield),RESTRICTED,1
+C2721,Energy,CCC,Speculative (High Yield),RESTRICTED,1
+C2722,Technology,BBB,Investment Grade,NORMAL,1
+C2723,Finance,AAA,Investment Grade,NORMAL,1
+C2724,Finance,AAA,Investment Grade,NORMAL,1
+C2725,Finance,AAA,Investment Grade,NORMAL,1
+C2726,Energy,BBB,Investment Grade,NORMAL,1
+C2727,Manufacturing,AA,Investment Grade,NORMAL,1
+C2728,Healthcare,BBB,Investment Grade,NORMAL,1
+C2732,Technology,AA,Investment Grade,NORMAL,1
+C2733,Manufacturing,BB,Speculative (High Yield),RESTRICTED,1
+C2734,Technology,AA,Investment Grade,NORMAL,1
+C2735,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C2736,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C2737,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C2738,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C2740,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C2742,Finance,BBB,Investment Grade,NORMAL,1
+C2743,Energy,BB,Speculative (High Yield),RESTRICTED,1
+C2744,Technology,AA,Investment Grade,NORMAL,1
+C2745,Finance,BBB,Investment Grade,NORMAL,1
+C2746,Technology,AAA,Investment Grade,NORMAL,1
+C2748,Finance,B,Speculative (High Yield),RESTRICTED,1
+C2749,Retail,AAA,Investment Grade,NORMAL,1
+C2750,Technology,AAA,Investment Grade,NORMAL,1
+C2751,Manufacturing,A,Investment Grade,NORMAL,1
+C2752,Healthcare,A,Investment Grade,NORMAL,1
+C2753,Healthcare,AAA,Investment Grade,NORMAL,1
+C2754,Technology,A,Investment Grade,NORMAL,1
+C2755,Technology,BBB,Investment Grade,NORMAL,1
+C2756,Energy,BBB,Investment Grade,NORMAL,1
+C2757,Finance,AAA,Investment Grade,NORMAL,1
+C2758,Manufacturing,AA,Investment Grade,NORMAL,1
+C2759,Technology,AA,Investment Grade,NORMAL,1
+C2760,Technology,AA,Investment Grade,NORMAL,1
+C2762,Retail,A,Investment Grade,NORMAL,1
+C2765,Finance,A,Investment Grade,NORMAL,1
+C2768,Manufacturing,A,Investment Grade,NORMAL,1
+C2769,Technology,AA,Investment Grade,NORMAL,1
+C2770,Manufacturing,A,Investment Grade,NORMAL,1
+C2771,Retail,A,Investment Grade,NORMAL,1
+C2772,Healthcare,A,Investment Grade,NORMAL,1
+C2773,Energy,CCC,Speculative (High Yield),RESTRICTED,1
+C2774,Finance,AAA,Investment Grade,NORMAL,1
+C2776,Retail,AA,Investment Grade,NORMAL,1
+C2777,Retail,AA,Investment Grade,NORMAL,1
+C2778,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C2780,Healthcare,A,Investment Grade,NORMAL,1
+C2781,Manufacturing,A,Investment Grade,NORMAL,1
+C2782,Retail,A,Investment Grade,NORMAL,1
+C2783,Healthcare,A,Investment Grade,NORMAL,1
+C2784,Finance,A,Investment Grade,NORMAL,1
+C2785,Energy,AA,Investment Grade,NORMAL,1
+C2786,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C2787,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C2788,Manufacturing,AA,Investment Grade,NORMAL,1
+C2789,Finance,AA,Investment Grade,NORMAL,1
+C2790,Finance,AAA,Investment Grade,NORMAL,1
+C2792,Manufacturing,AA,Investment Grade,NORMAL,1
+C2795,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C2796,Healthcare,BBB,Investment Grade,NORMAL,1
+C2797,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C2798,Finance,BBB,Investment Grade,RESTRICTED,1
+C2799,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C2800,Technology,B,Speculative (High Yield),RESTRICTED,1
+C2801,Retail,A,Investment Grade,NORMAL,1
+C2802,Technology,BBB,Investment Grade,NORMAL,1
+C2805,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C2807,Finance,B,Speculative (High Yield),RESTRICTED,1
+C2808,Retail,BB,Speculative (High Yield),RESTRICTED,1
+C2809,Retail,AA,Investment Grade,NORMAL,1
+C2810,Healthcare,AAA,Investment Grade,NORMAL,1
+C2811,Technology,AAA,Investment Grade,NORMAL,1
+C2812,Healthcare,AA,Investment Grade,NORMAL,1
+C2813,Healthcare,AA,Investment Grade,NORMAL,1
+C2814,Finance,AAA,Investment Grade,NORMAL,1
+C2815,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C2816,Retail,A,Investment Grade,NORMAL,1
+C2817,Manufacturing,AA,Investment Grade,NORMAL,1
+C2818,Retail,AA,Investment Grade,NORMAL,1
+C2820,Energy,B,Speculative (High Yield),RESTRICTED,1
+C2821,Finance,AA,Investment Grade,NORMAL,1
+C2823,Manufacturing,AAA,Investment Grade,NORMAL,1
+C2824,Finance,AA,Investment Grade,NORMAL,1
+C2825,Manufacturing,AA,Investment Grade,NORMAL,1
+C2826,Retail,BBB,Investment Grade,NORMAL,1
+C2827,Manufacturing,A,Investment Grade,NORMAL,1
+C2829,Retail,BBB,Investment Grade,NORMAL,1
+C2830,Technology,BBB,Investment Grade,NORMAL,1
+C2831,Manufacturing,A,Investment Grade,NORMAL,1
+C2835,Retail,BBB,Investment Grade,NORMAL,1
+C2836,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C2838,Healthcare,AA,Investment Grade,NORMAL,1
+C2841,Healthcare,AA,Investment Grade,NORMAL,1
+C2842,Finance,AAA,Investment Grade,NORMAL,1
+C2844,Technology,A,Investment Grade,NORMAL,1
+C2845,Energy,AAA,Investment Grade,NORMAL,1
+C2846,Retail,BB,Speculative (High Yield),RESTRICTED,1
+C2847,Retail,A,Investment Grade,NORMAL,1
+C2848,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C2849,Energy,CCC,Speculative (High Yield),RESTRICTED,1
+C2851,Technology,B,Speculative (High Yield),RESTRICTED,1
+C2853,Retail,A,Investment Grade,NORMAL,1
+C2856,Energy,AAA,Investment Grade,NORMAL,1
+C2857,Retail,A,Investment Grade,NORMAL,1
+C2858,Manufacturing,A,Investment Grade,NORMAL,1
+C2859,Energy,B,Speculative (High Yield),RESTRICTED,1
+C2861,Retail,A,Investment Grade,NORMAL,1
+C2862,Manufacturing,AAA,Investment Grade,NORMAL,1
+C2863,Energy,AAA,Investment Grade,NORMAL,1
+C2865,Manufacturing,BB,Speculative (High Yield),RESTRICTED,1
+C2866,Retail,AAA,Investment Grade,NORMAL,1
+C2867,Manufacturing,AA,Investment Grade,NORMAL,1
+C2868,Retail,AA,Investment Grade,NORMAL,1
+C2871,Energy,BBB,Investment Grade,NORMAL,1
+C2872,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C2873,Healthcare,BBB,Investment Grade,NORMAL,1
+C2874,Retail,A,Investment Grade,NORMAL,1
+C2877,Manufacturing,BBB,Investment Grade,NORMAL,1
+C2878,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C2879,Healthcare,AA,Investment Grade,NORMAL,1
+C2880,Energy,A,Investment Grade,NORMAL,1
+C2882,Manufacturing,A,Investment Grade,NORMAL,1
+C2883,Manufacturing,AAA,Investment Grade,NORMAL,1
+C2885,Energy,A,Investment Grade,NORMAL,1
+C2889,Technology,AA,Investment Grade,NORMAL,1
+C2892,Retail,BBB,Investment Grade,NORMAL,1
+C2896,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C2897,Finance,AA,Investment Grade,NORMAL,1
+C2898,Healthcare,AA,Investment Grade,NORMAL,1
+C2899,Manufacturing,BB,Speculative (High Yield),RESTRICTED,1
+C2900,Finance,CCC,Speculative (High Yield),RESTRICTED,1
+C2902,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C2904,Finance,A,Investment Grade,NORMAL,1
+C2905,Manufacturing,AA,Investment Grade,NORMAL,1
+C2907,Manufacturing,AAA,Investment Grade,NORMAL,1
+C2908,Finance,AAA,Investment Grade,NORMAL,1
+C2910,Retail,A,Investment Grade,NORMAL,1
+C2913,Technology,B,Speculative (High Yield),RESTRICTED,1
+C2914,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C2915,Energy,BB,Speculative (High Yield),RESTRICTED,1
+C2916,Healthcare,BBB,Investment Grade,NORMAL,1
+C2917,Manufacturing,BBB,Investment Grade,NORMAL,1
+C2918,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C2919,Healthcare,AAA,Investment Grade,NORMAL,1
+C2921,Energy,AAA,Investment Grade,NORMAL,1
+C2922,Technology,B,Speculative (High Yield),RESTRICTED,1
+C2923,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C2924,Manufacturing,A,Investment Grade,NORMAL,1
+C2925,Finance,A,Investment Grade,NORMAL,1
+C2926,Finance,A,Investment Grade,NORMAL,1
+C2927,Technology,BBB,Investment Grade,NORMAL,1
+C2929,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C2930,Retail,A,Investment Grade,NORMAL,1
+C2931,Technology,AA,Investment Grade,NORMAL,1
+C2933,Manufacturing,A,Investment Grade,NORMAL,1
+C2934,Manufacturing,A,Investment Grade,NORMAL,1
+C2936,Retail,AA,Investment Grade,NORMAL,1
+C2938,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C2939,Retail,AA,Investment Grade,NORMAL,1
+C2940,Finance,BB,Speculative (High Yield),RESTRICTED,1
+C2941,Retail,A,Investment Grade,NORMAL,1
+C2942,Technology,A,Investment Grade,NORMAL,1
+C2943,Retail,AA,Investment Grade,NORMAL,1
+C2944,Healthcare,A,Investment Grade,NORMAL,1
+C2945,Healthcare,AAA,Investment Grade,NORMAL,1
+C2948,Manufacturing,BBB,Investment Grade,NORMAL,1
+C2949,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C2950,Energy,A,Investment Grade,NORMAL,1
+C2951,Retail,A,Investment Grade,NORMAL,1
+C2952,Finance,A,Investment Grade,NORMAL,1
+C2953,Healthcare,BBB,Investment Grade,NORMAL,1
+C2954,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C2955,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C2956,Energy,BBB,Investment Grade,NORMAL,1
+C2957,Technology,BBB,Investment Grade,NORMAL,1
+C2958,Finance,AA,Investment Grade,NORMAL,1
+C2959,Retail,AA,Investment Grade,NORMAL,1
+C2960,Technology,BBB,Investment Grade,NORMAL,1
+C2961,Finance,AA,Investment Grade,NORMAL,1
+C2962,Finance,AAA,Investment Grade,NORMAL,1
+C2963,Energy,AA,Investment Grade,NORMAL,1
+C2964,Retail,AAA,Investment Grade,NORMAL,1
+C2965,Manufacturing,A,Investment Grade,NORMAL,1
+C2966,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C2967,Energy,BBB,Investment Grade,NORMAL,1
+C2969,Technology,BBB,Investment Grade,NORMAL,1
+C2971,Finance,BBB,Investment Grade,NORMAL,1
+C2973,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C2975,Energy,A,Investment Grade,NORMAL,1
+C2977,Finance,A,Investment Grade,NORMAL,1
+C2978,Energy,AA,Investment Grade,NORMAL,1
+C2979,Finance,BBB,Investment Grade,RESTRICTED,1
+C2980,Manufacturing,CCC,Speculative (High Yield),RESTRICTED,1
+C2981,Technology,AAA,Investment Grade,NORMAL,1
+C2982,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C2983,Healthcare,AA,Investment Grade,NORMAL,1
+C2984,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C2985,Technology,A,Investment Grade,NORMAL,1
+C2986,Technology,AAA,Investment Grade,NORMAL,1
+C2987,Retail,A,Investment Grade,NORMAL,1
+C2988,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C2992,Technology,AAA,Investment Grade,NORMAL,1
+C2993,Technology,BBB,Investment Grade,NORMAL,1
+C2994,Energy,AA,Investment Grade,NORMAL,1
+C2995,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C2996,Finance,BBB,Investment Grade,NORMAL,1
+C2997,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C2998,Technology,BBB,Investment Grade,NORMAL,1
+C3002,Retail,BB,Speculative (High Yield),RESTRICTED,1
+C3003,Manufacturing,AA,Investment Grade,NORMAL,1
+C3005,Energy,B,Speculative (High Yield),RESTRICTED,1
+C3006,Healthcare,A,Investment Grade,NORMAL,1
+C3007,Retail,AAA,Investment Grade,NORMAL,1
+C3008,Finance,A,Investment Grade,NORMAL,1
+C3009,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C3010,Technology,A,Investment Grade,NORMAL,1
+C3012,Healthcare,A,Investment Grade,NORMAL,1
+C3013,Manufacturing,BBB,Investment Grade,WATCHLIST,1
+C3015,Retail,A,Investment Grade,NORMAL,1
+C3017,Finance,A,Investment Grade,NORMAL,1
+C3018,Healthcare,AAA,Investment Grade,NORMAL,1
+C3019,Manufacturing,AAA,Investment Grade,NORMAL,1
+C3020,Energy,AA,Investment Grade,NORMAL,1
+C3021,Technology,B,Speculative (High Yield),RESTRICTED,1
+C3022,Retail,AAA,Investment Grade,NORMAL,1
+C3023,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C3024,Finance,A,Investment Grade,NORMAL,1
+C3026,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C3027,Technology,AAA,Investment Grade,NORMAL,1
+C3028,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C3029,Retail,A,Investment Grade,NORMAL,1
+C3031,Finance,AA,Investment Grade,NORMAL,1
+C3032,Manufacturing,AAA,Investment Grade,NORMAL,1
+C3033,Healthcare,AAA,Investment Grade,NORMAL,1
+C3035,Technology,AA,Investment Grade,NORMAL,1
+C3036,Energy,AAA,Investment Grade,NORMAL,1
+C3037,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C3038,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C3039,Retail,BBB,Investment Grade,NORMAL,1
+C3040,Retail,B,Speculative (High Yield),RESTRICTED,1
+C3041,Energy,CCC,Speculative (High Yield),RESTRICTED,1
+C3042,Technology,A,Investment Grade,NORMAL,1
+C3043,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C3044,Retail,BBB,Investment Grade,NORMAL,1
+C3046,Technology,A,Investment Grade,NORMAL,1
+C3047,Finance,AA,Investment Grade,NORMAL,1
+C3049,Energy,A,Investment Grade,NORMAL,1
+C3051,Energy,CCC,Speculative (High Yield),RESTRICTED,1
+C3052,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C3053,Finance,AA,Investment Grade,NORMAL,1
+C3056,Manufacturing,AAA,Investment Grade,NORMAL,1
+C3057,Energy,AAA,Investment Grade,NORMAL,1
+C3061,Manufacturing,AAA,Investment Grade,NORMAL,1
+C3062,Finance,AAA,Investment Grade,NORMAL,1
+C3063,Finance,A,Investment Grade,NORMAL,1
+C3064,Technology,B,Speculative (High Yield),RESTRICTED,1
+C3065,Retail,A,Investment Grade,NORMAL,1
+C3066,Technology,AA,Investment Grade,NORMAL,1
+C3068,Technology,AAA,Investment Grade,NORMAL,1
+C3069,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C3071,Finance,BBB,Investment Grade,NORMAL,1
+C3072,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C3074,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C3075,Retail,B,Speculative (High Yield),RESTRICTED,1
+C3076,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C3077,Manufacturing,BBB,Investment Grade,WATCHLIST,1
+C3078,Technology,BBB,Investment Grade,NORMAL,1
+C3079,Technology,A,Investment Grade,NORMAL,1
+C3081,Finance,AAA,Investment Grade,NORMAL,1
+C3083,Retail,A,Investment Grade,NORMAL,1
+C3084,Manufacturing,BBB,Investment Grade,NORMAL,1
+C3085,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C3086,Manufacturing,AA,Investment Grade,NORMAL,1
+C3088,Retail,BBB,Investment Grade,NORMAL,1
+C3089,Healthcare,AA,Investment Grade,NORMAL,1
+C3099,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C3100,Manufacturing,AA,Investment Grade,NORMAL,1
+C3101,Manufacturing,A,Investment Grade,NORMAL,1
+C3102,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C3104,Manufacturing,A,Investment Grade,NORMAL,1
+C3106,Retail,BBB,Investment Grade,NORMAL,1
+C3107,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C3108,Technology,AA,Investment Grade,NORMAL,1
+C3109,Energy,AA,Investment Grade,NORMAL,1
+C3110,Energy,AA,Investment Grade,NORMAL,1
+C3112,Energy,CCC,Speculative (High Yield),RESTRICTED,1
+C3113,Finance,AAA,Investment Grade,NORMAL,1
+C3114,Finance,B,Speculative (High Yield),RESTRICTED,1
+C3115,Technology,BBB,Investment Grade,NORMAL,1
+C3116,Technology,AA,Investment Grade,NORMAL,1
+C3117,Technology,AAA,Investment Grade,NORMAL,1
+C3119,Healthcare,CCC,Speculative (High Yield),RESTRICTED,1
+C3120,Retail,AAA,Investment Grade,NORMAL,1
+C3121,Manufacturing,BBB,Investment Grade,NORMAL,1
+C3122,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C3124,Healthcare,AAA,Investment Grade,NORMAL,1
+C3126,Finance,BBB,Investment Grade,NORMAL,1
+C3127,Energy,B,Speculative (High Yield),RESTRICTED,1
+C3128,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C3129,Manufacturing,AA,Investment Grade,NORMAL,1
+C3130,Technology,BBB,Investment Grade,NORMAL,1
+C3131,Energy,A,Investment Grade,NORMAL,1
+C3134,Manufacturing,BB,Speculative (High Yield),RESTRICTED,1
+C3136,Technology,AA,Investment Grade,NORMAL,1
+C3139,Energy,BBB,Investment Grade,NORMAL,1
+C3141,Finance,AA,Investment Grade,NORMAL,1
+C3142,Manufacturing,BBB,Investment Grade,NORMAL,1
+C3143,Retail,AA,Investment Grade,NORMAL,1
+C3145,Retail,B,Speculative (High Yield),RESTRICTED,1
+C3148,Healthcare,BBB,Investment Grade,NORMAL,1
+C3150,Technology,AAA,Investment Grade,NORMAL,1
+C3151,Finance,BBB,Investment Grade,NORMAL,1
+C3153,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C3154,Healthcare,BBB,Investment Grade,NORMAL,1
+C3156,Retail,AA,Investment Grade,NORMAL,1
+C3157,Manufacturing,AAA,Investment Grade,NORMAL,1
+C3158,Finance,A,Investment Grade,NORMAL,1
+C3159,Healthcare,BBB,Investment Grade,WATCHLIST,1
+C3160,Retail,AA,Investment Grade,NORMAL,1
+C3161,Finance,BBB,Investment Grade,NORMAL,1
+C3162,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C3163,Technology,BBB,Investment Grade,NORMAL,1
+C3164,Technology,BBB,Investment Grade,NORMAL,1
+C3165,Technology,BBB,Investment Grade,NORMAL,1
+C3167,Healthcare,AAA,Investment Grade,NORMAL,1
+C3168,Manufacturing,BBB,Investment Grade,NORMAL,1
+C3170,Healthcare,BBB,Investment Grade,NORMAL,1
+C3171,Retail,AA,Investment Grade,NORMAL,1
+C3172,Retail,AA,Investment Grade,NORMAL,1
+C3173,Manufacturing,BBB,Investment Grade,NORMAL,1
+C3174,Finance,A,Investment Grade,NORMAL,1
+C3175,Technology,AA,Investment Grade,NORMAL,1
+C3176,Healthcare,A,Investment Grade,NORMAL,1
+C3178,Manufacturing,A,Investment Grade,NORMAL,1
+C3182,Manufacturing,AA,Investment Grade,NORMAL,1
+C3185,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C3186,Manufacturing,AA,Investment Grade,NORMAL,1
+C3187,Manufacturing,BBB,Investment Grade,NORMAL,1
+C3188,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C3189,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C3191,Technology,AAA,Investment Grade,NORMAL,1
+C3192,Manufacturing,BBB,Investment Grade,NORMAL,1
+C3196,Energy,AAA,Investment Grade,NORMAL,1
+C3198,Finance,A,Investment Grade,NORMAL,1
+C3199,Healthcare,AA,Investment Grade,NORMAL,1
+C3200,Finance,A,Investment Grade,NORMAL,1
+C3201,Technology,AA,Investment Grade,NORMAL,1
+C3202,Finance,A,Investment Grade,NORMAL,1
+C3203,Manufacturing,AAA,Investment Grade,NORMAL,1
+C3204,Manufacturing,AA,Investment Grade,NORMAL,1
+C3205,Technology,BBB,Investment Grade,NORMAL,1
+C3207,Healthcare,AAA,Investment Grade,NORMAL,1
+C3208,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C3209,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C3212,Energy,AAA,Investment Grade,NORMAL,1
+C3213,Finance,A,Investment Grade,NORMAL,1
+C3214,Manufacturing,AA,Investment Grade,NORMAL,1
+C3215,Manufacturing,BB,Speculative (High Yield),RESTRICTED,1
+C3216,Healthcare,AA,Investment Grade,NORMAL,1
+C3217,Retail,BB,Speculative (High Yield),RESTRICTED,1
+C3218,Finance,A,Investment Grade,NORMAL,1
+C3219,Healthcare,BB,Speculative (High Yield),RESTRICTED,1
+C3223,Healthcare,A,Investment Grade,NORMAL,1
+C3224,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C3225,Healthcare,A,Investment Grade,NORMAL,1
+C3229,Retail,A,Investment Grade,NORMAL,1
+C3230,Energy,AA,Investment Grade,NORMAL,1
+C3231,Healthcare,AA,Investment Grade,NORMAL,1
+C3232,Retail,AA,Investment Grade,NORMAL,1
+C3235,Finance,A,Investment Grade,NORMAL,1
+C3237,Manufacturing,BBB,Investment Grade,NORMAL,1
+C3238,Technology,A,Investment Grade,NORMAL,1
+C3240,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C3241,Technology,AA,Investment Grade,NORMAL,1
+C3244,Finance,BBB,Investment Grade,NORMAL,1
+C3245,Retail,A,Investment Grade,NORMAL,1
+C3246,Manufacturing,BBB,Investment Grade,NORMAL,1
+C3248,Healthcare,A,Investment Grade,NORMAL,1
+C3252,Finance,BBB,Investment Grade,NORMAL,1
+C3255,Healthcare,AAA,Investment Grade,NORMAL,1
+C3256,Retail,BBB,Investment Grade,WATCHLIST,1
+C3257,Healthcare,BBB,Investment Grade,NORMAL,1
+C3258,Finance,AAA,Investment Grade,NORMAL,1
+C3260,Finance,B,Speculative (High Yield),RESTRICTED,1
+C3263,Manufacturing,AA,Investment Grade,NORMAL,1
+C3264,Retail,BBB,Investment Grade,NORMAL,1
+C3265,Energy,AAA,Investment Grade,NORMAL,1
+C3266,Technology,BBB,Investment Grade,NORMAL,1
+C3267,Technology,AAA,Investment Grade,NORMAL,1
+C3268,Technology,B,Speculative (High Yield),RESTRICTED,1
+C3269,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C3270,Retail,BBB,Investment Grade,NORMAL,1
+C3271,Technology,AA,Investment Grade,NORMAL,1
+C3272,Technology,BBB,Investment Grade,WATCHLIST,1
+C3273,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C3275,Technology,BBB,Investment Grade,NORMAL,1
+C3276,Healthcare,BBB,Investment Grade,NORMAL,1
+C3277,Manufacturing,A,Investment Grade,NORMAL,1
+C3279,Technology,AA,Investment Grade,NORMAL,1
+C3280,Healthcare,BBB,Investment Grade,NORMAL,1
+C3281,Healthcare,AAA,Investment Grade,NORMAL,1
+C3282,Finance,A,Investment Grade,NORMAL,1
+C3283,Retail,B,Speculative (High Yield),RESTRICTED,1
+C3285,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C3287,Retail,AA,Investment Grade,NORMAL,1
+C3288,Manufacturing,AA,Investment Grade,NORMAL,1
+C3289,Technology,A,Investment Grade,NORMAL,1
+C3290,Energy,AA,Investment Grade,NORMAL,1
+C3291,Healthcare,AAA,Investment Grade,NORMAL,1
+C3292,Finance,A,Investment Grade,NORMAL,1
+C3293,Energy,AA,Investment Grade,NORMAL,1
+C3296,Retail,CCC,Speculative (High Yield),RESTRICTED,1
+C3297,Manufacturing,AA,Investment Grade,NORMAL,1
+C3300,Energy,A,Investment Grade,NORMAL,1
+C3302,Energy,BBB,Investment Grade,NORMAL,1
+C3303,Technology,AA,Investment Grade,NORMAL,1
+C3304,Healthcare,BBB,Investment Grade,NORMAL,1
+C3305,Energy,BB,Speculative (High Yield),RESTRICTED,1
+C3306,Finance,AA,Investment Grade,NORMAL,1
+C3307,Healthcare,BBB,Investment Grade,WATCHLIST,1
+C3311,Healthcare,AA,Investment Grade,NORMAL,1
+C3312,Finance,AA,Investment Grade,NORMAL,1
+C3314,Healthcare,BB,Speculative (High Yield),RESTRICTED,1
+C3318,Healthcare,AAA,Investment Grade,NORMAL,1
+C3319,Technology,A,Investment Grade,NORMAL,1
+C3320,Technology,AA,Investment Grade,NORMAL,1
+C3324,Manufacturing,AAA,Investment Grade,NORMAL,1
+C3325,Manufacturing,AA,Investment Grade,NORMAL,1
+C3327,Technology,BBB,Investment Grade,NORMAL,1
+C3328,Finance,BB,Speculative (High Yield),RESTRICTED,1
+C3329,Energy,AA,Investment Grade,NORMAL,1
+C3330,Technology,BBB,Investment Grade,NORMAL,1
+C3332,Energy,A,Investment Grade,NORMAL,1
+C3334,Energy,AAA,Investment Grade,NORMAL,1
+C3335,Manufacturing,AAA,Investment Grade,NORMAL,1
+C3338,Healthcare,BBB,Investment Grade,NORMAL,1
+C3339,Energy,A,Investment Grade,NORMAL,1
+C3341,Retail,AA,Investment Grade,NORMAL,1
+C3344,Retail,AA,Investment Grade,NORMAL,1
+C3345,Energy,A,Investment Grade,NORMAL,1
+C3346,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C3347,Energy,AA,Investment Grade,NORMAL,1
+C3348,Finance,B,Speculative (High Yield),RESTRICTED,1
+C3349,Energy,BBB,Investment Grade,NORMAL,1
+C3350,Manufacturing,AA,Investment Grade,NORMAL,1
+C3351,Healthcare,BB,Speculative (High Yield),RESTRICTED,1
+C3352,Retail,AAA,Investment Grade,NORMAL,1
+C3353,Energy,BBB,Investment Grade,NORMAL,1
+C3354,Manufacturing,AA,Investment Grade,NORMAL,1
+C3355,Manufacturing,A,Investment Grade,NORMAL,1
+C3357,Manufacturing,AA,Investment Grade,NORMAL,1
+C3358,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C3359,Retail,BBB,Investment Grade,NORMAL,1
+C3360,Manufacturing,BBB,Investment Grade,NORMAL,1
+C3361,Retail,AA,Investment Grade,NORMAL,1
+C3363,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C3364,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C3365,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C3366,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C3367,Technology,BBB,Investment Grade,NORMAL,1
+C3368,Manufacturing,AAA,Investment Grade,NORMAL,1
+C3369,Technology,AAA,Investment Grade,NORMAL,1
+C3372,Energy,BBB,Investment Grade,NORMAL,1
+C3373,Energy,AA,Investment Grade,NORMAL,1
+C3375,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C3376,Healthcare,A,Investment Grade,NORMAL,1
+C3377,Energy,A,Investment Grade,NORMAL,1
+C3378,Finance,BBB,Investment Grade,WATCHLIST,1
+C3379,Finance,BBB,Investment Grade,NORMAL,1
+C3380,Healthcare,BB,Speculative (High Yield),RESTRICTED,1
+C3381,Retail,A,Investment Grade,NORMAL,1
+C3382,Technology,AA,Investment Grade,NORMAL,1
+C3384,Manufacturing,BBB,Investment Grade,NORMAL,1
+C3385,Retail,AA,Investment Grade,NORMAL,1
+C3386,Manufacturing,BBB,Investment Grade,NORMAL,1
+C3387,Finance,AA,Investment Grade,NORMAL,1
+C3388,Technology,AA,Investment Grade,NORMAL,1
+C3390,Energy,A,Investment Grade,NORMAL,1
+C3391,Finance,A,Investment Grade,NORMAL,1
+C3393,Retail,AA,Investment Grade,NORMAL,1
+C3394,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C3396,Manufacturing,AA,Investment Grade,NORMAL,1
+C3397,Technology,BBB,Investment Grade,NORMAL,1
+C3398,Retail,A,Investment Grade,NORMAL,1
+C3399,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C3402,Retail,A,Investment Grade,NORMAL,1
+C3405,Finance,A,Investment Grade,NORMAL,1
+C3406,Retail,BBB,Investment Grade,NORMAL,1
+C3407,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C3408,Healthcare,BB,Speculative (High Yield),RESTRICTED,1
+C3412,Retail,BBB,Investment Grade,NORMAL,1
+C3414,Manufacturing,BBB,Investment Grade,NORMAL,1
+C3415,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C3416,Healthcare,A,Investment Grade,NORMAL,1
+C3417,Healthcare,A,Investment Grade,NORMAL,1
+C3418,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C3422,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C3423,Retail,AAA,Investment Grade,NORMAL,1
+C3424,Energy,A,Investment Grade,NORMAL,1
+C3425,Manufacturing,BBB,Investment Grade,NORMAL,1
+C3427,Retail,B,Speculative (High Yield),RESTRICTED,1
+C3429,Energy,A,Investment Grade,NORMAL,1
+C3431,Technology,BBB,Investment Grade,WATCHLIST,1
+C3433,Finance,A,Investment Grade,NORMAL,1
+C3434,Retail,A,Investment Grade,NORMAL,1
+C3435,Technology,AA,Investment Grade,NORMAL,1
+C3436,Finance,AA,Investment Grade,NORMAL,1
+C3438,Retail,A,Investment Grade,NORMAL,1
+C3439,Healthcare,A,Investment Grade,NORMAL,1
+C3440,Manufacturing,BBB,Investment Grade,NORMAL,1
+C3441,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C3442,Retail,AAA,Investment Grade,NORMAL,1
+C3443,Retail,BBB,Investment Grade,NORMAL,1
+C3444,Retail,BBB,Investment Grade,NORMAL,1
+C3445,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C3447,Energy,AA,Investment Grade,NORMAL,1
+C3448,Manufacturing,AAA,Investment Grade,NORMAL,1
+C3449,Manufacturing,BBB,Investment Grade,NORMAL,1
+C3450,Finance,B,Speculative (High Yield),RESTRICTED,1
+C3451,Finance,BB,Speculative (High Yield),RESTRICTED,1
+C3452,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C3453,Technology,A,Investment Grade,NORMAL,1
+C3454,Finance,AA,Investment Grade,NORMAL,1
+C3456,Manufacturing,AAA,Investment Grade,NORMAL,1
+C3457,Energy,AAA,Investment Grade,NORMAL,1
+C3458,Manufacturing,A,Investment Grade,NORMAL,1
+C3459,Technology,BBB,Investment Grade,NORMAL,1
+C3460,Technology,BB,Speculative (High Yield),RESTRICTED,1
+C3461,Healthcare,AAA,Investment Grade,NORMAL,1
+C3464,Technology,BBB,Investment Grade,NORMAL,1
+C3466,Healthcare,A,Investment Grade,NORMAL,1
+C3469,Manufacturing,A,Investment Grade,NORMAL,1
+C3470,Retail,AA,Investment Grade,NORMAL,1
+C3471,Technology,A,Investment Grade,NORMAL,1
+C3472,Finance,A,Investment Grade,NORMAL,1
+C3473,Retail,A,Investment Grade,NORMAL,1
+C3474,Finance,AAA,Investment Grade,NORMAL,1
+C3476,Healthcare,A,Investment Grade,NORMAL,1
+C3479,Retail,BBB,Investment Grade,NORMAL,1
+C3482,Finance,B,Speculative (High Yield),RESTRICTED,1
+C3484,Healthcare,AA,Investment Grade,NORMAL,1
+C3485,Technology,CCC,Speculative (High Yield),RESTRICTED,1
+C3487,Energy,BBB,Investment Grade,WATCHLIST,1
+C3488,Energy,BBB,Investment Grade,NORMAL,1
+C3490,Retail,A,Investment Grade,NORMAL,1
+C3491,Energy,BBB,Investment Grade,NORMAL,1
+C3492,Finance,A,Investment Grade,NORMAL,1
+C3493,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C3494,Retail,B,Speculative (High Yield),RESTRICTED,1
+C3496,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C3497,Manufacturing,CCC,Speculative (High Yield),RESTRICTED,1
+C3498,Finance,B,Speculative (High Yield),RESTRICTED,1
+C3499,Retail,A,Investment Grade,NORMAL,1
+C3501,Energy,A,Investment Grade,NORMAL,1
+C3502,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C3505,Energy,A,Investment Grade,NORMAL,1
+C3506,Manufacturing,BBB,Investment Grade,NORMAL,1
+C3507,Manufacturing,AA,Investment Grade,NORMAL,1
+C3508,Finance,AAA,Investment Grade,NORMAL,1
+C3510,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C3511,Finance,BBB,Investment Grade,NORMAL,1
+C3512,Retail,BBB,Investment Grade,NORMAL,1
+C3513,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C3514,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C3515,Energy,AAA,Investment Grade,NORMAL,1
+C3516,Manufacturing,AAA,Investment Grade,NORMAL,1
+C3517,Finance,BBB,Investment Grade,NORMAL,1
+C3519,Healthcare,AA,Investment Grade,NORMAL,1
+C3520,Retail,B,Speculative (High Yield),RESTRICTED,1
+C3521,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C3522,Technology,AAA,Investment Grade,NORMAL,1
+C3523,Manufacturing,BBB,Investment Grade,NORMAL,1
+C3524,Healthcare,BBB,Investment Grade,NORMAL,1
+C3526,Manufacturing,AA,Investment Grade,NORMAL,1
+C3528,Retail,AA,Investment Grade,NORMAL,1
+C3529,Retail,AA,Investment Grade,NORMAL,1
+C3530,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C3532,Energy,BBB,Investment Grade,NORMAL,1
+C3534,Finance,BB,Speculative (High Yield),RESTRICTED,1
+C3535,Energy,AAA,Investment Grade,NORMAL,1
+C3536,Retail,BBB,Investment Grade,NORMAL,1
+C3537,Retail,BBB,Investment Grade,NORMAL,1
+C3538,Energy,A,Investment Grade,NORMAL,1
+C3539,Healthcare,AA,Investment Grade,NORMAL,1
+C3540,Healthcare,AAA,Investment Grade,NORMAL,1
+C3541,Healthcare,BBB,Investment Grade,NORMAL,1
+C3542,Energy,B,Speculative (High Yield),RESTRICTED,1
+C3543,Finance,AAA,Investment Grade,NORMAL,1
+C3544,Finance,BBB,Investment Grade,NORMAL,1
+C3545,Energy,B,Speculative (High Yield),RESTRICTED,1
+C3546,Finance,BBB,Investment Grade,NORMAL,1
+C3547,Energy,B,Speculative (High Yield),RESTRICTED,1
+C3549,Finance,AAA,Investment Grade,NORMAL,1
+C3550,Retail,BBB,Investment Grade,NORMAL,1
+C3551,Finance,AAA,Investment Grade,NORMAL,1
+C3552,Finance,AA,Investment Grade,NORMAL,1
+C3553,Technology,AA,Investment Grade,NORMAL,1
+C3559,Retail,AAA,Investment Grade,NORMAL,1
+C3560,Finance,BBB,Investment Grade,NORMAL,1
+C3561,Retail,AA,Investment Grade,NORMAL,1
+C3562,Retail,AAA,Investment Grade,NORMAL,1
+C3563,Healthcare,AAA,Investment Grade,NORMAL,1
+C3564,Finance,BBB,Investment Grade,NORMAL,1
+C3565,Manufacturing,AAA,Investment Grade,NORMAL,1
+C3566,Finance,AAA,Investment Grade,NORMAL,1
+C3567,Technology,AA,Investment Grade,NORMAL,1
+C3569,Technology,AAA,Investment Grade,NORMAL,1
+C3570,Technology,A,Investment Grade,NORMAL,1
+C3572,Energy,A,Investment Grade,NORMAL,1
+C3574,Energy,AAA,Investment Grade,NORMAL,1
+C3575,Manufacturing,AA,Investment Grade,NORMAL,1
+C3576,Finance,AAA,Investment Grade,NORMAL,1
+C3577,Energy,B,Speculative (High Yield),RESTRICTED,1
+C3578,Technology,BB,Speculative (High Yield),RESTRICTED,1
+C3579,Healthcare,A,Investment Grade,NORMAL,1
+C3581,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C3582,Manufacturing,AAA,Investment Grade,NORMAL,1
+C3583,Technology,A,Investment Grade,NORMAL,1
+C3584,Energy,B,Speculative (High Yield),RESTRICTED,1
+C3585,Manufacturing,AA,Investment Grade,NORMAL,1
+C3587,Healthcare,AA,Investment Grade,NORMAL,1
+C3588,Technology,BBB,Investment Grade,NORMAL,1
+C3590,Energy,AAA,Investment Grade,NORMAL,1
+C3592,Healthcare,BB,Speculative (High Yield),RESTRICTED,1
+C3593,Retail,AAA,Investment Grade,NORMAL,1
+C3594,Manufacturing,AAA,Investment Grade,NORMAL,1
+C3596,Retail,BBB,Investment Grade,NORMAL,1
+C3597,Manufacturing,A,Investment Grade,NORMAL,1
+C3598,Healthcare,AAA,Investment Grade,NORMAL,1
+C3599,Energy,AA,Investment Grade,NORMAL,1
+C3602,Retail,AA,Investment Grade,NORMAL,1
+C3604,Manufacturing,AAA,Investment Grade,NORMAL,1
+C3605,Technology,AAA,Investment Grade,NORMAL,1
+C3606,Healthcare,BBB,Investment Grade,WATCHLIST,1
+C3608,Finance,CCC,Speculative (High Yield),RESTRICTED,1
+C3609,Technology,AAA,Investment Grade,NORMAL,1
+C3610,Finance,BBB,Investment Grade,NORMAL,1
+C3611,Technology,BBB,Investment Grade,WATCHLIST,1
+C3612,Technology,AA,Investment Grade,NORMAL,1
+C3613,Energy,AA,Investment Grade,NORMAL,1
+C3614,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C3616,Energy,A,Investment Grade,NORMAL,1
+C3618,Finance,BBB,Investment Grade,NORMAL,1
+C3619,Technology,AAA,Investment Grade,NORMAL,1
+C3620,Manufacturing,AAA,Investment Grade,NORMAL,1
+C3621,Technology,A,Investment Grade,NORMAL,1
+C3622,Healthcare,BBB,Investment Grade,NORMAL,1
+C3624,Technology,CCC,Speculative (High Yield),RESTRICTED,1
+C3625,Finance,BBB,Investment Grade,NORMAL,1
+C3628,Energy,AA,Investment Grade,NORMAL,1
+C3629,Energy,BB,Speculative (High Yield),RESTRICTED,1
+C3630,Retail,BBB,Investment Grade,NORMAL,1
+C3631,Energy,AA,Investment Grade,NORMAL,1
+C3633,Retail,A,Investment Grade,NORMAL,1
+C3634,Technology,A,Investment Grade,NORMAL,1
+C3635,Healthcare,AAA,Investment Grade,NORMAL,1
+C3637,Healthcare,A,Investment Grade,NORMAL,1
+C3638,Retail,AA,Investment Grade,NORMAL,1
+C3639,Technology,AAA,Investment Grade,NORMAL,1
+C3640,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C3641,Healthcare,AA,Investment Grade,NORMAL,1
+C3642,Manufacturing,A,Investment Grade,NORMAL,1
+C3644,Manufacturing,AA,Investment Grade,NORMAL,1
+C3645,Energy,BB,Speculative (High Yield),RESTRICTED,1
+C3646,Manufacturing,BBB,Investment Grade,NORMAL,1
+C3647,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C3648,Finance,A,Investment Grade,NORMAL,1
+C3650,Healthcare,A,Investment Grade,NORMAL,1
+C3651,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C3652,Technology,A,Investment Grade,NORMAL,1
+C3653,Finance,BBB,Investment Grade,NORMAL,1
+C3654,Finance,BB,Speculative (High Yield),RESTRICTED,1
+C3655,Healthcare,AA,Investment Grade,NORMAL,1
+C3656,Retail,BBB,Investment Grade,NORMAL,1
+C3657,Technology,CCC,Speculative (High Yield),RESTRICTED,1
+C3658,Retail,B,Speculative (High Yield),RESTRICTED,1
+C3659,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C3660,Finance,AAA,Investment Grade,NORMAL,1
+C3661,Healthcare,BBB,Investment Grade,NORMAL,1
+C3662,Manufacturing,AAA,Investment Grade,NORMAL,1
+C3664,Technology,A,Investment Grade,NORMAL,1
+C3665,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C3668,Finance,AAA,Investment Grade,NORMAL,1
+C3670,Energy,A,Investment Grade,NORMAL,1
+C3671,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C3672,Retail,BBB,Investment Grade,RESTRICTED,1
+C3674,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C3675,Technology,AA,Investment Grade,NORMAL,1
+C3676,Manufacturing,A,Investment Grade,NORMAL,1
+C3677,Energy,B,Speculative (High Yield),RESTRICTED,1
+C3679,Technology,AA,Investment Grade,NORMAL,1
+C3681,Manufacturing,A,Investment Grade,NORMAL,1
+C3682,Technology,AAA,Investment Grade,NORMAL,1
+C3684,Technology,AAA,Investment Grade,NORMAL,1
+C3685,Energy,A,Investment Grade,NORMAL,1
+C3686,Healthcare,A,Investment Grade,NORMAL,1
+C3687,Energy,A,Investment Grade,NORMAL,1
+C3688,Energy,A,Investment Grade,NORMAL,1
+C3689,Healthcare,A,Investment Grade,NORMAL,1
+C3690,Energy,AA,Investment Grade,NORMAL,1
+C3691,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C3694,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C3695,Finance,AA,Investment Grade,NORMAL,1
+C3696,Energy,A,Investment Grade,NORMAL,1
+C3698,Retail,A,Investment Grade,NORMAL,1
+C3699,Manufacturing,BBB,Investment Grade,WATCHLIST,1
+C3700,Energy,AAA,Investment Grade,NORMAL,1
+C3702,Technology,A,Investment Grade,NORMAL,1
+C3706,Retail,BBB,Investment Grade,NORMAL,1
+C3708,Technology,BB,Speculative (High Yield),RESTRICTED,1
+C3709,Finance,AA,Investment Grade,NORMAL,1
+C3710,Finance,AAA,Investment Grade,NORMAL,1
+C3711,Manufacturing,BBB,Investment Grade,NORMAL,1
+C3712,Healthcare,A,Investment Grade,NORMAL,1
+C3713,Technology,AA,Investment Grade,NORMAL,1
+C3714,Retail,A,Investment Grade,NORMAL,1
+C3715,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C3716,Energy,A,Investment Grade,NORMAL,1
+C3717,Energy,AAA,Investment Grade,NORMAL,1
+C3718,Technology,BBB,Investment Grade,NORMAL,1
+C3719,Finance,BBB,Investment Grade,NORMAL,1
+C3720,Technology,AA,Investment Grade,NORMAL,1
+C3721,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C3723,Technology,AA,Investment Grade,NORMAL,1
+C3724,Energy,BBB,Investment Grade,NORMAL,1
+C3725,Healthcare,BBB,Investment Grade,NORMAL,1
+C3726,Healthcare,AA,Investment Grade,NORMAL,1
+C3727,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C3728,Energy,AAA,Investment Grade,NORMAL,1
+C3729,Manufacturing,BBB,Investment Grade,NORMAL,1
+C3730,Finance,AAA,Investment Grade,NORMAL,1
+C3732,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C3733,Energy,BBB,Investment Grade,NORMAL,1
+C3734,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C3735,Retail,A,Investment Grade,NORMAL,1
+C3736,Energy,AAA,Investment Grade,NORMAL,1
+C3737,Retail,AA,Investment Grade,NORMAL,1
+C3738,Finance,BB,Speculative (High Yield),RESTRICTED,1
+C3739,Finance,A,Investment Grade,NORMAL,1
+C3740,Technology,AAA,Investment Grade,NORMAL,1
+C3741,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C3743,Manufacturing,AA,Investment Grade,NORMAL,1
+C3744,Energy,A,Investment Grade,NORMAL,1
+C3745,Retail,A,Investment Grade,NORMAL,1
+C3746,Healthcare,AAA,Investment Grade,NORMAL,1
+C3747,Manufacturing,AAA,Investment Grade,NORMAL,1
+C3748,Healthcare,BBB,Investment Grade,NORMAL,1
+C3750,Energy,BBB,Investment Grade,NORMAL,1
+C3753,Energy,AA,Investment Grade,NORMAL,1
+C3754,Manufacturing,AA,Investment Grade,NORMAL,1
+C3756,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C3757,Finance,AA,Investment Grade,NORMAL,1
+C3758,Retail,BB,Speculative (High Yield),RESTRICTED,1
+C3759,Finance,A,Investment Grade,NORMAL,1
+C3761,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C3763,Energy,CCC,Speculative (High Yield),RESTRICTED,1
+C3764,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C3765,Technology,B,Speculative (High Yield),RESTRICTED,1
+C3767,Energy,AAA,Investment Grade,NORMAL,1
+C3768,Technology,BBB,Investment Grade,NORMAL,1
+C3769,Finance,BBB,Investment Grade,WATCHLIST,1
+C3772,Technology,AAA,Investment Grade,NORMAL,1
+C3773,Technology,AAA,Investment Grade,NORMAL,1
+C3774,Manufacturing,AAA,Investment Grade,NORMAL,1
+C3775,Technology,BB,Speculative (High Yield),RESTRICTED,1
+C3776,Energy,B,Speculative (High Yield),RESTRICTED,1
+C3779,Retail,AA,Investment Grade,NORMAL,1
+C3780,Manufacturing,BBB,Investment Grade,NORMAL,1
+C3781,Finance,AA,Investment Grade,NORMAL,1
+C3782,Technology,BBB,Investment Grade,NORMAL,1
+C3783,Finance,BBB,Investment Grade,NORMAL,1
+C3784,Retail,A,Investment Grade,NORMAL,1
+C3785,Retail,BB,Speculative (High Yield),RESTRICTED,1
+C3786,Healthcare,BBB,Investment Grade,NORMAL,1
+C3787,Finance,BBB,Investment Grade,NORMAL,1
+C3788,Technology,AA,Investment Grade,NORMAL,1
+C3789,Healthcare,A,Investment Grade,NORMAL,1
+C3791,Manufacturing,A,Investment Grade,NORMAL,1
+C3793,Healthcare,AA,Investment Grade,NORMAL,1
+C3794,Technology,B,Speculative (High Yield),RESTRICTED,1
+C3795,Finance,AAA,Investment Grade,NORMAL,1
+C3797,Technology,AAA,Investment Grade,NORMAL,1
+C3798,Healthcare,BB,Speculative (High Yield),RESTRICTED,1
+C3799,Technology,AAA,Investment Grade,NORMAL,1
+C3800,Manufacturing,BBB,Investment Grade,NORMAL,1
+C3801,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C3802,Technology,BBB,Investment Grade,NORMAL,1
+C3804,Healthcare,BB,Speculative (High Yield),RESTRICTED,1
+C3805,Manufacturing,A,Investment Grade,NORMAL,1
+C3806,Finance,CCC,Speculative (High Yield),RESTRICTED,1
+C3808,Retail,A,Investment Grade,NORMAL,1
+C3809,Finance,BB,Speculative (High Yield),RESTRICTED,1
+C3811,Finance,AA,Investment Grade,NORMAL,1
+C3812,Manufacturing,A,Investment Grade,NORMAL,1
+C3813,Finance,AA,Investment Grade,NORMAL,1
+C3818,Manufacturing,AA,Investment Grade,NORMAL,1
+C3819,Retail,AAA,Investment Grade,NORMAL,1
+C3820,Energy,A,Investment Grade,NORMAL,1
+C3821,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C3822,Retail,BBB,Investment Grade,WATCHLIST,1
+C3824,Technology,BBB,Investment Grade,NORMAL,1
+C3825,Energy,AA,Investment Grade,NORMAL,1
+C3826,Healthcare,BBB,Investment Grade,NORMAL,1
+C3827,Technology,AAA,Investment Grade,NORMAL,1
+C3828,Finance,AA,Investment Grade,NORMAL,1
+C3830,Technology,BBB,Investment Grade,NORMAL,1
+C3831,Finance,CCC,Speculative (High Yield),RESTRICTED,1
+C3833,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C3834,Manufacturing,AA,Investment Grade,NORMAL,1
+C3835,Technology,AA,Investment Grade,NORMAL,1
+C3836,Finance,BBB,Investment Grade,NORMAL,1
+C3838,Manufacturing,BBB,Investment Grade,WATCHLIST,1
+C3839,Retail,BBB,Investment Grade,NORMAL,1
+C3841,Healthcare,A,Investment Grade,NORMAL,1
+C3842,Retail,B,Speculative (High Yield),RESTRICTED,1
+C3843,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C3844,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C3846,Manufacturing,A,Investment Grade,NORMAL,1
+C3847,Retail,AA,Investment Grade,NORMAL,1
+C3848,Energy,AAA,Investment Grade,NORMAL,1
+C3849,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C3851,Retail,AAA,Investment Grade,NORMAL,1
+C3852,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C3855,Finance,BBB,Investment Grade,NORMAL,1
+C3856,Healthcare,A,Investment Grade,NORMAL,1
+C3857,Manufacturing,BBB,Investment Grade,RESTRICTED,1
+C3858,Manufacturing,BB,Speculative (High Yield),RESTRICTED,1
+C3859,Energy,BBB,Investment Grade,NORMAL,1
+C3860,Retail,B,Speculative (High Yield),RESTRICTED,1
+C3861,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C3862,Manufacturing,A,Investment Grade,NORMAL,1
+C3863,Manufacturing,AA,Investment Grade,NORMAL,1
+C3864,Retail,A,Investment Grade,NORMAL,1
+C3865,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C3866,Manufacturing,AA,Investment Grade,NORMAL,1
+C3868,Manufacturing,AA,Investment Grade,NORMAL,1
+C3869,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C3870,Technology,AA,Investment Grade,NORMAL,1
+C3874,Retail,B,Speculative (High Yield),RESTRICTED,1
+C3875,Finance,BBB,Investment Grade,NORMAL,1
+C3876,Finance,AAA,Investment Grade,NORMAL,1
+C3877,Finance,AA,Investment Grade,NORMAL,1
+C3878,Energy,A,Investment Grade,NORMAL,1
+C3879,Healthcare,BBB,Investment Grade,NORMAL,1
+C3880,Healthcare,CCC,Speculative (High Yield),RESTRICTED,1
+C3881,Technology,BBB,Investment Grade,NORMAL,1
+C3883,Energy,BBB,Investment Grade,NORMAL,1
+C3884,Energy,A,Investment Grade,NORMAL,1
+C3886,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C3887,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C3889,Finance,B,Speculative (High Yield),RESTRICTED,1
+C3890,Finance,BBB,Investment Grade,NORMAL,1
+C3891,Healthcare,AAA,Investment Grade,NORMAL,1
+C3892,Retail,A,Investment Grade,NORMAL,1
+C3893,Energy,AA,Investment Grade,NORMAL,1
+C3897,Finance,A,Investment Grade,NORMAL,1
+C3899,Energy,AAA,Investment Grade,NORMAL,1
+C3900,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C3901,Technology,AA,Investment Grade,NORMAL,1
+C3903,Finance,AAA,Investment Grade,NORMAL,1
+C3905,Technology,AAA,Investment Grade,NORMAL,1
+C3906,Retail,AA,Investment Grade,NORMAL,1
+C3909,Retail,BBB,Investment Grade,NORMAL,1
+C3910,Energy,AA,Investment Grade,NORMAL,1
+C3911,Manufacturing,AA,Investment Grade,NORMAL,1
+C3913,Retail,AAA,Investment Grade,NORMAL,1
+C3914,Technology,AA,Investment Grade,NORMAL,1
+C3915,Healthcare,AAA,Investment Grade,NORMAL,1
+C3916,Manufacturing,AA,Investment Grade,NORMAL,1
+C3917,Healthcare,AA,Investment Grade,NORMAL,1
+C3918,Finance,CCC,Speculative (High Yield),RESTRICTED,1
+C3919,Manufacturing,BBB,Investment Grade,NORMAL,1
+C3920,Finance,BBB,Investment Grade,NORMAL,1
+C3922,Finance,B,Speculative (High Yield),RESTRICTED,1
+C3923,Finance,AAA,Investment Grade,NORMAL,1
+C3924,Finance,A,Investment Grade,NORMAL,1
+C3925,Manufacturing,AA,Investment Grade,NORMAL,1
+C3926,Finance,BBB,Investment Grade,NORMAL,1
+C3927,Energy,AA,Investment Grade,NORMAL,1
+C3928,Technology,AAA,Investment Grade,NORMAL,1
+C3929,Manufacturing,AA,Investment Grade,NORMAL,1
+C3930,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C3931,Manufacturing,AA,Investment Grade,NORMAL,1
+C3933,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C3934,Manufacturing,AAA,Investment Grade,NORMAL,1
+C3936,Healthcare,BBB,Investment Grade,NORMAL,1
+C3938,Technology,AA,Investment Grade,NORMAL,1
+C3940,Technology,AAA,Investment Grade,NORMAL,1
+C3942,Manufacturing,CCC,Speculative (High Yield),RESTRICTED,1
+C3943,Manufacturing,AAA,Investment Grade,NORMAL,1
+C3945,Energy,A,Investment Grade,NORMAL,1
+C3946,Energy,BBB,Investment Grade,NORMAL,1
+C3947,Finance,AA,Investment Grade,NORMAL,1
+C3948,Finance,A,Investment Grade,NORMAL,1
+C3949,Energy,A,Investment Grade,NORMAL,1
+C3950,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C3951,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C3952,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C3953,Manufacturing,A,Investment Grade,NORMAL,1
+C3955,Manufacturing,BB,Speculative (High Yield),RESTRICTED,1
+C3956,Healthcare,BBB,Investment Grade,NORMAL,1
+C3957,Healthcare,AA,Investment Grade,NORMAL,1
+C3958,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C3961,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C3962,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C3963,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C3965,Energy,A,Investment Grade,NORMAL,1
+C3966,Finance,AA,Investment Grade,NORMAL,1
+C3967,Retail,AA,Investment Grade,NORMAL,1
+C3968,Retail,A,Investment Grade,NORMAL,1
+C3970,Finance,AAA,Investment Grade,NORMAL,1
+C3971,Retail,A,Investment Grade,NORMAL,1
+C3972,Retail,BBB,Investment Grade,NORMAL,1
+C3975,Retail,A,Investment Grade,NORMAL,1
+C3976,Finance,B,Speculative (High Yield),RESTRICTED,1
+C3977,Finance,AA,Investment Grade,NORMAL,1
+C3978,Retail,AAA,Investment Grade,NORMAL,1
+C3979,Energy,B,Speculative (High Yield),RESTRICTED,1
+C3980,Retail,AAA,Investment Grade,NORMAL,1
+C3981,Technology,AA,Investment Grade,NORMAL,1
+C3982,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C3983,Healthcare,A,Investment Grade,NORMAL,1
+C3984,Energy,A,Investment Grade,NORMAL,1
+C3985,Energy,BBB,Investment Grade,NORMAL,1
+C3986,Retail,AAA,Investment Grade,NORMAL,1
+C3988,Finance,A,Investment Grade,NORMAL,1
+C3990,Technology,AAA,Investment Grade,NORMAL,1
+C3991,Retail,A,Investment Grade,NORMAL,1
+C3992,Finance,A,Investment Grade,NORMAL,1
+C3993,Manufacturing,AAA,Investment Grade,NORMAL,1
+C3994,Finance,B,Speculative (High Yield),RESTRICTED,1
+C3996,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C3998,Healthcare,BBB,Investment Grade,NORMAL,1
+C3999,Manufacturing,BB,Speculative (High Yield),RESTRICTED,1
+C4000,Manufacturing,AAA,Investment Grade,NORMAL,1
+C4002,Manufacturing,A,Investment Grade,NORMAL,1
+C4003,Healthcare,AAA,Investment Grade,NORMAL,1
+C4004,Technology,BBB,Investment Grade,NORMAL,1
+C4005,Energy,A,Investment Grade,NORMAL,1
+C4006,Manufacturing,AAA,Investment Grade,NORMAL,1
+C4007,Healthcare,BBB,Investment Grade,NORMAL,1
+C4009,Manufacturing,A,Investment Grade,NORMAL,1
+C4010,Manufacturing,A,Investment Grade,NORMAL,1
+C4011,Finance,A,Investment Grade,NORMAL,1
+C4012,Finance,B,Speculative (High Yield),RESTRICTED,1
+C4013,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C4014,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C4015,Manufacturing,BBB,Investment Grade,NORMAL,1
+C4016,Energy,AAA,Investment Grade,NORMAL,1
+C4017,Finance,A,Investment Grade,NORMAL,1
+C4018,Energy,BBB,Investment Grade,NORMAL,1
+C4019,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C4021,Retail,A,Investment Grade,NORMAL,1
+C4022,Energy,A,Investment Grade,NORMAL,1
+C4023,Energy,A,Investment Grade,NORMAL,1
+C4024,Manufacturing,BBB,Investment Grade,NORMAL,1
+C4025,Energy,AA,Investment Grade,NORMAL,1
+C4026,Healthcare,AA,Investment Grade,NORMAL,1
+C4027,Manufacturing,AAA,Investment Grade,NORMAL,1
+C4028,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C4029,Manufacturing,AAA,Investment Grade,NORMAL,1
+C4030,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C4031,Technology,A,Investment Grade,NORMAL,1
+C4032,Manufacturing,BBB,Investment Grade,NORMAL,1
+C4034,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C4035,Finance,BBB,Investment Grade,NORMAL,1
+C4036,Technology,AA,Investment Grade,NORMAL,1
+C4039,Retail,AA,Investment Grade,NORMAL,1
+C4040,Retail,AA,Investment Grade,NORMAL,1
+C4041,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C4043,Healthcare,BBB,Investment Grade,NORMAL,1
+C4045,Retail,AAA,Investment Grade,NORMAL,1
+C4046,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C4047,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C4048,Manufacturing,AA,Investment Grade,NORMAL,1
+C4049,Finance,BBB,Investment Grade,NORMAL,1
+C4051,Healthcare,AAA,Investment Grade,NORMAL,1
+C4052,Manufacturing,A,Investment Grade,NORMAL,1
+C4054,Technology,A,Investment Grade,NORMAL,1
+C4055,Technology,AA,Investment Grade,NORMAL,1
+C4058,Manufacturing,AA,Investment Grade,NORMAL,1
+C4059,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C4061,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C4062,Retail,BBB,Investment Grade,NORMAL,1
+C4063,Technology,AA,Investment Grade,NORMAL,1
+C4064,Finance,BB,Speculative (High Yield),RESTRICTED,1
+C4065,Technology,BBB,Investment Grade,NORMAL,1
+C4066,Manufacturing,A,Investment Grade,NORMAL,1
+C4068,Technology,B,Speculative (High Yield),RESTRICTED,1
+C4070,Retail,BBB,Investment Grade,NORMAL,1
+C4072,Energy,BBB,Investment Grade,WATCHLIST,1
+C4073,Retail,AA,Investment Grade,NORMAL,1
+C4074,Finance,B,Speculative (High Yield),RESTRICTED,1
+C4078,Retail,AA,Investment Grade,NORMAL,1
+C4082,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C4083,Energy,AA,Investment Grade,NORMAL,1
+C4084,Manufacturing,A,Investment Grade,NORMAL,1
+C4086,Healthcare,AA,Investment Grade,NORMAL,1
+C4088,Healthcare,AAA,Investment Grade,NORMAL,1
+C4089,Technology,AAA,Investment Grade,NORMAL,1
+C4090,Healthcare,BBB,Investment Grade,NORMAL,1
+C4091,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C4094,Energy,A,Investment Grade,NORMAL,1
+C4095,Finance,BBB,Investment Grade,NORMAL,1
+C4096,Energy,AAA,Investment Grade,NORMAL,1
+C4097,Retail,BBB,Investment Grade,NORMAL,1
+C4101,Retail,BBB,Investment Grade,NORMAL,1
+C4102,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C4106,Finance,BB,Speculative (High Yield),RESTRICTED,1
+C4110,Retail,BBB,Investment Grade,NORMAL,1
+C4111,Energy,AAA,Investment Grade,NORMAL,1
+C4112,Technology,AA,Investment Grade,NORMAL,1
+C4113,Energy,A,Investment Grade,NORMAL,1
+C4118,Healthcare,BBB,Investment Grade,NORMAL,1
+C4119,Manufacturing,A,Investment Grade,NORMAL,1
+C4120,Energy,AA,Investment Grade,NORMAL,1
+C4121,Finance,A,Investment Grade,NORMAL,1
+C4122,Energy,AA,Investment Grade,NORMAL,1
+C4123,Retail,A,Investment Grade,NORMAL,1
+C4124,Manufacturing,A,Investment Grade,NORMAL,1
+C4125,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C4126,Retail,A,Investment Grade,NORMAL,1
+C4128,Retail,B,Speculative (High Yield),RESTRICTED,1
+C4129,Retail,AA,Investment Grade,NORMAL,1
+C4130,Healthcare,AAA,Investment Grade,NORMAL,1
+C4131,Energy,AA,Investment Grade,NORMAL,1
+C4132,Technology,AA,Investment Grade,NORMAL,1
+C4133,Manufacturing,CCC,Speculative (High Yield),RESTRICTED,1
+C4136,Retail,BBB,Investment Grade,NORMAL,1
+C4137,Retail,BB,Speculative (High Yield),RESTRICTED,1
+C4138,Retail,A,Investment Grade,NORMAL,1
+C4140,Finance,A,Investment Grade,NORMAL,1
+C4142,Technology,AAA,Investment Grade,NORMAL,1
+C4143,Technology,A,Investment Grade,NORMAL,1
+C4144,Healthcare,BBB,Investment Grade,NORMAL,1
+C4145,Retail,CCC,Speculative (High Yield),RESTRICTED,1
+C4146,Finance,BB,Speculative (High Yield),RESTRICTED,1
+C4149,Manufacturing,A,Investment Grade,NORMAL,1
+C4150,Finance,AAA,Investment Grade,NORMAL,1
+C4152,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C4154,Finance,AA,Investment Grade,NORMAL,1
+C4155,Retail,BBB,Investment Grade,NORMAL,1
+C4158,Technology,BB,Speculative (High Yield),RESTRICTED,1
+C4161,Finance,BBB,Investment Grade,NORMAL,1
+C4162,Finance,BBB,Investment Grade,NORMAL,1
+C4163,Finance,A,Investment Grade,NORMAL,1
+C4165,Energy,B,Speculative (High Yield),RESTRICTED,1
+C4166,Manufacturing,BBB,Investment Grade,NORMAL,1
+C4167,Healthcare,BBB,Investment Grade,NORMAL,1
+C4168,Energy,A,Investment Grade,NORMAL,1
+C4169,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C4171,Manufacturing,AA,Investment Grade,NORMAL,1
+C4173,Technology,A,Investment Grade,NORMAL,1
+C4175,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C4176,Technology,BB,Speculative (High Yield),RESTRICTED,1
+C4177,Technology,BBB,Investment Grade,NORMAL,1
+C4179,Retail,BBB,Investment Grade,NORMAL,1
+C4180,Retail,A,Investment Grade,NORMAL,1
+C4181,Manufacturing,A,Investment Grade,NORMAL,1
+C4182,Retail,AA,Investment Grade,NORMAL,1
+C4184,Retail,AAA,Investment Grade,NORMAL,1
+C4187,Retail,CCC,Speculative (High Yield),RESTRICTED,1
+C4188,Healthcare,AAA,Investment Grade,NORMAL,1
+C4190,Energy,BBB,Investment Grade,NORMAL,1
+C4191,Retail,AA,Investment Grade,NORMAL,1
+C4193,Finance,A,Investment Grade,NORMAL,1
+C4195,Retail,A,Investment Grade,NORMAL,1
+C4197,Technology,BB,Speculative (High Yield),RESTRICTED,1
+C4198,Retail,A,Investment Grade,NORMAL,1
+C4199,Technology,AA,Investment Grade,NORMAL,1
+C4200,Finance,A,Investment Grade,NORMAL,1
+C4201,Retail,BBB,Investment Grade,NORMAL,1
+C4202,Technology,BB,Speculative (High Yield),RESTRICTED,1
+C4204,Finance,B,Speculative (High Yield),RESTRICTED,1
+C4205,Energy,AAA,Investment Grade,NORMAL,1
+C4207,Finance,AAA,Investment Grade,NORMAL,1
+C4208,Energy,BB,Speculative (High Yield),RESTRICTED,1
+C4209,Finance,BBB,Investment Grade,NORMAL,1
+C4210,Healthcare,CCC,Speculative (High Yield),RESTRICTED,1
+C4211,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C4212,Finance,A,Investment Grade,NORMAL,1
+C4213,Finance,BBB,Investment Grade,NORMAL,1
+C4216,Retail,BBB,Investment Grade,NORMAL,1
+C4217,Finance,A,Investment Grade,NORMAL,1
+C4218,Healthcare,A,Investment Grade,NORMAL,1
+C4219,Finance,A,Investment Grade,NORMAL,1
+C4223,Technology,BBB,Investment Grade,NORMAL,1
+C4225,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C4227,Technology,AA,Investment Grade,NORMAL,1
+C4228,Healthcare,A,Investment Grade,NORMAL,1
+C4229,Technology,BBB,Investment Grade,WATCHLIST,1
+C4231,Healthcare,AAA,Investment Grade,NORMAL,1
+C4233,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C4235,Manufacturing,CCC,Speculative (High Yield),RESTRICTED,1
+C4236,Finance,BBB,Investment Grade,WATCHLIST,1
+C4237,Technology,B,Speculative (High Yield),RESTRICTED,1
+C4238,Manufacturing,BBB,Investment Grade,WATCHLIST,1
+C4239,Healthcare,AAA,Investment Grade,NORMAL,1
+C4241,Retail,B,Speculative (High Yield),RESTRICTED,1
+C4242,Manufacturing,AAA,Investment Grade,NORMAL,1
+C4244,Technology,A,Investment Grade,NORMAL,1
+C4245,Energy,AAA,Investment Grade,NORMAL,1
+C4246,Finance,BBB,Investment Grade,NORMAL,1
+C4247,Energy,A,Investment Grade,NORMAL,1
+C4248,Energy,BBB,Investment Grade,NORMAL,1
+C4250,Manufacturing,A,Investment Grade,NORMAL,1
+C4253,Technology,B,Speculative (High Yield),RESTRICTED,1
+C4254,Energy,BB,Speculative (High Yield),RESTRICTED,1
+C4255,Energy,BBB,Investment Grade,NORMAL,1
+C4256,Retail,AA,Investment Grade,NORMAL,1
+C4257,Manufacturing,BBB,Investment Grade,NORMAL,1
+C4258,Energy,BBB,Investment Grade,NORMAL,1
+C4259,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C4261,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C4265,Finance,AA,Investment Grade,NORMAL,1
+C4266,Technology,BBB,Investment Grade,WATCHLIST,1
+C4268,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C4269,Retail,A,Investment Grade,NORMAL,1
+C4270,Healthcare,A,Investment Grade,NORMAL,1
+C4272,Retail,BBB,Investment Grade,NORMAL,1
+C4273,Healthcare,A,Investment Grade,NORMAL,1
+C4274,Manufacturing,BBB,Investment Grade,NORMAL,1
+C4275,Energy,AAA,Investment Grade,NORMAL,1
+C4276,Finance,B,Speculative (High Yield),RESTRICTED,1
+C4278,Healthcare,AA,Investment Grade,NORMAL,1
+C4280,Energy,BBB,Investment Grade,NORMAL,1
+C4281,Healthcare,A,Investment Grade,NORMAL,1
+C4282,Retail,CCC,Speculative (High Yield),RESTRICTED,1
+C4284,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C4288,Manufacturing,A,Investment Grade,NORMAL,1
+C4289,Healthcare,A,Investment Grade,NORMAL,1
+C4292,Finance,A,Investment Grade,NORMAL,1
+C4294,Technology,AA,Investment Grade,NORMAL,1
+C4297,Technology,A,Investment Grade,NORMAL,1
+C4298,Energy,AA,Investment Grade,NORMAL,1
+C4299,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C4301,Retail,B,Speculative (High Yield),RESTRICTED,1
+C4303,Energy,AA,Investment Grade,NORMAL,1
+C4305,Retail,A,Investment Grade,NORMAL,1
+C4306,Retail,AA,Investment Grade,NORMAL,1
+C4309,Energy,AA,Investment Grade,NORMAL,1
+C4310,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C4312,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C4313,Technology,BBB,Investment Grade,NORMAL,1
+C4314,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C4315,Retail,BB,Speculative (High Yield),RESTRICTED,1
+C4316,Manufacturing,AA,Investment Grade,NORMAL,1
+C4318,Healthcare,BBB,Investment Grade,NORMAL,1
+C4319,Technology,A,Investment Grade,NORMAL,1
+C4320,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C4321,Energy,A,Investment Grade,NORMAL,1
+C4323,Retail,AAA,Investment Grade,NORMAL,1
+C4324,Technology,AA,Investment Grade,NORMAL,1
+C4325,Manufacturing,BBB,Investment Grade,WATCHLIST,1
+C4326,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C4328,Technology,BBB,Investment Grade,NORMAL,1
+C4331,Finance,CCC,Speculative (High Yield),RESTRICTED,1
+C4332,Energy,B,Speculative (High Yield),RESTRICTED,1
+C4333,Manufacturing,AA,Investment Grade,NORMAL,1
+C4335,Energy,B,Speculative (High Yield),RESTRICTED,1
+C4336,Finance,BB,Speculative (High Yield),RESTRICTED,1
+C4338,Energy,BBB,Investment Grade,NORMAL,1
+C4339,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C4341,Finance,AA,Investment Grade,NORMAL,1
+C4342,Finance,AA,Investment Grade,NORMAL,1
+C4343,Healthcare,AA,Investment Grade,NORMAL,1
+C4344,Technology,A,Investment Grade,NORMAL,1
+C4345,Retail,BBB,Investment Grade,NORMAL,1
+C4346,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C4347,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C4348,Healthcare,AA,Investment Grade,NORMAL,1
+C4349,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C4353,Finance,AA,Investment Grade,NORMAL,1
+C4354,Retail,A,Investment Grade,NORMAL,1
+C4356,Retail,A,Investment Grade,NORMAL,1
+C4357,Manufacturing,BBB,Investment Grade,NORMAL,1
+C4358,Healthcare,BBB,Investment Grade,NORMAL,1
+C4359,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C4360,Retail,BBB,Investment Grade,NORMAL,1
+C4361,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C4363,Healthcare,BBB,Investment Grade,NORMAL,1
+C4367,Finance,B,Speculative (High Yield),RESTRICTED,1
+C4369,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C4370,Energy,AAA,Investment Grade,NORMAL,1
+C4371,Finance,A,Investment Grade,NORMAL,1
+C4373,Energy,B,Speculative (High Yield),RESTRICTED,1
+C4376,Retail,AAA,Investment Grade,NORMAL,1
+C4377,Healthcare,A,Investment Grade,NORMAL,1
+C4378,Finance,BBB,Investment Grade,NORMAL,1
+C4379,Healthcare,AA,Investment Grade,NORMAL,1
+C4381,Manufacturing,CCC,Speculative (High Yield),RESTRICTED,1
+C4382,Energy,CCC,Speculative (High Yield),RESTRICTED,1
+C4383,Manufacturing,A,Investment Grade,NORMAL,1
+C4384,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C4387,Healthcare,BBB,Investment Grade,NORMAL,1
+C4388,Healthcare,BBB,Investment Grade,NORMAL,1
+C4389,Finance,BBB,Investment Grade,NORMAL,1
+C4390,Retail,A,Investment Grade,WATCHLIST,1
+C4391,Technology,AAA,Investment Grade,NORMAL,1
+C4394,Retail,A,Investment Grade,NORMAL,1
+C4395,Retail,A,Investment Grade,NORMAL,1
+C4396,Healthcare,A,Investment Grade,NORMAL,1
+C4397,Technology,AAA,Investment Grade,NORMAL,1
+C4399,Energy,AAA,Investment Grade,NORMAL,1
+C4400,Energy,A,Investment Grade,NORMAL,1
+C4401,Manufacturing,BBB,Investment Grade,NORMAL,1
+C4402,Healthcare,AA,Investment Grade,NORMAL,1
+C4403,Energy,A,Investment Grade,NORMAL,1
+C4405,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C4407,Healthcare,CCC,Speculative (High Yield),RESTRICTED,1
+C4408,Energy,AAA,Investment Grade,NORMAL,1
+C4409,Finance,BBB,Investment Grade,NORMAL,1
+C4410,Healthcare,BBB,Investment Grade,NORMAL,1
+C4412,Healthcare,AA,Investment Grade,NORMAL,1
+C4413,Retail,A,Investment Grade,NORMAL,1
+C4414,Finance,BBB,Investment Grade,NORMAL,1
+C4415,Healthcare,BBB,Investment Grade,NORMAL,1
+C4416,Technology,B,Speculative (High Yield),RESTRICTED,1
+C4417,Manufacturing,BBB,Investment Grade,NORMAL,1
+C4418,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C4419,Healthcare,AAA,Investment Grade,NORMAL,1
+C4422,Retail,AA,Investment Grade,NORMAL,1
+C4423,Healthcare,BBB,Investment Grade,NORMAL,1
+C4425,Healthcare,AA,Investment Grade,NORMAL,1
+C4426,Retail,A,Investment Grade,NORMAL,1
+C4427,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C4428,Energy,BBB,Investment Grade,NORMAL,1
+C4429,Energy,BBB,Investment Grade,NORMAL,1
+C4430,Retail,BBB,Investment Grade,NORMAL,1
+C4434,Healthcare,BBB,Investment Grade,NORMAL,1
+C4436,Energy,AA,Investment Grade,NORMAL,1
+C4437,Energy,A,Investment Grade,NORMAL,1
+C4438,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C4439,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C4440,Energy,BBB,Investment Grade,NORMAL,1
+C4441,Technology,BBB,Investment Grade,NORMAL,1
+C4442,Technology,AA,Investment Grade,NORMAL,1
+C4443,Healthcare,A,Investment Grade,NORMAL,1
+C4444,Energy,BBB,Investment Grade,NORMAL,1
+C4445,Technology,AA,Investment Grade,NORMAL,1
+C4446,Healthcare,BB,Speculative (High Yield),RESTRICTED,1
+C4449,Technology,BBB,Investment Grade,RESTRICTED,1
+C4450,Healthcare,AA,Investment Grade,NORMAL,1
+C4451,Retail,BBB,Investment Grade,NORMAL,1
+C4452,Technology,B,Speculative (High Yield),RESTRICTED,1
+C4453,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C4454,Finance,AA,Investment Grade,NORMAL,1
+C4455,Retail,AA,Investment Grade,NORMAL,1
+C4456,Manufacturing,A,Investment Grade,NORMAL,1
+C4458,Energy,BBB,Investment Grade,NORMAL,1
+C4459,Retail,BBB,Investment Grade,NORMAL,1
+C4461,Retail,A,Investment Grade,NORMAL,1
+C4462,Energy,AAA,Investment Grade,NORMAL,1
+C4463,Technology,AA,Investment Grade,NORMAL,1
+C4465,Healthcare,A,Investment Grade,NORMAL,1
+C4466,Technology,AAA,Investment Grade,NORMAL,1
+C4467,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C4468,Technology,BBB,Investment Grade,NORMAL,1
+C4469,Retail,AA,Investment Grade,NORMAL,1
+C4470,Energy,AA,Investment Grade,NORMAL,1
+C4472,Healthcare,AA,Investment Grade,NORMAL,1
+C4473,Technology,AA,Investment Grade,NORMAL,1
+C4478,Technology,A,Investment Grade,NORMAL,1
+C4481,Technology,BB,Speculative (High Yield),RESTRICTED,1
+C4482,Energy,BBB,Investment Grade,NORMAL,1
+C4483,Technology,AA,Investment Grade,NORMAL,1
+C4484,Finance,AA,Investment Grade,NORMAL,1
+C4485,Energy,AA,Investment Grade,NORMAL,1
+C4487,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C4491,Energy,BBB,Investment Grade,NORMAL,1
+C4492,Finance,AA,Investment Grade,NORMAL,1
+C4495,Energy,A,Investment Grade,NORMAL,1
+C4496,Technology,BBB,Investment Grade,NORMAL,1
+C4497,Manufacturing,BBB,Investment Grade,NORMAL,1
+C4498,Finance,BBB,Investment Grade,NORMAL,1
+C4499,Technology,AA,Investment Grade,NORMAL,1
+C4500,Retail,AA,Investment Grade,NORMAL,1
+C4502,Healthcare,AAA,Investment Grade,NORMAL,1
+C4503,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C4504,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C4505,Technology,BB,Speculative (High Yield),RESTRICTED,1
+C4509,Energy,BBB,Investment Grade,WATCHLIST,1
+C4510,Retail,A,Investment Grade,NORMAL,1
+C4512,Retail,BB,Speculative (High Yield),RESTRICTED,1
+C4514,Healthcare,AA,Investment Grade,NORMAL,1
+C4515,Finance,B,Speculative (High Yield),RESTRICTED,1
+C4517,Technology,AA,Investment Grade,NORMAL,1
+C4521,Technology,BBB,Investment Grade,NORMAL,1
+C4524,Energy,CCC,Speculative (High Yield),RESTRICTED,1
+C4525,Healthcare,AA,Investment Grade,NORMAL,1
+C4526,Energy,AA,Investment Grade,NORMAL,1
+C4527,Manufacturing,BBB,Investment Grade,NORMAL,1
+C4529,Retail,AAA,Investment Grade,NORMAL,1
+C4530,Retail,AA,Investment Grade,NORMAL,1
+C4531,Manufacturing,A,Investment Grade,NORMAL,1
+C4533,Technology,AA,Investment Grade,NORMAL,1
+C4535,Technology,BBB,Investment Grade,NORMAL,1
+C4536,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C4537,Healthcare,BBB,Investment Grade,NORMAL,1
+C4538,Healthcare,AAA,Investment Grade,NORMAL,1
+C4539,Retail,B,Speculative (High Yield),RESTRICTED,1
+C4540,Healthcare,BBB,Investment Grade,NORMAL,1
+C4541,Technology,A,Investment Grade,NORMAL,1
+C4543,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C4545,Technology,AAA,Investment Grade,NORMAL,1
+C4547,Retail,AA,Investment Grade,NORMAL,1
+C4549,Energy,A,Investment Grade,NORMAL,1
+C4551,Finance,A,Investment Grade,NORMAL,1
+C4552,Finance,BBB,Investment Grade,NORMAL,1
+C4553,Energy,A,Investment Grade,NORMAL,1
+C4554,Manufacturing,AA,Investment Grade,NORMAL,1
+C4555,Manufacturing,BB,Speculative (High Yield),RESTRICTED,1
+C4556,Retail,AAA,Investment Grade,NORMAL,1
+C4557,Energy,BBB,Investment Grade,NORMAL,1
+C4558,Retail,BBB,Investment Grade,NORMAL,1
+C4559,Retail,A,Investment Grade,NORMAL,1
+C4560,Healthcare,AAA,Investment Grade,NORMAL,1
+C4561,Healthcare,BBB,Investment Grade,NORMAL,1
+C4563,Finance,BBB,Investment Grade,NORMAL,1
+C4564,Retail,AAA,Investment Grade,NORMAL,1
+C4565,Finance,A,Investment Grade,NORMAL,1
+C4566,Technology,A,Investment Grade,NORMAL,1
+C4569,Finance,BBB,Investment Grade,NORMAL,1
+C4571,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C4573,Healthcare,BBB,Investment Grade,WATCHLIST,1
+C4577,Finance,A,Investment Grade,NORMAL,1
+C4579,Healthcare,AAA,Investment Grade,NORMAL,1
+C4580,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C4581,Healthcare,AAA,Investment Grade,NORMAL,1
+C4583,Technology,BBB,Investment Grade,NORMAL,1
+C4584,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C4585,Manufacturing,AA,Investment Grade,NORMAL,1
+C4586,Technology,A,Investment Grade,NORMAL,1
+C4589,Retail,AAA,Investment Grade,NORMAL,1
+C4590,Finance,BBB,Investment Grade,NORMAL,1
+C4591,Healthcare,AAA,Investment Grade,NORMAL,1
+C4592,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C4593,Finance,B,Speculative (High Yield),RESTRICTED,1
+C4594,Healthcare,AAA,Investment Grade,NORMAL,1
+C4595,Technology,A,Investment Grade,NORMAL,1
+C4596,Technology,BBB,Investment Grade,NORMAL,1
+C4597,Manufacturing,A,Investment Grade,NORMAL,1
+C4598,Energy,A,Investment Grade,NORMAL,1
+C4599,Healthcare,BBB,Investment Grade,NORMAL,1
+C4600,Energy,AAA,Investment Grade,NORMAL,1
+C4601,Finance,BBB,Investment Grade,NORMAL,1
+C4605,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C4606,Finance,AAA,Investment Grade,NORMAL,1
+C4609,Manufacturing,AAA,Investment Grade,NORMAL,1
+C4613,Energy,BBB,Investment Grade,WATCHLIST,1
+C4614,Energy,BBB,Investment Grade,NORMAL,1
+C4615,Manufacturing,BB,Speculative (High Yield),RESTRICTED,1
+C4617,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C4618,Technology,BBB,Investment Grade,NORMAL,1
+C4619,Retail,AA,Investment Grade,NORMAL,1
+C4621,Retail,CCC,Speculative (High Yield),RESTRICTED,1
+C4622,Retail,BB,Speculative (High Yield),RESTRICTED,1
+C4624,Energy,BBB,Investment Grade,NORMAL,1
+C4625,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C4626,Energy,A,Investment Grade,NORMAL,1
+C4628,Technology,B,Speculative (High Yield),RESTRICTED,1
+C4630,Manufacturing,BBB,Investment Grade,NORMAL,1
+C4631,Technology,AA,Investment Grade,NORMAL,1
+C4632,Manufacturing,A,Investment Grade,NORMAL,1
+C4633,Retail,BB,Speculative (High Yield),RESTRICTED,1
+C4634,Technology,A,Investment Grade,NORMAL,1
+C4635,Healthcare,CCC,Speculative (High Yield),RESTRICTED,1
+C4637,Healthcare,A,Investment Grade,NORMAL,1
+C4638,Retail,AAA,Investment Grade,NORMAL,1
+C4639,Manufacturing,BBB,Investment Grade,NORMAL,1
+C4640,Retail,A,Investment Grade,NORMAL,1
+C4642,Retail,A,Investment Grade,NORMAL,1
+C4643,Technology,A,Investment Grade,NORMAL,1
+C4645,Technology,BBB,Investment Grade,NORMAL,1
+C4646,Finance,AAA,Investment Grade,NORMAL,1
+C4647,Manufacturing,AAA,Investment Grade,NORMAL,1
+C4648,Retail,BBB,Investment Grade,NORMAL,1
+C4649,Finance,B,Speculative (High Yield),RESTRICTED,1
+C4650,Manufacturing,BB,Speculative (High Yield),RESTRICTED,1
+C4651,Manufacturing,BBB,Investment Grade,RESTRICTED,1
+C4652,Technology,AA,Investment Grade,NORMAL,1
+C4653,Technology,AA,Investment Grade,NORMAL,1
+C4654,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C4655,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C4656,Manufacturing,AA,Investment Grade,NORMAL,1
+C4658,Retail,AAA,Investment Grade,NORMAL,1
+C4659,Energy,A,Investment Grade,NORMAL,1
+C4661,Finance,AA,Investment Grade,NORMAL,1
+C4662,Finance,AAA,Investment Grade,NORMAL,1
+C4664,Finance,A,Investment Grade,NORMAL,1
+C4665,Retail,BBB,Investment Grade,WATCHLIST,1
+C4666,Energy,A,Investment Grade,NORMAL,1
+C4667,Healthcare,AAA,Investment Grade,NORMAL,1
+C4668,Manufacturing,AA,Investment Grade,NORMAL,1
+C4669,Energy,A,Investment Grade,NORMAL,1
+C4671,Manufacturing,AA,Investment Grade,NORMAL,1
+C4673,Retail,A,Investment Grade,NORMAL,1
+C4674,Healthcare,AAA,Investment Grade,NORMAL,1
+C4675,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C4676,Retail,A,Investment Grade,NORMAL,1
+C4678,Energy,A,Investment Grade,NORMAL,1
+C4679,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C4681,Energy,AAA,Investment Grade,NORMAL,1
+C4682,Energy,AAA,Investment Grade,NORMAL,1
+C4683,Healthcare,A,Investment Grade,NORMAL,1
+C4685,Technology,BBB,Investment Grade,WATCHLIST,1
+C4687,Manufacturing,A,Investment Grade,NORMAL,1
+C4688,Technology,BB,Speculative (High Yield),RESTRICTED,1
+C4689,Energy,CCC,Speculative (High Yield),RESTRICTED,1
+C4690,Healthcare,BBB,Investment Grade,NORMAL,1
+C4691,Finance,A,Investment Grade,WATCHLIST,1
+C4692,Finance,B,Speculative (High Yield),RESTRICTED,1
+C4693,Healthcare,AAA,Investment Grade,NORMAL,1
+C4694,Manufacturing,AA,Investment Grade,NORMAL,1
+C4696,Technology,BBB,Investment Grade,NORMAL,1
+C4697,Healthcare,CCC,Speculative (High Yield),RESTRICTED,1
+C4700,Manufacturing,AA,Investment Grade,NORMAL,1
+C4701,Energy,BBB,Investment Grade,WATCHLIST,1
+C4704,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C4705,Manufacturing,BBB,Investment Grade,WATCHLIST,1
+C4706,Retail,AA,Investment Grade,NORMAL,1
+C4707,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C4708,Finance,A,Investment Grade,NORMAL,1
+C4709,Finance,A,Investment Grade,NORMAL,1
+C4710,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C4712,Manufacturing,AA,Investment Grade,NORMAL,1
+C4713,Technology,AAA,Investment Grade,NORMAL,1
+C4714,Healthcare,AA,Investment Grade,NORMAL,1
+C4718,Technology,AAA,Investment Grade,NORMAL,1
+C4719,Energy,BB,Speculative (High Yield),RESTRICTED,1
+C4720,Manufacturing,BBB,Investment Grade,NORMAL,1
+C4721,Healthcare,BB,Speculative (High Yield),RESTRICTED,1
+C4723,Manufacturing,AAA,Investment Grade,NORMAL,1
+C4724,Energy,BBB,Investment Grade,NORMAL,1
+C4725,Finance,B,Speculative (High Yield),RESTRICTED,1
+C4726,Finance,BBB,Investment Grade,NORMAL,1
+C4727,Technology,B,Speculative (High Yield),RESTRICTED,1
+C4729,Finance,AAA,Investment Grade,NORMAL,1
+C4731,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C4732,Energy,A,Investment Grade,NORMAL,1
+C4733,Healthcare,AAA,Investment Grade,NORMAL,1
+C4734,Finance,A,Investment Grade,NORMAL,1
+C4738,Healthcare,AAA,Investment Grade,NORMAL,1
+C4739,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C4740,Healthcare,AA,Investment Grade,NORMAL,1
+C4742,Finance,A,Investment Grade,NORMAL,1
+C4744,Manufacturing,BB,Speculative (High Yield),RESTRICTED,1
+C4745,Finance,BB,Speculative (High Yield),RESTRICTED,1
+C4746,Manufacturing,A,Investment Grade,NORMAL,1
+C4747,Finance,A,Investment Grade,NORMAL,1
+C4749,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C4750,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C4751,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C4752,Technology,BBB,Investment Grade,NORMAL,1
+C4753,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C4754,Energy,AA,Investment Grade,NORMAL,1
+C4755,Manufacturing,A,Investment Grade,NORMAL,1
+C4756,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C4757,Finance,AA,Investment Grade,NORMAL,1
+C4760,Energy,AAA,Investment Grade,NORMAL,1
+C4762,Retail,AA,Investment Grade,NORMAL,1
+C4763,Retail,A,Investment Grade,NORMAL,1
+C4764,Healthcare,BB,Speculative (High Yield),RESTRICTED,1
+C4766,Manufacturing,BBB,Investment Grade,NORMAL,1
+C4767,Healthcare,BBB,Investment Grade,NORMAL,1
+C4768,Finance,BBB,Investment Grade,NORMAL,1
+C4769,Technology,AA,Investment Grade,NORMAL,1
+C4772,Energy,BBB,Investment Grade,NORMAL,1
+C4773,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C4774,Manufacturing,AAA,Investment Grade,NORMAL,1
+C4775,Finance,BBB,Investment Grade,NORMAL,1
+C4776,Healthcare,BBB,Investment Grade,NORMAL,1
+C4777,Manufacturing,AAA,Investment Grade,NORMAL,1
+C4778,Finance,BBB,Investment Grade,NORMAL,1
+C4779,Energy,AAA,Investment Grade,NORMAL,1
+C4784,Technology,BBB,Investment Grade,NORMAL,1
+C4786,Manufacturing,BBB,Investment Grade,NORMAL,1
+C4787,Manufacturing,A,Investment Grade,NORMAL,1
+C4789,Finance,BBB,Investment Grade,NORMAL,1
+C4791,Manufacturing,A,Investment Grade,NORMAL,1
+C4792,Manufacturing,BBB,Investment Grade,NORMAL,1
+C4793,Energy,AAA,Investment Grade,NORMAL,1
+C4794,Healthcare,A,Investment Grade,NORMAL,1
+C4795,Manufacturing,A,Investment Grade,NORMAL,1
+C4796,Healthcare,AA,Investment Grade,NORMAL,1
+C4797,Technology,AA,Investment Grade,NORMAL,1
+C4798,Manufacturing,AA,Investment Grade,NORMAL,1
+C4799,Technology,CCC,Speculative (High Yield),RESTRICTED,1
+C4800,Retail,A,Investment Grade,NORMAL,1
+C4802,Finance,B,Speculative (High Yield),RESTRICTED,1
+C4804,Manufacturing,A,Investment Grade,NORMAL,1
+C4806,Technology,B,Speculative (High Yield),RESTRICTED,1
+C4807,Healthcare,BBB,Investment Grade,NORMAL,1
+C4808,Manufacturing,A,Investment Grade,NORMAL,1
+C4810,Retail,A,Investment Grade,NORMAL,1
+C4811,Energy,BB,Speculative (High Yield),RESTRICTED,1
+C4812,Energy,AA,Investment Grade,NORMAL,1
+C4813,Finance,B,Speculative (High Yield),RESTRICTED,1
+C4814,Healthcare,BBB,Investment Grade,NORMAL,1
+C4817,Energy,AAA,Investment Grade,NORMAL,1
+C4819,Healthcare,AAA,Investment Grade,NORMAL,1
+C4820,Finance,CCC,Speculative (High Yield),RESTRICTED,1
+C4821,Finance,AA,Investment Grade,NORMAL,1
+C4822,Finance,B,Speculative (High Yield),RESTRICTED,1
+C4823,Technology,AA,Investment Grade,NORMAL,1
+C4824,Finance,A,Investment Grade,NORMAL,1
+C4825,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C4826,Finance,A,Investment Grade,NORMAL,1
+C4828,Finance,A,Investment Grade,NORMAL,1
+C4829,Technology,BBB,Investment Grade,NORMAL,1
+C4830,Energy,BBB,Investment Grade,WATCHLIST,1
+C4832,Manufacturing,BBB,Investment Grade,WATCHLIST,1
+C4833,Energy,AA,Investment Grade,NORMAL,1
+C4835,Retail,BBB,Investment Grade,NORMAL,1
+C4836,Healthcare,AA,Investment Grade,NORMAL,1
+C4837,Technology,A,Investment Grade,NORMAL,1
+C4838,Manufacturing,BBB,Investment Grade,NORMAL,1
+C4841,Technology,AAA,Investment Grade,NORMAL,1
+C4846,Energy,BB,Speculative (High Yield),RESTRICTED,1
+C4847,Manufacturing,AAA,Investment Grade,NORMAL,1
+C4848,Finance,A,Investment Grade,NORMAL,1
+C4849,Technology,AA,Investment Grade,NORMAL,1
+C4850,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C4852,Retail,AA,Investment Grade,NORMAL,1
+C4854,Manufacturing,AAA,Investment Grade,NORMAL,1
+C4855,Healthcare,AA,Investment Grade,NORMAL,1
+C4856,Finance,A,Investment Grade,NORMAL,1
+C4858,Energy,A,Investment Grade,NORMAL,1
+C4859,Energy,AA,Investment Grade,NORMAL,1
+C4861,Finance,A,Investment Grade,NORMAL,1
+C4862,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C4865,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C4866,Energy,A,Investment Grade,NORMAL,1
+C4867,Finance,BBB,Investment Grade,NORMAL,1
+C4869,Retail,A,Investment Grade,NORMAL,1
+C4870,Healthcare,AA,Investment Grade,NORMAL,1
+C4871,Manufacturing,A,Investment Grade,NORMAL,1
+C4872,Finance,B,Speculative (High Yield),RESTRICTED,1
+C4873,Technology,A,Investment Grade,NORMAL,1
+C4874,Technology,AA,Investment Grade,NORMAL,1
+C4875,Manufacturing,AAA,Investment Grade,NORMAL,1
+C4876,Retail,AA,Investment Grade,NORMAL,1
+C4877,Technology,AAA,Investment Grade,NORMAL,1
+C4878,Energy,BBB,Investment Grade,NORMAL,1
+C4879,Technology,A,Investment Grade,NORMAL,1
+C4880,Finance,AA,Investment Grade,NORMAL,1
+C4882,Retail,A,Investment Grade,NORMAL,1
+C4883,Finance,AA,Investment Grade,NORMAL,1
+C4884,Technology,AA,Investment Grade,NORMAL,1
+C4885,Energy,BBB,Investment Grade,NORMAL,1
+C4889,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C4890,Manufacturing,AA,Investment Grade,NORMAL,1
+C4891,Healthcare,BBB,Investment Grade,NORMAL,1
+C4892,Finance,A,Investment Grade,NORMAL,1
+C4893,Manufacturing,A,Investment Grade,NORMAL,1
+C4894,Retail,A,Investment Grade,NORMAL,1
+C4895,Technology,A,Investment Grade,NORMAL,1
+C4896,Retail,AAA,Investment Grade,NORMAL,1
+C4897,Retail,BBB,Investment Grade,RESTRICTED,1
+C4898,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C4899,Healthcare,AAA,Investment Grade,NORMAL,1
+C4900,Finance,AA,Investment Grade,NORMAL,1
+C4902,Manufacturing,AA,Investment Grade,NORMAL,1
+C4903,Manufacturing,AA,Investment Grade,NORMAL,1
+C4904,Manufacturing,A,Investment Grade,NORMAL,1
+C4905,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C4907,Technology,B,Speculative (High Yield),RESTRICTED,1
+C4908,Energy,BBB,Investment Grade,NORMAL,1
+C4909,Retail,BBB,Investment Grade,NORMAL,1
+C4910,Healthcare,A,Investment Grade,NORMAL,1
+C4911,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C4915,Finance,B,Speculative (High Yield),RESTRICTED,1
+C4916,Finance,BBB,Investment Grade,NORMAL,1
+C4921,Energy,A,Investment Grade,NORMAL,1
+C4922,Retail,AAA,Investment Grade,NORMAL,1
+C4923,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C4924,Technology,AA,Investment Grade,NORMAL,1
+C4925,Retail,A,Investment Grade,NORMAL,1
+C4926,Finance,AA,Investment Grade,NORMAL,1
+C4927,Retail,AAA,Investment Grade,NORMAL,1
+C4929,Technology,BBB,Investment Grade,NORMAL,1
+C4932,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C4933,Healthcare,A,Investment Grade,NORMAL,1
+C4934,Manufacturing,AA,Investment Grade,NORMAL,1
+C4936,Retail,AAA,Investment Grade,NORMAL,1
+C4937,Retail,A,Investment Grade,NORMAL,1
+C4938,Technology,CCC,Speculative (High Yield),RESTRICTED,1
+C4941,Retail,B,Speculative (High Yield),RESTRICTED,1
+C4942,Healthcare,BBB,Investment Grade,NORMAL,1
+C4943,Manufacturing,BB,Speculative (High Yield),RESTRICTED,1
+C4944,Manufacturing,BBB,Investment Grade,NORMAL,1
+C4945,Technology,BBB,Investment Grade,NORMAL,1
+C4946,Healthcare,BBB,Investment Grade,NORMAL,1
+C4947,Manufacturing,AAA,Investment Grade,NORMAL,1
+C4951,Technology,AAA,Investment Grade,NORMAL,1
+C4952,Retail,A,Investment Grade,NORMAL,1
+C4953,Technology,CCC,Speculative (High Yield),RESTRICTED,1
+C4954,Technology,AA,Investment Grade,NORMAL,1
+C4955,Finance,AAA,Investment Grade,NORMAL,1
+C4958,Finance,AA,Investment Grade,NORMAL,1
+C4959,Energy,AA,Investment Grade,NORMAL,1
+C4960,Retail,BBB,Investment Grade,NORMAL,1
+C4961,Retail,AA,Investment Grade,NORMAL,1
+C4962,Technology,BB,Speculative (High Yield),RESTRICTED,1
+C4963,Technology,A,Investment Grade,NORMAL,1
+C4966,Energy,AAA,Investment Grade,NORMAL,1
+C4968,Technology,AAA,Investment Grade,NORMAL,1
+C4969,Manufacturing,AA,Investment Grade,NORMAL,1
+C4971,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C4973,Technology,AAA,Investment Grade,NORMAL,1
+C4974,Finance,BBB,Investment Grade,NORMAL,1
+C4975,Retail,AAA,Investment Grade,NORMAL,1
+C4979,Manufacturing,A,Investment Grade,NORMAL,1
+C4980,Healthcare,AA,Investment Grade,NORMAL,1
+C4981,Healthcare,A,Investment Grade,NORMAL,1
+C4982,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C4984,Technology,AAA,Investment Grade,NORMAL,1
+C4985,Technology,A,Investment Grade,NORMAL,1
+C4986,Healthcare,AA,Investment Grade,NORMAL,1
+C4988,Manufacturing,A,Investment Grade,NORMAL,1
+C4989,Healthcare,AAA,Investment Grade,NORMAL,1
+C4990,Energy,BB,Speculative (High Yield),RESTRICTED,1
+C4992,Retail,AAA,Investment Grade,NORMAL,1
+C4994,Manufacturing,AA,Investment Grade,NORMAL,1
+C4995,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C4996,Technology,BB,Speculative (High Yield),RESTRICTED,1
+C4997,Healthcare,AAA,Investment Grade,NORMAL,1
+C4998,Finance,AA,Investment Grade,NORMAL,1
+C4999,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C5000,Energy,A,Investment Grade,NORMAL,1
+C5001,Retail,AA,Investment Grade,NORMAL,1
+C5003,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C5004,Finance,BBB,Investment Grade,NORMAL,1
+C5006,Healthcare,A,Investment Grade,NORMAL,1
+C5007,Finance,A,Investment Grade,NORMAL,1
+C5008,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C5009,Energy,AA,Investment Grade,NORMAL,1
+C5010,Retail,AA,Investment Grade,NORMAL,1
+C5012,Retail,AA,Investment Grade,NORMAL,1
+C5014,Finance,A,Investment Grade,NORMAL,1
+C5015,Finance,BB,Speculative (High Yield),RESTRICTED,1
+C5016,Energy,BBB,Investment Grade,NORMAL,1
+C5018,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C5019,Energy,BBB,Investment Grade,NORMAL,1
+C5020,Finance,B,Speculative (High Yield),RESTRICTED,1
+C5021,Healthcare,BBB,Investment Grade,NORMAL,1
+C5022,Manufacturing,BBB,Investment Grade,NORMAL,1
+C5023,Healthcare,BBB,Investment Grade,NORMAL,1
+C5024,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C5025,Energy,AA,Investment Grade,NORMAL,1
+C5028,Energy,A,Investment Grade,NORMAL,1
+C5029,Healthcare,BB,Speculative (High Yield),RESTRICTED,1
+C5030,Technology,AAA,Investment Grade,NORMAL,1
+C5035,Energy,A,Investment Grade,NORMAL,1
+C5036,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C5037,Healthcare,A,Investment Grade,NORMAL,1
+C5038,Retail,A,Investment Grade,NORMAL,1
+C5041,Healthcare,BBB,Investment Grade,RESTRICTED,1
+C5043,Manufacturing,CCC,Speculative (High Yield),RESTRICTED,1
+C5046,Finance,BBB,Investment Grade,NORMAL,1
+C5048,Energy,A,Investment Grade,NORMAL,1
+C5051,Retail,A,Investment Grade,NORMAL,1
+C5052,Energy,A,Investment Grade,NORMAL,1
+C5053,Energy,BB,Speculative (High Yield),RESTRICTED,1
+C5054,Energy,B,Speculative (High Yield),RESTRICTED,1
+C5057,Healthcare,AAA,Investment Grade,NORMAL,1
+C5058,Technology,AA,Investment Grade,NORMAL,1
+C5059,Retail,AAA,Investment Grade,NORMAL,1
+C5062,Energy,A,Investment Grade,NORMAL,1
+C5063,Energy,BBB,Investment Grade,NORMAL,1
+C5064,Finance,AAA,Investment Grade,NORMAL,1
+C5065,Technology,AAA,Investment Grade,NORMAL,1
+C5068,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C5069,Energy,AA,Investment Grade,NORMAL,1
+C5073,Technology,AA,Investment Grade,NORMAL,1
+C5075,Retail,AA,Investment Grade,NORMAL,1
+C5076,Technology,AA,Investment Grade,NORMAL,1
+C5077,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C5078,Manufacturing,CCC,Speculative (High Yield),RESTRICTED,1
+C5079,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C5080,Manufacturing,BBB,Investment Grade,NORMAL,1
+C5081,Technology,A,Investment Grade,NORMAL,1
+C5083,Technology,AAA,Investment Grade,NORMAL,1
+C5084,Healthcare,AAA,Investment Grade,NORMAL,1
+C5085,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C5087,Healthcare,BB,Speculative (High Yield),RESTRICTED,1
+C5088,Technology,BBB,Investment Grade,NORMAL,1
+C5089,Manufacturing,BBB,Investment Grade,NORMAL,1
+C5090,Manufacturing,BBB,Investment Grade,NORMAL,1
+C5091,Manufacturing,BBB,Investment Grade,NORMAL,1
+C5092,Manufacturing,AA,Investment Grade,NORMAL,1
+C5093,Technology,AA,Investment Grade,NORMAL,1
+C5096,Manufacturing,BBB,Investment Grade,NORMAL,1
+C5098,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C5099,Energy,AAA,Investment Grade,NORMAL,1
+C5100,Manufacturing,A,Investment Grade,NORMAL,1
+C5101,Energy,B,Speculative (High Yield),RESTRICTED,1
+C5102,Healthcare,AAA,Investment Grade,NORMAL,1
+C5103,Technology,A,Investment Grade,NORMAL,1
+C5104,Manufacturing,BBB,Investment Grade,WATCHLIST,1
+C5105,Retail,BBB,Investment Grade,NORMAL,1
+C5106,Energy,BBB,Investment Grade,NORMAL,1
+C5107,Manufacturing,AAA,Investment Grade,NORMAL,1
+C5108,Healthcare,A,Investment Grade,NORMAL,1
+C5109,Energy,AAA,Investment Grade,NORMAL,1
+C5110,Technology,A,Investment Grade,NORMAL,1
+C5111,Healthcare,A,Investment Grade,NORMAL,1
+C5112,Healthcare,AA,Investment Grade,NORMAL,1
+C5117,Technology,B,Speculative (High Yield),RESTRICTED,1
+C5118,Finance,AA,Investment Grade,NORMAL,1
+C5119,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C5120,Finance,AA,Investment Grade,NORMAL,1
+C5121,Retail,BB,Speculative (High Yield),RESTRICTED,1
+C5122,Finance,BBB,Investment Grade,NORMAL,1
+C5123,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C5124,Finance,BBB,Investment Grade,WATCHLIST,1
+C5128,Healthcare,A,Investment Grade,NORMAL,1
+C5129,Retail,AA,Investment Grade,NORMAL,1
+C5130,Retail,AAA,Investment Grade,NORMAL,1
+C5131,Retail,BBB,Investment Grade,NORMAL,1
+C5132,Technology,BBB,Investment Grade,NORMAL,1
+C5138,Healthcare,AAA,Investment Grade,NORMAL,1
+C5140,Technology,AAA,Investment Grade,NORMAL,1
+C5144,Retail,BB,Speculative (High Yield),RESTRICTED,1
+C5145,Healthcare,AA,Investment Grade,NORMAL,1
+C5148,Energy,AA,Investment Grade,NORMAL,1
+C5149,Manufacturing,BBB,Investment Grade,NORMAL,1
+C5150,Finance,A,Investment Grade,NORMAL,1
+C5151,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C5152,Energy,A,Investment Grade,NORMAL,1
+C5153,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C5154,Energy,A,Investment Grade,NORMAL,1
+C5155,Energy,BB,Speculative (High Yield),RESTRICTED,1
+C5157,Technology,AA,Investment Grade,NORMAL,1
+C5158,Manufacturing,AA,Investment Grade,NORMAL,1
+C5159,Finance,AAA,Investment Grade,NORMAL,1
+C5161,Finance,A,Investment Grade,NORMAL,1
+C5162,Finance,B,Speculative (High Yield),RESTRICTED,1
+C5163,Technology,BBB,Investment Grade,NORMAL,1
+C5164,Healthcare,BB,Speculative (High Yield),RESTRICTED,1
+C5166,Healthcare,BB,Speculative (High Yield),RESTRICTED,1
+C5167,Retail,AAA,Investment Grade,NORMAL,1
+C5168,Healthcare,A,Investment Grade,NORMAL,1
+C5169,Retail,BBB,Investment Grade,NORMAL,1
+C5170,Healthcare,BBB,Investment Grade,NORMAL,1
+C5171,Energy,B,Speculative (High Yield),RESTRICTED,1
+C5172,Finance,BBB,Investment Grade,NORMAL,1
+C5173,Energy,A,Investment Grade,NORMAL,1
+C5175,Manufacturing,AAA,Investment Grade,NORMAL,1
+C5178,Energy,AA,Investment Grade,NORMAL,1
+C5179,Energy,BBB,Investment Grade,RESTRICTED,1
+C5180,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C5181,Finance,AAA,Investment Grade,NORMAL,1
+C5183,Healthcare,BBB,Investment Grade,NORMAL,1
+C5184,Finance,BBB,Investment Grade,NORMAL,1
+C5185,Healthcare,A,Investment Grade,NORMAL,1
+C5186,Finance,CCC,Speculative (High Yield),RESTRICTED,1
+C5187,Technology,AAA,Investment Grade,NORMAL,1
+C5188,Retail,A,Investment Grade,NORMAL,1
+C5189,Finance,BBB,Investment Grade,NORMAL,1
+C5190,Finance,AA,Investment Grade,NORMAL,1
+C5191,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C5192,Healthcare,AAA,Investment Grade,NORMAL,1
+C5193,Healthcare,AA,Investment Grade,NORMAL,1
+C5194,Finance,AA,Investment Grade,NORMAL,1
+C5196,Technology,AAA,Investment Grade,NORMAL,1
+C5197,Finance,A,Investment Grade,NORMAL,1
+C5198,Manufacturing,A,Investment Grade,NORMAL,1
+C5199,Healthcare,A,Investment Grade,NORMAL,1
+C5200,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C5201,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C5203,Manufacturing,A,Investment Grade,NORMAL,1
+C5204,Technology,AA,Investment Grade,NORMAL,1
+C5205,Manufacturing,AA,Investment Grade,NORMAL,1
+C5206,Healthcare,BBB,Investment Grade,NORMAL,1
+C5207,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C5209,Retail,BBB,Investment Grade,NORMAL,1
+C5210,Manufacturing,BBB,Investment Grade,NORMAL,1
+C5211,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C5212,Manufacturing,BB,Speculative (High Yield),RESTRICTED,1
+C5214,Retail,AAA,Investment Grade,NORMAL,1
+C5216,Technology,AAA,Investment Grade,NORMAL,1
+C5217,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C5218,Technology,BBB,Investment Grade,NORMAL,1
+C5219,Energy,A,Investment Grade,NORMAL,1
+C5220,Energy,AA,Investment Grade,NORMAL,1
+C5221,Finance,AA,Investment Grade,NORMAL,1
+C5222,Healthcare,A,Investment Grade,NORMAL,1
+C5223,Retail,AA,Investment Grade,NORMAL,1
+C5224,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C5225,Technology,BBB,Investment Grade,NORMAL,1
+C5227,Manufacturing,BBB,Investment Grade,NORMAL,1
+C5228,Technology,AA,Investment Grade,NORMAL,1
+C5229,Retail,AA,Investment Grade,NORMAL,1
+C5231,Healthcare,A,Investment Grade,NORMAL,1
+C5233,Manufacturing,A,Investment Grade,NORMAL,1
+C5234,Retail,AAA,Investment Grade,NORMAL,1
+C5235,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C5237,Healthcare,AAA,Investment Grade,NORMAL,1
+C5239,Retail,BBB,Investment Grade,NORMAL,1
+C5240,Finance,AAA,Investment Grade,NORMAL,1
+C5242,Technology,BBB,Investment Grade,RESTRICTED,1
+C5243,Healthcare,CCC,Speculative (High Yield),RESTRICTED,1
+C5244,Energy,BBB,Investment Grade,NORMAL,1
+C5246,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C5248,Retail,A,Investment Grade,NORMAL,1
+C5250,Technology,BBB,Investment Grade,NORMAL,1
+C5251,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C5252,Finance,BBB,Investment Grade,NORMAL,1
+C5255,Manufacturing,BBB,Investment Grade,NORMAL,1
+C5256,Finance,AAA,Investment Grade,NORMAL,1
+C5258,Technology,B,Speculative (High Yield),RESTRICTED,1
+C5260,Energy,AA,Investment Grade,NORMAL,1
+C5261,Finance,BB,Speculative (High Yield),RESTRICTED,1
+C5262,Energy,A,Investment Grade,NORMAL,1
+C5263,Healthcare,AAA,Investment Grade,NORMAL,1
+C5265,Energy,AAA,Investment Grade,NORMAL,1
+C5267,Manufacturing,AAA,Investment Grade,NORMAL,1
+C5270,Retail,A,Investment Grade,NORMAL,1
+C5272,Manufacturing,AAA,Investment Grade,NORMAL,1
+C5276,Energy,BBB,Investment Grade,NORMAL,1
+C5279,Technology,BBB,Investment Grade,NORMAL,1
+C5281,Retail,BBB,Investment Grade,NORMAL,1
+C5282,Finance,A,Investment Grade,NORMAL,1
+C5283,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C5285,Technology,BBB,Investment Grade,NORMAL,1
+C5286,Technology,B,Speculative (High Yield),RESTRICTED,1
+C5288,Healthcare,AAA,Investment Grade,NORMAL,1
+C5289,Finance,AA,Investment Grade,NORMAL,1
+C5291,Energy,AA,Investment Grade,NORMAL,1
+C5292,Manufacturing,AA,Investment Grade,NORMAL,1
+C5295,Finance,BBB,Investment Grade,NORMAL,1
+C5296,Manufacturing,A,Investment Grade,NORMAL,1
+C5297,Manufacturing,CCC,Speculative (High Yield),RESTRICTED,1
+C5298,Technology,AA,Investment Grade,NORMAL,1
+C5299,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C5300,Technology,A,Investment Grade,NORMAL,1
+C5301,Energy,AAA,Investment Grade,NORMAL,1
+C5302,Energy,AA,Investment Grade,NORMAL,1
+C5303,Manufacturing,BBB,Investment Grade,NORMAL,1
+C5304,Retail,B,Speculative (High Yield),RESTRICTED,1
+C5305,Finance,BBB,Investment Grade,NORMAL,1
+C5307,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C5308,Finance,A,Investment Grade,NORMAL,1
+C5310,Technology,BBB,Investment Grade,NORMAL,1
+C5311,Technology,AA,Investment Grade,NORMAL,1
+C5313,Energy,BBB,Investment Grade,NORMAL,1
+C5317,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C5318,Retail,A,Investment Grade,NORMAL,1
+C5319,Healthcare,A,Investment Grade,NORMAL,1
+C5320,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C5321,Healthcare,AA,Investment Grade,NORMAL,1
+C5322,Manufacturing,BBB,Investment Grade,NORMAL,1
+C5324,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C5326,Finance,AA,Investment Grade,NORMAL,1
+C5327,Retail,BBB,Investment Grade,NORMAL,1
+C5328,Energy,AAA,Investment Grade,NORMAL,1
+C5329,Energy,BBB,Investment Grade,NORMAL,1
+C5330,Healthcare,AAA,Investment Grade,NORMAL,1
+C5331,Finance,AA,Investment Grade,NORMAL,1
+C5333,Technology,BBB,Investment Grade,NORMAL,1
+C5334,Technology,BBB,Investment Grade,NORMAL,1
+C5336,Healthcare,A,Investment Grade,NORMAL,1
+C5337,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C5338,Finance,AA,Investment Grade,NORMAL,1
+C5341,Manufacturing,AAA,Investment Grade,NORMAL,1
+C5342,Energy,BBB,Investment Grade,NORMAL,1
+C5343,Retail,A,Investment Grade,NORMAL,1
+C5345,Finance,BBB,Investment Grade,NORMAL,1
+C5346,Energy,BBB,Investment Grade,NORMAL,1
+C5347,Technology,AA,Investment Grade,NORMAL,1
+C5348,Healthcare,BBB,Investment Grade,NORMAL,1
+C5350,Manufacturing,BBB,Investment Grade,NORMAL,1
+C5351,Energy,A,Investment Grade,NORMAL,1
+C5352,Manufacturing,BBB,Investment Grade,NORMAL,1
+C5353,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C5354,Healthcare,A,Investment Grade,NORMAL,1
+C5355,Retail,BBB,Investment Grade,NORMAL,1
+C5356,Retail,B,Speculative (High Yield),RESTRICTED,1
+C5358,Energy,AAA,Investment Grade,NORMAL,1
+C5360,Finance,A,Investment Grade,NORMAL,1
+C5361,Healthcare,BB,Speculative (High Yield),RESTRICTED,1
+C5364,Healthcare,BBB,Investment Grade,RESTRICTED,1
+C5365,Retail,AAA,Investment Grade,NORMAL,1
+C5367,Retail,BB,Speculative (High Yield),RESTRICTED,1
+C5368,Energy,AA,Investment Grade,NORMAL,1
+C5369,Technology,BBB,Investment Grade,NORMAL,1
+C5370,Healthcare,AAA,Investment Grade,NORMAL,1
+C5371,Finance,AA,Investment Grade,NORMAL,1
+C5373,Technology,AAA,Investment Grade,NORMAL,1
+C5375,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C5377,Technology,B,Speculative (High Yield),RESTRICTED,1
+C5378,Finance,A,Investment Grade,NORMAL,1
+C5379,Technology,A,Investment Grade,NORMAL,1
+C5380,Technology,B,Speculative (High Yield),RESTRICTED,1
+C5381,Retail,AA,Investment Grade,NORMAL,1
+C5383,Healthcare,A,Investment Grade,NORMAL,1
+C5385,Technology,A,Investment Grade,NORMAL,1
+C5386,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C5391,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C5392,Technology,AA,Investment Grade,NORMAL,1
+C5393,Manufacturing,AA,Investment Grade,NORMAL,1
+C5394,Retail,BBB,Investment Grade,NORMAL,1
+C5395,Retail,A,Investment Grade,NORMAL,1
+C5396,Energy,AA,Investment Grade,NORMAL,1
+C5397,Energy,B,Speculative (High Yield),RESTRICTED,1
+C5398,Energy,AA,Investment Grade,NORMAL,1
+C5399,Finance,AA,Investment Grade,NORMAL,1
+C5402,Energy,A,Investment Grade,NORMAL,1
+C5403,Manufacturing,AAA,Investment Grade,NORMAL,1
+C5404,Technology,BBB,Investment Grade,NORMAL,1
+C5405,Finance,AA,Investment Grade,NORMAL,1
+C5406,Finance,A,Investment Grade,NORMAL,1
+C5407,Energy,A,Investment Grade,NORMAL,1
+C5411,Finance,AA,Investment Grade,NORMAL,1
+C5414,Technology,A,Investment Grade,NORMAL,1
+C5415,Healthcare,AA,Investment Grade,NORMAL,1
+C5416,Retail,AA,Investment Grade,NORMAL,1
+C5418,Technology,B,Speculative (High Yield),RESTRICTED,1
+C5419,Finance,B,Speculative (High Yield),RESTRICTED,1
+C5420,Manufacturing,AAA,Investment Grade,NORMAL,1
+C5423,Technology,AA,Investment Grade,NORMAL,1
+C5425,Technology,BBB,Investment Grade,RESTRICTED,1
+C5427,Finance,AA,Investment Grade,NORMAL,1
+C5428,Finance,AAA,Investment Grade,NORMAL,1
+C5429,Healthcare,BBB,Investment Grade,NORMAL,1
+C5430,Healthcare,A,Investment Grade,NORMAL,1
+C5431,Retail,BBB,Investment Grade,NORMAL,1
+C5433,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C5435,Energy,A,Investment Grade,NORMAL,1
+C5436,Energy,BBB,Investment Grade,NORMAL,1
+C5438,Energy,BBB,Investment Grade,NORMAL,1
+C5440,Energy,BBB,Investment Grade,NORMAL,1
+C5442,Manufacturing,BBB,Investment Grade,NORMAL,1
+C5443,Energy,A,Investment Grade,NORMAL,1
+C5444,Manufacturing,A,Investment Grade,NORMAL,1
+C5446,Technology,A,Investment Grade,NORMAL,1
+C5447,Retail,A,Investment Grade,NORMAL,1
+C5449,Retail,B,Speculative (High Yield),RESTRICTED,1
+C5451,Finance,AA,Investment Grade,NORMAL,1
+C5452,Technology,AA,Investment Grade,NORMAL,1
+C5454,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C5455,Retail,CCC,Speculative (High Yield),RESTRICTED,1
+C5457,Finance,AAA,Investment Grade,NORMAL,1
+C5460,Finance,B,Speculative (High Yield),RESTRICTED,1
+C5461,Technology,CCC,Speculative (High Yield),RESTRICTED,1
+C5464,Manufacturing,A,Investment Grade,NORMAL,1
+C5465,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C5466,Technology,BBB,Investment Grade,NORMAL,1
+C5467,Manufacturing,BBB,Investment Grade,NORMAL,1
+C5468,Healthcare,A,Investment Grade,NORMAL,1
+C5469,Manufacturing,AA,Investment Grade,NORMAL,1
+C5470,Healthcare,AA,Investment Grade,NORMAL,1
+C5471,Manufacturing,AAA,Investment Grade,NORMAL,1
+C5472,Manufacturing,A,Investment Grade,NORMAL,1
+C5473,Manufacturing,BBB,Investment Grade,NORMAL,1
+C5474,Retail,A,Investment Grade,NORMAL,1
+C5476,Retail,BBB,Investment Grade,NORMAL,1
+C5477,Retail,AA,Investment Grade,NORMAL,1
+C5479,Energy,AAA,Investment Grade,NORMAL,1
+C5481,Energy,A,Investment Grade,NORMAL,1
+C5482,Healthcare,AAA,Investment Grade,NORMAL,1
+C5483,Finance,A,Investment Grade,NORMAL,1
+C5486,Technology,B,Speculative (High Yield),RESTRICTED,1
+C5487,Manufacturing,AA,Investment Grade,NORMAL,1
+C5488,Finance,AA,Investment Grade,NORMAL,1
+C5490,Healthcare,BB,Speculative (High Yield),RESTRICTED,1
+C5492,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C5494,Energy,AA,Investment Grade,NORMAL,1
+C5495,Healthcare,AA,Investment Grade,NORMAL,1
+C5498,Manufacturing,AAA,Investment Grade,NORMAL,1
+C5501,Energy,A,Investment Grade,NORMAL,1
+C5502,Manufacturing,A,Investment Grade,NORMAL,1
+C5503,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C5504,Technology,AAA,Investment Grade,NORMAL,1
+C5505,Healthcare,AA,Investment Grade,NORMAL,1
+C5506,Finance,BBB,Investment Grade,WATCHLIST,1
+C5508,Finance,BBB,Investment Grade,NORMAL,1
+C5509,Technology,A,Investment Grade,NORMAL,1
+C5510,Energy,AAA,Investment Grade,NORMAL,1
+C5511,Finance,A,Investment Grade,NORMAL,1
+C5512,Technology,A,Investment Grade,NORMAL,1
+C5514,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C5515,Retail,AA,Investment Grade,NORMAL,1
+C5516,Healthcare,CCC,Speculative (High Yield),RESTRICTED,1
+C5517,Retail,BBB,Investment Grade,NORMAL,1
+C5519,Finance,BBB,Investment Grade,NORMAL,1
+C5521,Manufacturing,AA,Investment Grade,NORMAL,1
+C5522,Finance,A,Investment Grade,NORMAL,1
+C5523,Energy,AAA,Investment Grade,NORMAL,1
+C5524,Energy,B,Speculative (High Yield),RESTRICTED,1
+C5526,Technology,AAA,Investment Grade,NORMAL,1
+C5527,Finance,BB,Speculative (High Yield),RESTRICTED,1
+C5528,Healthcare,BBB,Investment Grade,WATCHLIST,1
+C5529,Finance,AA,Investment Grade,NORMAL,1
+C5531,Technology,AA,Investment Grade,NORMAL,1
+C5532,Manufacturing,BBB,Investment Grade,NORMAL,1
+C5534,Technology,AAA,Investment Grade,NORMAL,1
+C5535,Finance,A,Investment Grade,NORMAL,1
+C5537,Healthcare,A,Investment Grade,NORMAL,1
+C5538,Technology,AAA,Investment Grade,NORMAL,1
+C5539,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C5540,Retail,BB,Speculative (High Yield),RESTRICTED,1
+C5542,Healthcare,AA,Investment Grade,NORMAL,1
+C5544,Finance,AA,Investment Grade,NORMAL,1
+C5547,Retail,A,Investment Grade,NORMAL,1
+C5548,Technology,B,Speculative (High Yield),RESTRICTED,1
+C5549,Retail,AAA,Investment Grade,NORMAL,1
+C5551,Finance,AAA,Investment Grade,NORMAL,1
+C5553,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C5554,Retail,AAA,Investment Grade,NORMAL,1
+C5557,Energy,A,Investment Grade,NORMAL,1
+C5558,Finance,BBB,Investment Grade,NORMAL,1
+C5559,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C5560,Healthcare,AA,Investment Grade,NORMAL,1
+C5561,Finance,AA,Investment Grade,NORMAL,1
+C5563,Technology,AAA,Investment Grade,NORMAL,1
+C5564,Healthcare,A,Investment Grade,NORMAL,1
+C5565,Manufacturing,BBB,Investment Grade,NORMAL,1
+C5566,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C5567,Healthcare,A,Investment Grade,NORMAL,1
+C5569,Technology,BBB,Investment Grade,WATCHLIST,1
+C5571,Finance,AA,Investment Grade,NORMAL,1
+C5572,Manufacturing,AA,Investment Grade,NORMAL,1
+C5574,Retail,BBB,Investment Grade,NORMAL,1
+C5575,Finance,AA,Investment Grade,NORMAL,1
+C5577,Healthcare,A,Investment Grade,NORMAL,1
+C5578,Energy,A,Investment Grade,NORMAL,1
+C5579,Retail,B,Speculative (High Yield),RESTRICTED,1
+C5580,Energy,AA,Investment Grade,NORMAL,1
+C5581,Energy,A,Investment Grade,NORMAL,1
+C5582,Energy,AA,Investment Grade,NORMAL,1
+C5583,Technology,BBB,Investment Grade,NORMAL,1
+C5584,Energy,BBB,Investment Grade,RESTRICTED,1
+C5585,Retail,A,Investment Grade,NORMAL,1
+C5586,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C5588,Healthcare,BB,Speculative (High Yield),RESTRICTED,1
+C5589,Healthcare,A,Investment Grade,NORMAL,1
+C5590,Energy,A,Investment Grade,NORMAL,1
+C5591,Retail,A,Investment Grade,NORMAL,1
+C5592,Manufacturing,BB,Speculative (High Yield),RESTRICTED,1
+C5593,Energy,AAA,Investment Grade,NORMAL,1
+C5594,Finance,AA,Investment Grade,NORMAL,1
+C5595,Technology,A,Investment Grade,NORMAL,1
+C5596,Finance,AAA,Investment Grade,NORMAL,1
+C5597,Finance,BB,Speculative (High Yield),RESTRICTED,1
+C5598,Manufacturing,BBB,Investment Grade,NORMAL,1
+C5599,Energy,BBB,Investment Grade,NORMAL,1
+C5601,Energy,AA,Investment Grade,NORMAL,1
+C5602,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C5605,Finance,AAA,Investment Grade,NORMAL,1
+C5608,Technology,A,Investment Grade,NORMAL,1
+C5611,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C5612,Energy,AAA,Investment Grade,NORMAL,1
+C5614,Manufacturing,AAA,Investment Grade,NORMAL,1
+C5615,Healthcare,AA,Investment Grade,NORMAL,1
+C5616,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C5619,Manufacturing,AAA,Investment Grade,NORMAL,1
+C5620,Retail,A,Investment Grade,NORMAL,1
+C5622,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C5623,Retail,AA,Investment Grade,NORMAL,1
+C5629,Energy,A,Investment Grade,NORMAL,1
+C5631,Manufacturing,AA,Investment Grade,NORMAL,1
+C5632,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C5633,Technology,AA,Investment Grade,NORMAL,1
+C5634,Retail,AAA,Investment Grade,NORMAL,1
+C5635,Finance,BBB,Investment Grade,NORMAL,1
+C5637,Energy,BBB,Investment Grade,NORMAL,1
+C5638,Technology,AA,Investment Grade,NORMAL,1
+C5639,Energy,BBB,Investment Grade,NORMAL,1
+C5642,Finance,AA,Investment Grade,NORMAL,1
+C5643,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C5644,Technology,BBB,Investment Grade,WATCHLIST,1
+C5645,Technology,AA,Investment Grade,NORMAL,1
+C5646,Manufacturing,BBB,Investment Grade,NORMAL,1
+C5648,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C5649,Healthcare,BB,Speculative (High Yield),RESTRICTED,1
+C5650,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C5651,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C5652,Energy,BBB,Investment Grade,WATCHLIST,1
+C5653,Finance,BBB,Investment Grade,NORMAL,1
+C5654,Technology,A,Investment Grade,NORMAL,1
+C5655,Healthcare,CCC,Speculative (High Yield),RESTRICTED,1
+C5657,Manufacturing,A,Investment Grade,NORMAL,1
+C5658,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C5659,Manufacturing,BBB,Investment Grade,NORMAL,1
+C5662,Technology,AAA,Investment Grade,NORMAL,1
+C5665,Finance,AA,Investment Grade,NORMAL,1
+C5667,Finance,B,Speculative (High Yield),RESTRICTED,1
+C5669,Healthcare,BBB,Investment Grade,NORMAL,1
+C5670,Energy,A,Investment Grade,NORMAL,1
+C5671,Energy,A,Investment Grade,NORMAL,1
+C5672,Manufacturing,BBB,Investment Grade,RESTRICTED,1
+C5675,Technology,BBB,Investment Grade,RESTRICTED,1
+C5676,Healthcare,AA,Investment Grade,NORMAL,1
+C5677,Healthcare,BBB,Investment Grade,NORMAL,1
+C5678,Retail,BBB,Investment Grade,NORMAL,1
+C5679,Finance,A,Investment Grade,NORMAL,1
+C5680,Retail,AA,Investment Grade,NORMAL,1
+C5681,Finance,AAA,Investment Grade,NORMAL,1
+C5682,Finance,A,Investment Grade,NORMAL,1
+C5683,Retail,AA,Investment Grade,NORMAL,1
+C5685,Finance,AA,Investment Grade,NORMAL,1
+C5686,Finance,BBB,Investment Grade,NORMAL,1
+C5687,Technology,AA,Investment Grade,NORMAL,1
+C5689,Finance,AA,Investment Grade,NORMAL,1
+C5690,Finance,B,Speculative (High Yield),RESTRICTED,1
+C5691,Energy,A,Investment Grade,NORMAL,1
+C5692,Healthcare,AA,Investment Grade,NORMAL,1
+C5694,Manufacturing,A,Investment Grade,NORMAL,1
+C5695,Manufacturing,AAA,Investment Grade,NORMAL,1
+C5696,Finance,BBB,Investment Grade,NORMAL,1
+C5697,Technology,AA,Investment Grade,NORMAL,1
+C5698,Finance,BBB,Investment Grade,NORMAL,1
+C5699,Retail,AAA,Investment Grade,NORMAL,1
+C5701,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C5703,Energy,A,Investment Grade,NORMAL,1
+C5704,Healthcare,AA,Investment Grade,NORMAL,1
+C5706,Finance,AA,Investment Grade,NORMAL,1
+C5707,Finance,BBB,Investment Grade,NORMAL,1
+C5708,Technology,A,Investment Grade,NORMAL,1
+C5709,Manufacturing,AAA,Investment Grade,NORMAL,1
+C5710,Finance,A,Investment Grade,NORMAL,1
+C5711,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C5713,Energy,BBB,Investment Grade,WATCHLIST,1
+C5714,Manufacturing,AA,Investment Grade,NORMAL,1
+C5715,Healthcare,A,Investment Grade,NORMAL,1
+C5716,Technology,BB,Speculative (High Yield),RESTRICTED,1
+C5717,Energy,BBB,Investment Grade,NORMAL,1
+C5718,Finance,AA,Investment Grade,NORMAL,1
+C5719,Energy,AAA,Investment Grade,NORMAL,1
+C5720,Healthcare,BBB,Investment Grade,NORMAL,1
+C5721,Energy,B,Speculative (High Yield),RESTRICTED,1
+C5722,Manufacturing,AA,Investment Grade,NORMAL,1
+C5723,Technology,A,Investment Grade,NORMAL,1
+C5724,Retail,A,Investment Grade,NORMAL,1
+C5726,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C5727,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C5728,Retail,BBB,Investment Grade,NORMAL,1
+C5729,Manufacturing,AA,Investment Grade,NORMAL,1
+C5731,Retail,AAA,Investment Grade,NORMAL,1
+C5732,Manufacturing,BBB,Investment Grade,NORMAL,1
+C5733,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C5734,Energy,AA,Investment Grade,NORMAL,1
+C5735,Finance,B,Speculative (High Yield),RESTRICTED,1
+C5736,Manufacturing,AAA,Investment Grade,NORMAL,1
+C5737,Energy,BB,Speculative (High Yield),RESTRICTED,1
+C5738,Finance,BBB,Investment Grade,NORMAL,1
+C5739,Technology,AAA,Investment Grade,NORMAL,1
+C5740,Retail,AA,Investment Grade,NORMAL,1
+C5742,Technology,AA,Investment Grade,NORMAL,1
+C5743,Retail,BBB,Investment Grade,WATCHLIST,1
+C5745,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C5747,Finance,AA,Investment Grade,NORMAL,1
+C5748,Finance,AA,Investment Grade,NORMAL,1
+C5749,Technology,AAA,Investment Grade,NORMAL,1
+C5750,Technology,A,Investment Grade,NORMAL,1
+C5751,Finance,A,Investment Grade,NORMAL,1
+C5752,Retail,A,Investment Grade,NORMAL,1
+C5753,Energy,AA,Investment Grade,NORMAL,1
+C5754,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C5755,Healthcare,BBB,Investment Grade,NORMAL,1
+C5756,Energy,A,Investment Grade,NORMAL,1
+C5758,Energy,AA,Investment Grade,NORMAL,1
+C5759,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C5761,Retail,AA,Investment Grade,NORMAL,1
+C5762,Manufacturing,AAA,Investment Grade,NORMAL,1
+C5763,Healthcare,BBB,Investment Grade,NORMAL,1
+C5764,Retail,A,Investment Grade,NORMAL,1
+C5765,Finance,AA,Investment Grade,NORMAL,1
+C5766,Manufacturing,AA,Investment Grade,NORMAL,1
+C5767,Energy,BBB,Investment Grade,NORMAL,1
+C5768,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C5769,Technology,AA,Investment Grade,NORMAL,1
+C5771,Finance,B,Speculative (High Yield),RESTRICTED,1
+C5773,Finance,B,Speculative (High Yield),RESTRICTED,1
+C5775,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C5776,Healthcare,AA,Investment Grade,NORMAL,1
+C5777,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C5778,Retail,BBB,Investment Grade,NORMAL,1
+C5779,Finance,BBB,Investment Grade,NORMAL,1
+C5781,Energy,CCC,Speculative (High Yield),RESTRICTED,1
+C5783,Energy,AAA,Investment Grade,NORMAL,1
+C5785,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C5786,Finance,A,Investment Grade,NORMAL,1
+C5787,Technology,BB,Speculative (High Yield),WATCHLIST,1
+C5788,Finance,BB,Speculative (High Yield),RESTRICTED,1
+C5789,Healthcare,AAA,Investment Grade,NORMAL,1
+C5790,Healthcare,AAA,Investment Grade,NORMAL,1
+C5792,Retail,BBB,Investment Grade,WATCHLIST,1
+C5793,Energy,A,Investment Grade,NORMAL,1
+C5794,Healthcare,BBB,Investment Grade,NORMAL,1
+C5797,Finance,B,Speculative (High Yield),RESTRICTED,1
+C5798,Energy,BBB,Investment Grade,NORMAL,1
+C5799,Finance,BB,Speculative (High Yield),RESTRICTED,1
+C5800,Healthcare,BB,Speculative (High Yield),RESTRICTED,1
+C5801,Technology,BBB,Investment Grade,NORMAL,1
+C5802,Manufacturing,A,Investment Grade,NORMAL,1
+C5803,Finance,BBB,Investment Grade,NORMAL,1
+C5805,Energy,AAA,Investment Grade,NORMAL,1
+C5807,Technology,BBB,Investment Grade,NORMAL,1
+C5810,Technology,AAA,Investment Grade,NORMAL,1
+C5811,Finance,BBB,Investment Grade,RESTRICTED,1
+C5812,Finance,AAA,Investment Grade,NORMAL,1
+C5813,Healthcare,BB,Speculative (High Yield),WATCHLIST,1
+C5814,Retail,AA,Investment Grade,NORMAL,1
+C5815,Retail,A,Investment Grade,NORMAL,1
+C5816,Healthcare,BBB,Investment Grade,NORMAL,1
+C5817,Finance,A,Investment Grade,NORMAL,1
+C5818,Technology,A,Investment Grade,WATCHLIST,1
+C5819,Retail,A,Investment Grade,NORMAL,1
+C5823,Finance,AAA,Investment Grade,NORMAL,1
+C5824,Healthcare,A,Investment Grade,NORMAL,1
+C5825,Retail,AA,Investment Grade,NORMAL,1
+C5826,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C5828,Manufacturing,BBB,Investment Grade,NORMAL,1
+C5830,Healthcare,BBB,Investment Grade,NORMAL,1
+C5831,Retail,A,Investment Grade,NORMAL,1
+C5833,Healthcare,AA,Investment Grade,NORMAL,1
+C5834,Energy,BBB,Investment Grade,WATCHLIST,1
+C5836,Healthcare,BBB,Investment Grade,NORMAL,1
+C5838,Technology,AA,Investment Grade,NORMAL,1
+C5839,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C5840,Retail,AA,Investment Grade,NORMAL,1
+C5848,Retail,A,Investment Grade,NORMAL,1
+C5849,Technology,AA,Investment Grade,NORMAL,1
+C5850,Retail,AA,Investment Grade,NORMAL,1
+C5851,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C5853,Technology,AAA,Investment Grade,NORMAL,1
+C5855,Technology,A,Investment Grade,NORMAL,1
+C5857,Energy,BB,Speculative (High Yield),WATCHLIST,1
+C5858,Healthcare,BB,Speculative (High Yield),RESTRICTED,1
+C5859,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C5860,Healthcare,A,Investment Grade,NORMAL,1
+C5861,Energy,BBB,Investment Grade,NORMAL,1
+C5862,Technology,A,Investment Grade,NORMAL,1
+C5863,Manufacturing,AAA,Investment Grade,NORMAL,1
+C5865,Healthcare,BBB,Investment Grade,NORMAL,1
+C5866,Finance,AA,Investment Grade,NORMAL,1
+C5867,Finance,A,Investment Grade,NORMAL,1
+C5868,Manufacturing,BBB,Investment Grade,NORMAL,1
+C5870,Energy,BBB,Investment Grade,RESTRICTED,1
+C5871,Energy,AA,Investment Grade,NORMAL,1
+C5872,Healthcare,AAA,Investment Grade,NORMAL,1
+C5873,Retail,BB,Speculative (High Yield),RESTRICTED,1
+C5874,Technology,AAA,Investment Grade,NORMAL,1
+C5876,Finance,BB,Speculative (High Yield),RESTRICTED,1
+C5877,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C5878,Healthcare,AA,Investment Grade,NORMAL,1
+C5879,Retail,AA,Investment Grade,NORMAL,1
+C5880,Energy,AA,Investment Grade,NORMAL,1
+C5881,Manufacturing,AA,Investment Grade,NORMAL,1
+C5882,Finance,BBB,Investment Grade,NORMAL,1
+C5884,Energy,BBB,Investment Grade,NORMAL,1
+C5885,Retail,A,Investment Grade,NORMAL,1
+C5886,Technology,A,Investment Grade,NORMAL,1
+C5887,Technology,BBB,Investment Grade,NORMAL,1
+C5889,Manufacturing,AAA,Investment Grade,NORMAL,1
+C5890,Retail,AA,Investment Grade,NORMAL,1
+C5893,Technology,AAA,Investment Grade,NORMAL,1
+C5894,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C5896,Manufacturing,AA,Investment Grade,NORMAL,1
+C5897,Manufacturing,A,Investment Grade,NORMAL,1
+C5900,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C5902,Retail,AA,Investment Grade,NORMAL,1
+C5903,Finance,B,Speculative (High Yield),RESTRICTED,1
+C5904,Energy,BBB,Investment Grade,NORMAL,1
+C5905,Finance,AA,Investment Grade,NORMAL,1
+C5906,Finance,BBB,Investment Grade,WATCHLIST,1
+C5907,Technology,AAA,Investment Grade,NORMAL,1
+C5909,Healthcare,AA,Investment Grade,NORMAL,1
+C5910,Manufacturing,A,Investment Grade,NORMAL,1
+C5911,Energy,AAA,Investment Grade,NORMAL,1
+C5912,Healthcare,BBB,Investment Grade,WATCHLIST,1
+C5915,Manufacturing,A,Investment Grade,NORMAL,1
+C5916,Manufacturing,AA,Investment Grade,NORMAL,1
+C5917,Technology,A,Investment Grade,NORMAL,1
+C5918,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C5920,Finance,AAA,Investment Grade,NORMAL,1
+C5921,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C5922,Technology,AAA,Investment Grade,NORMAL,1
+C5924,Finance,BBB,Investment Grade,NORMAL,1
+C5925,Manufacturing,AAA,Investment Grade,NORMAL,1
+C5926,Healthcare,CCC,Speculative (High Yield),RESTRICTED,1
+C5927,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C5928,Retail,BBB,Investment Grade,WATCHLIST,1
+C5929,Retail,AA,Investment Grade,NORMAL,1
+C5932,Finance,AA,Investment Grade,NORMAL,1
+C5935,Healthcare,B,Speculative (High Yield),RESTRICTED,1
+C5936,Manufacturing,BB,Speculative (High Yield),RESTRICTED,1
+C5938,Retail,A,Investment Grade,NORMAL,1
+C5939,Manufacturing,B,Speculative (High Yield),RESTRICTED,1
+C5940,Manufacturing,AA,Investment Grade,NORMAL,1
+C5941,Retail,AA,Investment Grade,NORMAL,1
+C5942,Energy,AA,Investment Grade,NORMAL,1
+C5943,Energy,AA,Investment Grade,NORMAL,1
+C5944,Retail,BB,Speculative (High Yield),WATCHLIST,1
+C5945,Technology,AAA,Investment Grade,NORMAL,1
+C5948,Healthcare,BBB,Investment Grade,NORMAL,1
+C5951,Retail,AA,Investment Grade,NORMAL,1
+C5952,Manufacturing,BBB,Investment Grade,NORMAL,1
+C5954,Energy,AAA,Investment Grade,NORMAL,1
+C5956,Manufacturing,BBB,Investment Grade,NORMAL,1
+C5957,Technology,AA,Investment Grade,NORMAL,1
+C5958,Finance,BB,Speculative (High Yield),RESTRICTED,1
+C5959,Retail,BBB,Investment Grade,NORMAL,1
+C5961,Technology,A,Investment Grade,NORMAL,1
+C5962,Retail,AAA,Investment Grade,NORMAL,1
+C5963,Manufacturing,BB,Speculative (High Yield),WATCHLIST,1
+C5964,Energy,AA,Investment Grade,NORMAL,1
+C5965,Manufacturing,AA,Investment Grade,NORMAL,1
+C5966,Energy,BBB,Investment Grade,NORMAL,1
+C5967,Technology,AAA,Investment Grade,NORMAL,1
+C5968,Healthcare,AA,Investment Grade,NORMAL,1
+C5969,Manufacturing,AAA,Investment Grade,NORMAL,1
+C5970,Retail,B,Speculative (High Yield),RESTRICTED,1
+C5972,Energy,BBB,Investment Grade,NORMAL,1
+C5974,Retail,BBB,Investment Grade,NORMAL,1
+C5975,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C5976,Finance,CCC,Speculative (High Yield),RESTRICTED,1
+C5977,Finance,A,Investment Grade,NORMAL,1
+C5979,Finance,BBB,Investment Grade,NORMAL,1
+C5980,Manufacturing,A,Investment Grade,NORMAL,1
+C5981,Healthcare,BBB,Investment Grade,NORMAL,1
+C5983,Healthcare,A,Investment Grade,NORMAL,1
+C5985,Manufacturing,AA,Investment Grade,NORMAL,1
+C5987,Technology,B,Speculative (High Yield),RESTRICTED,1
+C5988,Retail,AAA,Investment Grade,NORMAL,1
+C5989,Manufacturing,A,Investment Grade,NORMAL,1
+C5990,Healthcare,BBB,Investment Grade,NORMAL,1
+C5991,Finance,BB,Speculative (High Yield),WATCHLIST,1
+C5992,Retail,A,Investment Grade,NORMAL,1
+C5996,Retail,BBB,Investment Grade,NORMAL,1
+C5997,Manufacturing,A,Investment Grade,NORMAL,1
+C5998,Technology,AAA,Investment Grade,NORMAL,1
+C5999,Technology,A,Investment Grade,NORMAL,1
